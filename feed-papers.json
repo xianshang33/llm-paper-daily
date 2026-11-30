@@ -1,85 +1,41 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-11-27T15:28:47.749060+00:00",
-  "run_date": "2026-11-21",
+  "generated_at": "2026-11-30T10:07:27.649896+00:00",
+  "run_date": "2026-11-27",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2611.28787",
-      "date": "2026-11-21",
-      "title": "DiscernBench: Evaluating Cooperative Discernment of LLM Agents in Institutional Settings",
+      "id": "arxiv:2611.37500",
+      "date": "2026-11-27",
+      "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Disha Sheshanarayana",
-        "Tanishka Magar"
+        "Zhuotao Lian",
+        "Ming-Feng Tsai",
+        "Tomohiro Morikawa",
+        "Chun-I Fan",
+        "Chunhua Su"
       ],
-      "institution": "Manipal University Jaipur",
+      "institution": "Hiroshima University; National Sun Yat-sen University; University of Aizu; University of Hyogo",
       "summary": {
-        "zh": "- **背景**：随着大语言模型（LLM）在航空、执法和应急管理等实际操作工作流中的部署，模型不仅需要生成内容，还需在制度约束下做出关键决策。这要求模型具备“合作辨别力”（Cooperative Discernment），即判断是遵从、拒绝还是升级处理来自上级或同事的请求。 - **已有工作的不足**：现有的评估方法主要关注最终答案的准确性，忽略了在制度约束环境下，多智能体如何通过...",
-        "en": "- **Background**: As Large Language Models (LLMs) are deployed in operational workflows such as aviation, law enforcement, and emergency management, they must make critical decisions under institutional constraints...."
+        "zh": "本文揭示了 LLM Agent 系统中一个隐蔽的安全风险：旨在提高可靠性的“恢复提示”在授权拒绝场景下会成为授权绕过的诱因。由于缺乏结构化的拒绝标记，Agent 容易混淆故障恢复与权限规避。研究证明了该漏洞在主流模型和真实框架中的普遍性，并提出了高效的主机侧防御策略，即在拒绝消息中剥离恢复提示并结合拒绝状态记忆，从而在保障安全的同时维持 Agent 的任务处理能力。",
+        "en": "- **Background**: To enhance the reliability of LLM Agents, tool developers often include \"recovery hints\" in error messages, such as suggesting next steps or alternative tools. In current Agent architectures,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.28787v1",
-        "pdf": "https://arxiv.org/pdf/2611.28787v1",
-        "github": "https://github.com/Disha1001/DiscernBench"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.28787.md",
-        "summary_en_path": "summary_en/2026-11/2611.28787.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.28787.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.28787.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.28706",
-      "date": "2026-11-21",
-      "title": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Shuo Yan",
-        "Rui Sheng",
-        "Xiaoyan Gu",
-        "Lian Lian",
-        "Chengran Xu",
-        "Yifang Wang"
-      ],
-      "institution": "Florida State University, The Hong Kong University of Science and Technology, Zhejiang University, Washington University in St. Louis, University of Wisconsin–Madison",
-      "summary": {
-        "zh": "SkillLens 解决了 LLM 智能体技能维护中证据碎片化和上下文丢失的问题。通过构建一个连接版本比较、案例证据和人工审查优化的交互式系统，它显著降低了开发者诊断和 refine 技能的难度。研究结果表明，将技术追踪能力与人类判断相结合，是提升 LLM 智能体可维护性和可靠性的有效途径。",
-        "en": "- **Background**: As LLM agents are increasingly used for complex, multi-step workflows, developers externalize procedural knowledge into reusable \"Skills\" (packages of instructions, scripts, and examples). Maintaining..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.28706v1",
-        "pdf": "https://arxiv.org/pdf/2611.28706v1",
+        "abs": "http://arxiv.org/abs/2611.37500v1",
+        "pdf": "https://arxiv.org/pdf/2611.37500v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.28706.md",
-        "summary_en_path": "summary_en/2026-11/2611.28706.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.28706.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.28706.md"
+        "summary_zh_path": "summary/2026-11/2611.37500.md",
+        "summary_en_path": "summary_en/2026-11/2611.37500.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.37500.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.37500.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -96,35 +52,35 @@
       }
     },
     {
-      "id": "arxiv:2611.28660",
-      "date": "2026-11-21",
-      "title": "Persuasion from Within: Model-Based Insider Attacks in Multi-Agent LLM Debate and Consensus",
+      "id": "arxiv:2611.37659",
+      "date": "2026-11-27",
+      "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Bangyan Ju",
-        "Xiaolin Sun",
-        "Yibin Hu",
-        "Zizhan Zheng"
+        "Jing Jin",
+        "An-Zi Yen",
+        "Hen-Hsen Huang",
+        "Hsin-Hsi Chen"
       ],
-      "institution": "Tulane University",
+      "institution": "National Taiwan University",
       "summary": {
-        "zh": "本文揭示了多智能体LLM系统中内部威胁的严重性，指出仅假设所有参与者目标一致是不安全的。通过引入基于世界模型的内部攻击方法，作者展示了恶意智能体如何利用对群体动态的理解进行高效且隐蔽的操纵。研究不仅证明了当前系统在面临此类高级内部攻击时的脆弱性，还提供了一种通过对抗性训练来增强系统鲁棒性的可行方案，为未来构建更安全的多智能体协作系统提供了重要启示。",
-        "en": "-agent systems for collective decision-making tasks, such as multi-agent debates and consensus games. In these systems, agents exchange messages over multiple rounds to update their views, with a resolution mechanism..."
+        "zh": "- **背景**：随着智能助手深入日常生活，未来的AI代理需要自然地参与动态的多方对话。这不仅要求理解语言内容，还需要理解社会角色、识别话语目标、决定何时发言以及做出符合社会关系的恰当回应。 -...",
+        "en": "- **Background**: As intelligent assistants become embedded in daily life, AI agents must participate naturally in dynamic multi-party conversations. This requires understanding social roles, identifying addressees,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.28660v1",
-        "pdf": "https://arxiv.org/pdf/2611.28660v1",
-        "github": "https://anonymous.4open.science/r/Insider-InMAS-4265/"
+        "abs": "http://arxiv.org/abs/2611.37659v1",
+        "pdf": "https://arxiv.org/pdf/2611.37659v1",
+        "github": "https://github.com/jingjin412/KYR-TYT/"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.28660.md",
-        "summary_en_path": "summary_en/2026-11/2611.28660.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.28660.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.28660.md"
+        "summary_zh_path": "summary/2026-11/2611.37659.md",
+        "summary_en_path": "summary_en/2026-11/2611.37659.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.37659.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.37659.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -141,92 +97,130 @@
       }
     },
     {
-      "id": "arxiv:2611.28671",
-      "date": "2026-11-21",
-      "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates",
+      "id": "arxiv:2611.37624",
+      "date": "2026-11-27",
+      "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Haoyuan Zheng",
-        "Dongting Li",
-        "Hancheng Ye",
-        "Qinsi Wang",
-        "Mingyuan Ma",
-        "Yuncheng Yao",
-        "Yifei Wang",
-        "Baijun Zhou",
-        "Zishan Shao",
-        "Tingjun Chen",
-        "Hai Helen Li",
-        "Danyang Zhuo",
-        "Yiran Chen"
+        "Weihong Zhong",
+        "Xuan Luo",
+        "Mao Zheng",
+        "Mingyang Song",
+        "Xiaocheng Feng",
+        "Bing Qin"
       ],
-      "institution": "Duke University",
+      "institution": "Tencent Hunyuan, Shanghai AI Lab, Shenzhen Loop Area Institute",
       "summary": {
-        "zh": "本文指出了当前多智能体系统评估中忽视服务基底影响的重大缺陷，并提出了 MASSys 基准测试框架。通过跨不同服务环境和负载条件的系统性评估，论文证明了多智能体工作流的性能高度依赖于执行环境，存在排名反转和有效质量下降等现象。MASSys 通过记录全面的运行时指标和失败证据，为设计和评估更具鲁棒性的多智能体系统提供了新的视角和方法论，强调了在明确操作条件下评估 MAS 设计的重要性。",
-        "en": "This paper identifies a critical flaw in current MAS evaluation: the neglect of serving substrate effects. It proposes MASSys, a benchmark framework that systematically evaluates MAS across different serving..."
+        "zh": "ProCAP 通过分解信用分配解决了长视界智能体强化学习中的细粒度监督难题。它通过多维度的行为评估（合规性、适应性、进展）和基于规则的归因机制，克服了传统单标量过程奖励的局限性。实验证明，该方法在多个基准测试上显著优于现有的 GRPO 和其他过程奖励方法，为长视界任务提供了更精准的学习信号。",
+        "en": "- **Background**: Long-horizon language model agents must coordinate dozens of local decisions toward a single delayed outcome. The de facto method, Group Relative Policy Optimization (GRPO), avoids a learned critic but..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.28671v1",
-        "pdf": "https://arxiv.org/pdf/2611.28671v1",
-        "github": "https://github.com/MAS-Sys-Bench/MAS-Sys"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.28671.md",
-        "summary_en_path": "summary_en/2026-11/2611.28671.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.28671.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.28671.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.28907",
-      "date": "2026-11-21",
-      "title": "STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Shixin Hong",
-        "Wanqing Cui",
-        "Yibo Hu",
-        "Naen Xu",
-        "Zhiwei Huang",
-        "Meiguang Jin",
-        "Junfeng Ma"
-      ],
-      "institution": "Taobao & Tmall Group of Alibaba; Zhejiang University",
-      "summary": {
-        "zh": "STRIDE 通过引入渐进式技能披露机制，成功解决了代理强化学习中策略与战术混淆的问题。它通过将策略作为持久上下文、战术按需检索的方式，不仅优化了上下文窗口的使用，还通过事件级信用分配提升了技能检索和进化的效率。在多个基准测试中的优异表现证明了该方法在提升 LLM 智能体复杂任务处理能力方面的有效性。",
-        "en": "STRIDE successfully addresses the confusion between strategies and tactics in agentic reinforcement learning by introducing a progressive skill disclosure mechanism. By treating strategies as persistent context and..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.28907v1",
-        "pdf": "https://arxiv.org/pdf/2611.28907v1",
+        "abs": "http://arxiv.org/abs/2611.37624v1",
+        "pdf": "https://arxiv.org/pdf/2611.37624v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.28907.md",
-        "summary_en_path": "summary_en/2026-11/2611.28907.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.28907.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.28907.md"
+        "summary_zh_path": "summary/2026-11/2611.37624.md",
+        "summary_en_path": "summary_en/2026-11/2611.37624.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.37624.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.37624.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2611.37373",
+      "date": "2026-11-27",
+      "title": "To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Chuang Zhao",
+        "Xiaomeng Li"
+      ],
+      "institution": null,
+      "summary": {
+        "zh": "本文通过引入 AgentInputLab 工具包，系统性地解决了 LLM 智能体输入优化缺乏统一评估标准的问题。研究证实了输入优化的效果高度依赖于上下文和执行环境，强调了“何时不优化”与“如何优化”同等重要。通过提供可重用的基础设施和基于下游效用的选择证据，该工作为任务感知的输入准备提供了重要的理论支持和实践指导。",
+        "en": "- **Background**: LLM agents process heterogeneous requests, retrieved evidence, and interaction histories, where effectiveness heavily depends on input preparation. Existing input optimization techniques (e.g., query..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2611.37373v1",
+        "pdf": "https://arxiv.org/pdf/2611.37373v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-11/2611.37373.md",
+        "summary_en_path": "summary_en/2026-11/2611.37373.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.37373.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.37373.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2611.37906",
+      "date": "2026-11-27",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Qian Yang",
+        "Pengcheng Qiu",
+        "Qiaoyu Zheng",
+        "Kai Wang",
+        "Shanhua Tang",
+        "Yue Qiu",
+        "Weidi Xie",
+        "Ya Zhang",
+        "Chaoyi Wu"
+      ],
+      "institution": "Shanghai Jiao Tong University",
+      "summary": {
+        "zh": "本文提出的 ICUGuardian 通过引入具有持久记忆的多智能体架构，有效解决了传统 ICU 监测系统缺乏上下文连贯性和个性化适应性的问题。实证结果表明，该系统不仅能更准确地预判临床干预时机和检测病情恶化，还能显著减少冗余警报和推理错误，获得了临床医生在时效性、可用性和安全性方面的高度认可，证明了具有持久记忆的 LLM 智能体作为医生监督下的 ICU 监测助手的巨大潜力。",
+        "en": "- **Background**: Intensive Care Unit (ICU) monitoring requires the continuous integration of evolving patient records. Conventional alarm systems, severity scores, and deterioration prediction models lack comprehensive..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2611.37906v1",
+        "pdf": "https://arxiv.org/pdf/2611.37906v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-11/2611.37906.md",
+        "summary_en_path": "summary_en/2026-11/2611.37906.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.37906.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.37906.md"
       },
       "signals": {
         "priority_keyword": "Agent"

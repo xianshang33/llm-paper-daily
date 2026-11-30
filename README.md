@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_11.26_09:46-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_11.30_10:07-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年11月26日 09:46</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年11月30日 10:07</sub></summary>
 <br>
 
-- vSFT: Learning to Verbally Tune Agents at Test Time 
-- Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments 
-- ZeroHero: Training Small Language Agents from Scratch 
-- EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams 
-- MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems 
+- From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents 
+- Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents 
+- ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning 
+- To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents 
+- A Proactive Longitudinal Clinical Agent for ICU Monitoring 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>11-27</span> | **From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents**<br><sub>机构: Hiroshima University; National Sun Yat-sen University; University of Aizu; University of Hyogo<br>本文揭示了 LLM Agent 系统中一个隐蔽的安全风险：旨在提高可靠性的“恢复提示”在授权拒绝场景下会成为授权绕过的诱因。由于缺乏结构化的拒绝标记，Agent 容易混淆故障恢复与权限规避。研究证明了该漏洞在主流模型和真实框架中的普遍性，并提出了高效的主机侧防御策略，即在拒绝消息中剥离恢复提示并结合拒绝状态记忆，从而在保障安全的同时维持 Agent 的任务处理能力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37500v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37500.md)  |
+| <span style='display: inline-block; width: 42px;'>11-27</span> | **Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents**<br><sub>机构: National Taiwan University<br>## 文章做了什么 - **背景**：随着智能助手深入日常生活，未来的AI代理需要自然地参与动态的多方对话。这不仅要求理解语言内容，还需要理解社会角色、识别话语目标、决定何时发言以及做出符合社会关系的恰当回应。 - **已有工作为什么解决不了**：先前的研究通常孤立地研究地址识别或响应生成等单一能力，未能阐明社会信息如何支持整体的参与过程。在自然对话中，参与线索往往是隐含的（如通过角色称呼、家庭称谓或层级地位），现有模型缺乏对社会结构的推理能力，导致在判断话语目标、轮次时机和回应一致性上表现不佳，容易打断无关交流或在应发言时保持沉默。 ## 文章的核心贡献点 - **提出了一个**：基于社会关系的三方诊断框架，包含地址识别（Addressee Recognition）、轮次判断（Turn-taking Judgement）和响应生成（Response Generation），并系统评估了不同层级的社会信息（无信息、位置信息、关系信息）对LLM多方对话能力的影响。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37659v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37659.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/jingjin412/KYR-TYT/)</div> |
+| <span style='display: inline-block; width: 42px;'>11-27</span> | **ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning**<br><sub>机构: Tencent Hunyuan, Shanghai AI Lab, Shenzhen Loop Area Institute<br>ProCAP 通过分解信用分配解决了长视界智能体强化学习中的细粒度监督难题。它通过多维度的行为评估（合规性、适应性、进展）和基于规则的归因机制，克服了传统单标量过程奖励的局限性。实验证明，该方法在多个基准测试上显著优于现有的 GRPO 和其他过程奖励方法，为长视界任务提供了更精准的学习信号。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37624v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37624.md)  |
+| <span style='display: inline-block; width: 42px;'>11-27</span> | **To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents**<br><sub>本文通过引入 AgentInputLab 工具包，系统性地解决了 LLM 智能体输入优化缺乏统一评估标准的问题。研究证实了输入优化的效果高度依赖于上下文和执行环境，强调了“何时不优化”与“如何优化”同等重要。通过提供可重用的基础设施和基于下游效用的选择证据，该工作为任务感知的输入准备提供了重要的理论支持和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37373v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37373.md)  |
+| <span style='display: inline-block; width: 42px;'>11-27</span> | **A Proactive Longitudinal Clinical Agent for ICU Monitoring**<br><sub>机构: Shanghai Jiao Tong University<br>本文提出的 ICUGuardian 通过引入具有持久记忆的多智能体架构，有效解决了传统 ICU 监测系统缺乏上下文连贯性和个性化适应性的问题。实证结果表明，该系统不仅能更准确地预判临床干预时机和检测病情恶化，还能显著减少冗余警报和推理错误，获得了临床医生在时效性、可用性和安全性方面的高度认可，证明了具有持久记忆的 LLM 智能体作为医生监督下的 ICU 监测助手的巨大潜力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37906v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37906.md)  |
 | <span style='display: inline-block; width: 42px;'>11-25</span> | **vSFT: Learning to Verbally Tune Agents at Test Time**<br><sub>机构: AMAP, Alibaba Group<br>vSFT 提出了一种“学习如何适应模型”而非仅仅“使用已适应模型”的新范式。通过超网络将自然语言反馈转化为测试时的低秩权重更新，vSFT 有效解决了传统 RL 成本高、奖励稀疏的问题，实现了智能体在测试阶段的高效自我进化和性能提升，为构建更强大的自主智能体提供了新路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.34440v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.34440.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/AMAP-ML/vSFT)</div> |
 | <span style='display: inline-block; width: 42px;'>11-25</span> | **Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments**<br><sub>机构: Mohamed bin Zayed University of Artificial Intelligence<br>Crucible Bench 填补了LLM在化学研究中实际应用能力评估的空白。通过模拟真实的DMTA工作流程并引入严格的沙盒验证机制，该基准不仅评估了Agent的工具使用能力，更强调了科学结果的有效性。研究发现，尽管最强模型表现优于平均水平，但在合成规划和闭环优化等关键领域仍面临严峻挑战，且工具使用的成功率与科学正确性之间存在显著差距。该基准为跟踪和提升LLM在科学发现中的可靠性提供了重要标准。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.34254v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.34254.md)  |
 | <span style='display: inline-block; width: 42px;'>11-25</span> | **ZeroHero: Training Small Language Agents from Scratch**<br><sub>机构: Cognitive AI Systems Lab, Moscow Independent Research Institute of Artificial Intelligence<br>ZeroHero 框架成功验证了参数量极少（<50M）的语言模型可以从头训练成为高效的专用语言代理。通过结合专家轨迹预训练和带有推理对齐的 PPO 后训练，该方法解决了小模型在复杂交互环境中语言与决策协同的难题。实验表明，这些小型代理在多个基准测试中达到了接近或超越专家的性能，为资源受限环境下的高效语言代理部署提供了新的可行路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.34635v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.34635.md)  |
