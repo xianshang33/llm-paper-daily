@@ -1,57 +1,44 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-11-30T17:18:07.660616+00:00",
-  "run_date": "2026-11-26",
+  "generated_at": "2026-12-01T17:41:12.662093+00:00",
+  "run_date": "2026-11-30",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2611.36706",
-      "date": "2026-11-26",
-      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "id": "arxiv:2611.41691",
+      "date": "2026-11-30",
+      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Litong Liu",
-        "Tianxin Wei",
-        "Yuanchen Bei",
-        "Sikai Cheng",
-        "Xuying Ning",
-        "Zihao Li",
-        "Zhining Liu",
-        "Jiaru Zou",
-        "Haonan Wang",
-        "Zhenrui Yue",
-        "Dongqi Fu",
-        "Jianhui Sun",
-        "Haixu Ma",
-        "Yao Zhang",
-        "Qifei Wang",
-        "Ruiyi Li",
-        "Serena Li",
-        "Xiangjun Fan",
-        "Bo Peng",
-        "Weiwei Li",
-        "Lizhu Zhang"
+        "Olabode Ajenifujah",
+        "Zhiqiao Dong",
+        "Baris Erol",
+        "Hassan Ghassemi-Armaki",
+        "Alp Ozdemir",
+        "Jorge F. Arinez",
+        "Jeffrey A. Abell",
+        "Chenhui Shao"
       ],
-      "institution": "Georgia Institute of Technology, Meta AI, University of Illinois Urbana-Champaign, Stanford University, National University of Singapore",
+      "institution": "University of Michigan; General Motors Global Research & Development",
       "summary": {
-        "zh": "MemRSI 解决了传统 RL 记忆学习中固定 harness 限制策略进一步优化的问题。通过引入递归策略-harness 进化机制，代理能够自我诊断并动态调整学习环境，从而在多模态长期记忆任务中实现了显著的性能提升和强大的零样本泛化能力，为构建自适应个性化代理提供了新范式。",
-        "en": "- **Background**: Effective memory management is crucial for LLM agents in long-horizon interactions (e.g., personal assistants) to leverage historical data and adapt to evolving user needs. Reinforcement Learning (RL)..."
+        "zh": "本文强调了评估制造决策代理时，必须进行轨迹级的编排行为审计，而不仅仅关注最终任务准确率。发布的评估框架、任务和轨迹日志可公开获取，该方法可扩展至任何具有固定监控模型和可计算决策规则的制造流程，为LLM代理在工业环境中的可靠部署提供了重要的基准和分析工具。",
+        "en": "- **Background**: LLM agents calling external tools are increasingly proposed for manufacturing decision support, yet there is limited systematic understanding of their orchestration reliability, failure modes, and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.36706v1",
-        "pdf": "https://arxiv.org/pdf/2611.36706v1",
+        "abs": "http://arxiv.org/abs/2611.41691v1",
+        "pdf": "https://arxiv.org/pdf/2611.41691v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.36706.md",
-        "summary_en_path": "summary_en/2026-11/2611.36706.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.36706.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.36706.md"
+        "summary_zh_path": "summary/2026-11/2611.41691.md",
+        "summary_en_path": "summary_en/2026-11/2611.41691.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41691.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41691.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -68,40 +55,72 @@
       }
     },
     {
-      "id": "arxiv:2611.36517",
-      "date": "2026-11-26",
-      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "id": "arxiv:2611.41434",
+      "date": "2026-11-30",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiahao Lu",
-        "Shicheng Fang",
-        "Jiajun Chen",
-        "Chuanyuan Tan",
-        "Chunbiao Feng",
-        "JingJing Gong",
-        "Yining Zheng",
-        "Yuxin Wang",
-        "Xipeng Qiu"
+        "Dongrui Liu",
+        "Qingyu Liu",
+        "Tianyi Zhou",
+        "Donghang Duan",
+        "Yilian Shi",
+        "Qinghua Mao",
+        "Yu Li",
+        "Xinhao Li",
+        "Haoyu Wang",
+        "Dadi Guo",
+        "Zhonghao Yang",
+        "Jiachen Ma",
+        "Peng Huang",
+        "Xingbang He",
+        "Ruiyang Qin",
+        "Peng Wang",
+        "Leitao Yuan",
+        "Yuejin Xie",
+        "Jinchen He",
+        "Ning Wu",
+        "Junfeng Fang",
+        "Yueming Lyu",
+        "Wen Shen",
+        "Wenjie Wang",
+        "Le Yang",
+        "Qiaosheng Zhang",
+        "Xiang Wang",
+        "Bo Zhang",
+        "Mingjie Li",
+        "Yinpeng Dong",
+        "Zhuosheng Zhang",
+        "Zhongjie Ba",
+        "Shangding Gu",
+        "Jie Zhang",
+        "Na Zou",
+        "Tianhang Zheng",
+        "Quanshi Zhang",
+        "Xingjun Ma",
+        "Hui Xue",
+        "Xiangnan He",
+        "Xia Hu"
       ],
-      "institution": "Shanghai Innovation Institute, Fudan University",
+      "institution": "Shanghai Artificial Intelligence Laboratory",
       "summary": {
-        "zh": "ZETA 通过创新的双系统架构和双路径推理基础设施，成功突破了现有游戏代理在实时性和长程推理上的瓶颈。它不仅在《GTA V》中实现了长达20小时的主线通关，还展现了对《GTA VI》的泛化潜力。该工作发布了代理框架、推理基础设施以及珍贵的《GTA VI》游戏轨迹数据，为推动世界模型和 AGI 在游戏环境中的研究做出了重要贡献。",
-        "en": "- **Background**: Frontier AAA open-world games (e.g., GTA V) serve as challenging testbeds for Artificial General Intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in..."
+        "zh": "AgentDoG2 提供了一个针对长程智能体任务中涌现风险的高效对齐框架。通过构建专门的基准 ATBench-Pro 和攻击环境 ManipulationArena，并结合高效的小型化安全评估模型，该工作不仅解决了长程任务中隐蔽风险难以检测的问题，还大幅提升了评估效率，为智能体的安全部署提供了实用的解决方案。",
+        "en": "AgentDoG2 provides an efficient alignment framework for emergent risks in long-horizon agent tasks. By constructing specialized benchmarks (ATBench-Pro) and attack environments (ManipulationArena), and combining them..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.36517v1",
-        "pdf": "https://arxiv.org/pdf/2611.36517v1",
-        "github": "https://github.com/OpenMOSS/MOSS-ZETA"
+        "abs": "http://arxiv.org/abs/2611.41434v1",
+        "pdf": "https://arxiv.org/pdf/2611.41434v1",
+        "github": "https://github.com/AI45Lab/AgentDoG"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.36517.md",
-        "summary_en_path": "summary_en/2026-11/2611.36517.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.36517.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.36517.md"
+        "summary_zh_path": "summary/2026-11/2611.41434.md",
+        "summary_en_path": "summary_en/2026-11/2611.41434.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41434.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41434.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -118,137 +137,129 @@
       }
     },
     {
-      "id": "arxiv:2611.36351",
-      "date": "2026-11-26",
-      "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+      "id": "arxiv:2611.41382",
+      "date": "2026-11-30",
+      "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yusong Sun",
-        "Jingtan Chen",
-        "Zixuan Zhang",
-        "Jay Li",
-        "Haoyi Wu",
-        "Yang Xiao",
-        "Wenyang Hui",
-        "Shujun Liu",
-        "Lichi Zhang",
-        "Chengyue Jiang",
-        "Chuan Mu"
+        "Maryem Jlassi",
+        "Hadi Hasan",
+        "Ali Chehab"
       ],
-      "institution": "AllSpark Team",
+      "institution": "ESPRIT School of Engineering; American University of Beirut",
       "summary": {
-        "zh": "GameAtlas 通过回归游戏开发的基础环节，提供了一个细粒度、可解释且支持迭代评估的基准测试。它揭示了当前 LLM 代理在处理精确视觉编码和复杂空间推理任务时的局限性，强调了从“一次性生成”向“可迭代、可验证的专业工作流”评估范式转变的重要性。",
-        "en": "- **Background**: Game development serves as a compelling showcase for frontier coding agents, demanding long-horizon visual coding and spatial reasoning with immediately visible results. Professional game development..."
+        "zh": "本文针对多智能体系统中共享内存的冲突解决难题，提出了CRT这一确定性中间件方案。通过摒弃对LLM判断的依赖，采用基于证据和历史的确定性评分机制，并创新性地引入“弃权”策略来处理模糊冲突，CRT有效解决了传统方法中存在的非确定性、易受操纵和静默数据损坏问题。实验证明，尽管牺牲了一定的覆盖率，但CRT显著降低了错误覆盖率，提升了系统的可审计性和数据一致性，为高可靠性多智能体系统的内存管理提供了新思路。",
+        "en": "This paper addresses the challenge of conflict resolution in shared memory for multi-agent systems by proposing CRT, a deterministic middleware. By eliminating reliance on LLM judgments and employing a deterministic..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.36351v1",
-        "pdf": "https://arxiv.org/pdf/2611.36351v1",
-        "github": "https://github.com/AllSpark-Research/GameAtlas"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.36351.md",
-        "summary_en_path": "summary_en/2026-11/2611.36351.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.36351.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.36351.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.36644",
-      "date": "2026-11-26",
-      "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Feng Luo",
-        "Yang Zhang",
-        "Yujian Liu",
-        "Shiyu Chang",
-        "Mayank Darbari",
-        "Liangjie Hong",
-        "Liang Wu"
-      ],
-      "institution": "UC Santa Barbara, MIT-IBM Watson AI Lab, Nokia",
-      "summary": {
-        "zh": "MMPact 解决了多模态LLM智能体在长程任务中面临的上下文压缩难题。通过引入自主的模态选择和图像压缩机制，它克服了纯文本摘要丢失关键视觉信息的局限性。结合新提出的 TraVQA 基准，实验证明 MMPact 能在有限的Token预算下，显著提升智能体对当前及未来任务的处理能力，是多模态智能体长期记忆管理的重要进展。",
-        "en": "MMPact addresses the context compaction challenge for multimodal LLM agents in long-horizon tasks. By introducing autonomous modality selection and image compression, it overcomes the limitations of text-only summaries..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.36644v1",
-        "pdf": "https://arxiv.org/pdf/2611.36644v1",
-        "github": "https://github.com/UCSB-NLP-Chang/MMPact"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.36644.md",
-        "summary_en_path": "summary_en/2026-11/2611.36644.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.36644.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.36644.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.36650",
-      "date": "2026-11-26",
-      "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Victor Barres",
-        "Bharat Mekala",
-        "Aden Barton",
-        "Harin Lim",
-        "Leonardo Montes Quiliche",
-        "Ryan Silva"
-      ],
-      "institution": null,
-      "summary": {
-        "zh": "CoworkerBench 填补了 AI Agent 在组织行为评估领域的空白，强调了“组织难度”是 Agent 融入职场的主要障碍。研究表明，当前最先进的 Agent 虽然在技术任务上表现优异，但在理解权限边界、保持谨慎和公平方面仍不可靠。通用智能的提升并不能自动转化为良好的组织行为规范，因此需要专门的基准来独立衡量和优化 Agent 的社会性与合规性能力。",
-        "en": "- **Background**: Most current AI Agent benchmarks focus on technical task completion, ignoring that the true difficulty of work often stems from \"organizational\" factors—interactions with colleagues, authority..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.36650v1",
-        "pdf": "https://arxiv.org/pdf/2611.36650v1",
+        "abs": "http://arxiv.org/abs/2611.41382v1",
+        "pdf": "https://arxiv.org/pdf/2611.41382v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.36650.md",
-        "summary_en_path": "summary_en/2026-11/2611.36650.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.36650.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.36650.md"
+        "summary_zh_path": "summary/2026-11/2611.41382.md",
+        "summary_en_path": "summary_en/2026-11/2611.41382.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41382.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41382.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2611.41685",
+      "date": "2026-11-30",
+      "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Zheng Jiang",
+        "Fang Niu",
+        "Yong Yan",
+        "Fangzhou Xiong",
+        "Xinjie Lin",
+        "Yuzhao Peng",
+        "Deyao Hong",
+        "Houde Qian",
+        "Huan-ang Gao",
+        "Lifeng Sun"
+      ],
+      "institution": "Tsinghua University",
+      "summary": {
+        "zh": "本文指出了当前 LLM 智能体基准测试在模拟真实专业工作方面的不足，特别是时间和空间维度上的挑战。通过提出 FrontierCowork 基准，文章系统地评估了智能体在六大专业领域的表现。结果显示，即使是最先进的系统也难以完全胜任复杂的真实工作任务，强调了未来在长程规划、动态适应和多模态协同方面研究的必要性。",
+        "en": "- **Background**: AI systems are shifting from answering questions to directly executing professional tasks (e.g., financial reconciliation, project coordination). \"Cowork agents\" that plan, operate real applications,..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2611.41685v1",
+        "pdf": "https://arxiv.org/pdf/2611.41685v1",
+        "github": "https://github.com/nf202/FrontierCowork"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-11/2611.41685.md",
+        "summary_en_path": "summary_en/2026-11/2611.41685.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41685.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41685.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2611.41869",
+      "date": "2026-11-30",
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Lyuxin David Zhang",
+        "Dan Roth",
+        "Tomer Wolfson"
+      ],
+      "institution": "University of Pennsylvania, Oracle AI",
+      "summary": {
+        "zh": "本文引入了 MExAS 基准，填补了智能体搜索领域中关于穷尽式搜索评估的空白。通过在四个高风险领域的广泛实验，研究揭示了当前最先进的 LLM 智能体在确保搜索结果完整性方面存在显著不足，且缺乏对自身局限性的诚实认知。这项工作为未来开发更可靠、更透明的智能体搜索系统提供了重要的评估工具和洞察。",
+        "en": "- **Background**: Language model-powered agents have become popular for querying document corpora, enabling easy access to vast data. However, prior research has largely focused on extracting evidence from a few..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2611.41869v1",
+        "pdf": "https://arxiv.org/pdf/2611.41869v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-11/2611.41869.md",
+        "summary_en_path": "summary_en/2026-11/2611.41869.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41869.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41869.md"
       },
       "signals": {
         "priority_keyword": "Agent"

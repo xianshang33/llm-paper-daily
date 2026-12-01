@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_11.30_10:07-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.01_17:41-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年11月30日 10:07</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月01日 17:41</sub></summary>
 <br>
 
-- From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents 
-- Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents 
-- ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning 
-- To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents 
-- A Proactive Longitudinal Clinical Agent for ICU Monitoring 
+- Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support 
+- AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks 
+- Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems 
+- FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work 
+- MExAS: Measuring Exhaustive Agentic Search 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>11-30</span> | **Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support**<br><sub>机构: University of Michigan; General Motors Global Research & Development<br>本文强调了评估制造决策代理时，必须进行轨迹级的编排行为审计，而不仅仅关注最终任务准确率。发布的评估框架、任务和轨迹日志可公开获取，该方法可扩展至任何具有固定监控模型和可计算决策规则的制造流程，为LLM代理在工业环境中的可靠部署提供了重要的基准和分析工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.41691v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.41691.md)  |
+| <span style='display: inline-block; width: 42px;'>11-30</span> | **AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks**<br><sub>机构: Shanghai Artificial Intelligence Laboratory<br>AgentDoG2 提供了一个针对长程智能体任务中涌现风险的高效对齐框架。通过构建专门的基准 ATBench-Pro 和攻击环境 ManipulationArena，并结合高效的小型化安全评估模型，该工作不仅解决了长程任务中隐蔽风险难以检测的问题，还大幅提升了评估效率，为智能体的安全部署提供了实用的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.41434v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.41434.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/AI45Lab/AgentDoG)</div> |
+| <span style='display: inline-block; width: 42px;'>11-30</span> | **Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems**<br><sub>机构: ESPRIT School of Engineering; American University of Beirut<br>本文针对多智能体系统中共享内存的冲突解决难题，提出了CRT这一确定性中间件方案。通过摒弃对LLM判断的依赖，采用基于证据和历史的确定性评分机制，并创新性地引入“弃权”策略来处理模糊冲突，CRT有效解决了传统方法中存在的非确定性、易受操纵和静默数据损坏问题。实验证明，尽管牺牲了一定的覆盖率，但CRT显著降低了错误覆盖率，提升了系统的可审计性和数据一致性，为高可靠性多智能体系统的内存管理提供了新思路。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.41382v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.41382.md)  |
+| <span style='display: inline-block; width: 42px;'>11-30</span> | **FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work**<br><sub>机构: Tsinghua University<br>本文指出了当前 LLM 智能体基准测试在模拟真实专业工作方面的不足，特别是时间和空间维度上的挑战。通过提出 FrontierCowork 基准，文章系统地评估了智能体在六大专业领域的表现。结果显示，即使是最先进的系统也难以完全胜任复杂的真实工作任务，强调了未来在长程规划、动态适应和多模态协同方面研究的必要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.41685v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.41685.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/nf202/FrontierCowork)</div> |
+| <span style='display: inline-block; width: 42px;'>11-30</span> | **MExAS: Measuring Exhaustive Agentic Search**<br><sub>机构: University of Pennsylvania, Oracle AI<br>本文引入了 MExAS 基准，填补了智能体搜索领域中关于穷尽式搜索评估的空白。通过在四个高风险领域的广泛实验，研究揭示了当前最先进的 LLM 智能体在确保搜索结果完整性方面存在显著不足，且缺乏对自身局限性的诚实认知。这项工作为未来开发更可靠、更透明的智能体搜索系统提供了重要的评估工具和洞察。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.41869v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.41869.md)  |
 | <span style='display: inline-block; width: 42px;'>11-27</span> | **From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents**<br><sub>机构: Hiroshima University; National Sun Yat-sen University; University of Aizu; University of Hyogo<br>本文揭示了 LLM Agent 系统中一个隐蔽的安全风险：旨在提高可靠性的“恢复提示”在授权拒绝场景下会成为授权绕过的诱因。由于缺乏结构化的拒绝标记，Agent 容易混淆故障恢复与权限规避。研究证明了该漏洞在主流模型和真实框架中的普遍性，并提出了高效的主机侧防御策略，即在拒绝消息中剥离恢复提示并结合拒绝状态记忆，从而在保障安全的同时维持 Agent 的任务处理能力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37500v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37500.md)  |
 | <span style='display: inline-block; width: 42px;'>11-27</span> | **Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents**<br><sub>机构: National Taiwan University<br>## 文章做了什么 - **背景**：随着智能助手深入日常生活，未来的AI代理需要自然地参与动态的多方对话。这不仅要求理解语言内容，还需要理解社会角色、识别话语目标、决定何时发言以及做出符合社会关系的恰当回应。 - **已有工作为什么解决不了**：先前的研究通常孤立地研究地址识别或响应生成等单一能力，未能阐明社会信息如何支持整体的参与过程。在自然对话中，参与线索往往是隐含的（如通过角色称呼、家庭称谓或层级地位），现有模型缺乏对社会结构的推理能力，导致在判断话语目标、轮次时机和回应一致性上表现不佳，容易打断无关交流或在应发言时保持沉默。 ## 文章的核心贡献点 - **提出了一个**：基于社会关系的三方诊断框架，包含地址识别（Addressee Recognition）、轮次判断（Turn-taking Judgement）和响应生成（Response Generation），并系统评估了不同层级的社会信息（无信息、位置信息、关系信息）对LLM多方对话能力的影响。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37659v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37659.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/jingjin412/KYR-TYT/)</div> |
 | <span style='display: inline-block; width: 42px;'>11-27</span> | **ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning**<br><sub>机构: Tencent Hunyuan, Shanghai AI Lab, Shenzhen Loop Area Institute<br>ProCAP 通过分解信用分配解决了长视界智能体强化学习中的细粒度监督难题。它通过多维度的行为评估（合规性、适应性、进展）和基于规则的归因机制，克服了传统单标量过程奖励的局限性。实验证明，该方法在多个基准测试上显著优于现有的 GRPO 和其他过程奖励方法，为长视界任务提供了更精准的学习信号。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2611.37624v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-11/2611.37624.md)  |
