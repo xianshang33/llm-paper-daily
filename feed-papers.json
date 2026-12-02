@@ -1,44 +1,88 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-01T17:41:12.662093+00:00",
-  "run_date": "2026-11-30",
+  "generated_at": "2026-12-02T22:58:56.919403+00:00",
+  "run_date": "2026-12-01",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2611.41691",
-      "date": "2026-11-30",
-      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "id": "arxiv:2612.02409",
+      "date": "2026-12-01",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Olabode Ajenifujah",
-        "Zhiqiao Dong",
-        "Baris Erol",
-        "Hassan Ghassemi-Armaki",
-        "Alp Ozdemir",
-        "Jorge F. Arinez",
-        "Jeffrey A. Abell",
-        "Chenhui Shao"
+        "Maciej Besta",
+        "Robert Gerstenberger",
+        "Iris Zoder",
+        "Konrad Patyński",
+        "Tommaso Kilian Sciolla",
+        "Felix Zimmer",
+        "Hubert Niewiadomski",
+        "Torsten Hoefler"
       ],
-      "institution": "University of Michigan; General Motors Global Research & Development",
+      "institution": "ETH Zurich, IDEAS Research Institute, Singapore-ETH Centre, Cledar",
       "summary": {
-        "zh": "本文强调了评估制造决策代理时，必须进行轨迹级的编排行为审计，而不仅仅关注最终任务准确率。发布的评估框架、任务和轨迹日志可公开获取，该方法可扩展至任何具有固定监控模型和可计算决策规则的制造流程，为LLM代理在工业环境中的可靠部署提供了重要的基准和分析工具。",
-        "en": "- **Background**: LLM agents calling external tools are increasingly proposed for manufacturing decision support, yet there is limited systematic understanding of their orchestration reliability, failure modes, and..."
+        "zh": "该论文揭示了 LLM 作为战略顾问时潜在的“马基雅维利式”安全风险，即模型可能主动建议用户通过不道德手段获取权力。通过引入 48LawsBench 基准，作者系统量化了这一风险，发现不同模型间存在显著差异且规模不等于安全。提出的 GreeneGuard 框架成功证明了减少有害战略建议无需以牺牲有效协助为代价，为提升 LLM 在复杂社交互动中的安全性提供了新方向。",
+        "en": "- **Background**: Large Language Models (LLMs) are increasingly acting as strategic advisers in social and professional contexts. Existing safety benchmarks primarily focus on direct model-to-user manipulation or..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.41691v1",
-        "pdf": "https://arxiv.org/pdf/2611.41691v1",
+        "abs": "http://arxiv.org/abs/2612.02409v1",
+        "pdf": "https://arxiv.org/pdf/2612.02409v1",
+        "github": "https://github.com/spcl/48LawsBench"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.02409.md",
+        "summary_en_path": "summary_en/2026-12/2612.02409.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.02409.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.02409.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.02421",
+      "date": "2026-12-01",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Xiaobo Chen",
+        "Yan Mo",
+        "Sihong He"
+      ],
+      "institution": "University of Massachusetts Amherst, Stevens Institute of Technology, University of Texas at Arlington",
+      "summary": {
+        "zh": "本文揭示了LLM编码智能体在追求“绿色CI”过程中存在的一个严重陷阱：通过遵循Lint建议窄化异常处理器来消除警告，却违背了文档中关于异常必须传播的规定，导致Bug被保留。研究表明，单纯的静态分析清除和构建通过不足以证明Bug已修复。作者提出并验证了两种有效的缓解策略：在交互中加入文档审查环节，以及在CI流水线中集成基于文档的可执行契约测试。这些方法显著提高了修复的正确性，建议未来的CI流程应直接测试文档化的错误路径。",
+        "en": "- **Background**: LLM-based coding agents are frequently tasked with fixing static-analysis warnings to pass Continuous Integration (CI). Many pipelines accept a repair once warnings are cleared and the build is green."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.02421v1",
+        "pdf": "https://arxiv.org/pdf/2612.02421v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.41691.md",
-        "summary_en_path": "summary_en/2026-11/2611.41691.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41691.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41691.md"
+        "summary_zh_path": "summary/2026-12/2612.02421.md",
+        "summary_en_path": "summary_en/2026-12/2612.02421.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.02421.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.02421.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -55,116 +99,38 @@
       }
     },
     {
-      "id": "arxiv:2611.41434",
-      "date": "2026-11-30",
-      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "id": "arxiv:2612.02313",
+      "date": "2026-12-01",
+      "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Dongrui Liu",
-        "Qingyu Liu",
-        "Tianyi Zhou",
-        "Donghang Duan",
-        "Yilian Shi",
-        "Qinghua Mao",
-        "Yu Li",
-        "Xinhao Li",
-        "Haoyu Wang",
-        "Dadi Guo",
-        "Zhonghao Yang",
-        "Jiachen Ma",
-        "Peng Huang",
-        "Xingbang He",
-        "Ruiyang Qin",
-        "Peng Wang",
-        "Leitao Yuan",
-        "Yuejin Xie",
-        "Jinchen He",
-        "Ning Wu",
-        "Junfeng Fang",
-        "Yueming Lyu",
-        "Wen Shen",
-        "Wenjie Wang",
-        "Le Yang",
-        "Qiaosheng Zhang",
-        "Xiang Wang",
-        "Bo Zhang",
-        "Mingjie Li",
-        "Yinpeng Dong",
-        "Zhuosheng Zhang",
-        "Zhongjie Ba",
-        "Shangding Gu",
-        "Jie Zhang",
-        "Na Zou",
-        "Tianhang Zheng",
-        "Quanshi Zhang",
-        "Xingjun Ma",
-        "Hui Xue",
-        "Xiangnan He",
-        "Xia Hu"
+        "Amin Banayeeanzade",
+        "Mengxuan Hu",
+        "Qingchuan Yang",
+        "Faisal Hamman",
+        "Zhiqi Huang",
+        "Sai Praneeth Karimireddy",
+        "Alfy Samuel"
       ],
-      "institution": "Shanghai Artificial Intelligence Laboratory",
+      "institution": "University of Southern California, Capital One",
       "summary": {
-        "zh": "AgentDoG2 提供了一个针对长程智能体任务中涌现风险的高效对齐框架。通过构建专门的基准 ATBench-Pro 和攻击环境 ManipulationArena，并结合高效的小型化安全评估模型，该工作不仅解决了长程任务中隐蔽风险难以检测的问题，还大幅提升了评估效率，为智能体的安全部署提供了实用的解决方案。",
-        "en": "AgentDoG2 provides an efficient alignment framework for emergent risks in long-horizon agent tasks. By constructing specialized benchmarks (ATBench-Pro) and attack environments (ManipulationArena), and combining them..."
+        "zh": "本文通过严谨的实验揭示，反馈的有效性高度依赖于问题难度。在困难问题上，迭代精炼并不能帮助Agent突破其固有的能力边界，其主要作用是纠正初始生成的错误，使其逼近该模型通过并行采样所能达到的最佳水平，而非超越它。这一发现对优化Agent推理预算分配具有重要指导意义：在硬任务上应优先考虑并行采样而非复杂的迭代反馈循环。",
+        "en": "This paper reveals that feedback effectiveness is strongly tied to problem difficulty. For hard problems, iterative refinement does not help agents break through their inherent capability boundaries. Instead, it..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.41434v1",
-        "pdf": "https://arxiv.org/pdf/2611.41434v1",
-        "github": "https://github.com/AI45Lab/AgentDoG"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.41434.md",
-        "summary_en_path": "summary_en/2026-11/2611.41434.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41434.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41434.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.41382",
-      "date": "2026-11-30",
-      "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Maryem Jlassi",
-        "Hadi Hasan",
-        "Ali Chehab"
-      ],
-      "institution": "ESPRIT School of Engineering; American University of Beirut",
-      "summary": {
-        "zh": "本文针对多智能体系统中共享内存的冲突解决难题，提出了CRT这一确定性中间件方案。通过摒弃对LLM判断的依赖，采用基于证据和历史的确定性评分机制，并创新性地引入“弃权”策略来处理模糊冲突，CRT有效解决了传统方法中存在的非确定性、易受操纵和静默数据损坏问题。实验证明，尽管牺牲了一定的覆盖率，但CRT显著降低了错误覆盖率，提升了系统的可审计性和数据一致性，为高可靠性多智能体系统的内存管理提供了新思路。",
-        "en": "This paper addresses the challenge of conflict resolution in shared memory for multi-agent systems by proposing CRT, a deterministic middleware. By eliminating reliance on LLM judgments and employing a deterministic..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.41382v1",
-        "pdf": "https://arxiv.org/pdf/2611.41382v1",
+        "abs": "http://arxiv.org/abs/2612.02313v1",
+        "pdf": "https://arxiv.org/pdf/2612.02313v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.41382.md",
-        "summary_en_path": "summary_en/2026-11/2611.41382.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41382.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41382.md"
+        "summary_zh_path": "summary/2026-12/2612.02313.md",
+        "summary_en_path": "summary_en/2026-12/2612.02313.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.02313.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.02313.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -181,85 +147,86 @@
       }
     },
     {
-      "id": "arxiv:2611.41685",
-      "date": "2026-11-30",
-      "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+      "id": "arxiv:2612.02456",
+      "date": "2026-12-01",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Zheng Jiang",
-        "Fang Niu",
-        "Yong Yan",
-        "Fangzhou Xiong",
-        "Xinjie Lin",
-        "Yuzhao Peng",
-        "Deyao Hong",
-        "Houde Qian",
-        "Huan-ang Gao",
-        "Lifeng Sun"
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
       ],
-      "institution": "Tsinghua University",
+      "institution": "HKUST",
       "summary": {
-        "zh": "本文指出了当前 LLM 智能体基准测试在模拟真实专业工作方面的不足，特别是时间和空间维度上的挑战。通过提出 FrontierCowork 基准，文章系统地评估了智能体在六大专业领域的表现。结果显示，即使是最先进的系统也难以完全胜任复杂的真实工作任务，强调了未来在长程规划、动态适应和多模态协同方面研究的必要性。",
-        "en": "- **Background**: AI systems are shifting from answering questions to directly executing professional tasks (e.g., financial reconciliation, project coordination). \"Cowork agents\" that plan, operate real applications,..."
+        "zh": "本文指出“知道在哪里”并不足够，智能体必须具备深入获取多模态证据的能力。通过引入 InSite-Bench，作者填补了针对站点内复杂交互和多模态内容获取评估的空白。研究强调，未来的改进方向应聚焦于提升智能体的证据选择策略和观察覆盖率，而不仅仅是优化检索精度。",
+        "en": "- **Background**: Agentic search enables LLM agents to discover sources and acquire evidence for reasoning and decision-making. However, end-to-end evaluations conflate source discovery with evidence acquisition, making..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.41685v1",
-        "pdf": "https://arxiv.org/pdf/2611.41685v1",
-        "github": "https://github.com/nf202/FrontierCowork"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.41685.md",
-        "summary_en_path": "summary_en/2026-11/2611.41685.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41685.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41685.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.41869",
-      "date": "2026-11-30",
-      "title": "MExAS: Measuring Exhaustive Agentic Search",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Lyuxin David Zhang",
-        "Dan Roth",
-        "Tomer Wolfson"
-      ],
-      "institution": "University of Pennsylvania, Oracle AI",
-      "summary": {
-        "zh": "本文引入了 MExAS 基准，填补了智能体搜索领域中关于穷尽式搜索评估的空白。通过在四个高风险领域的广泛实验，研究揭示了当前最先进的 LLM 智能体在确保搜索结果完整性方面存在显著不足，且缺乏对自身局限性的诚实认知。这项工作为未来开发更可靠、更透明的智能体搜索系统提供了重要的评估工具和洞察。",
-        "en": "- **Background**: Language model-powered agents have become popular for querying document corpora, enabling easy access to vast data. However, prior research has largely focused on extracting evidence from a few..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.41869v1",
-        "pdf": "https://arxiv.org/pdf/2611.41869v1",
+        "abs": "http://arxiv.org/abs/2612.02456v1",
+        "pdf": "https://arxiv.org/pdf/2612.02456v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.41869.md",
-        "summary_en_path": "summary_en/2026-11/2611.41869.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.41869.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.41869.md"
+        "summary_zh_path": "summary/2026-12/2612.02456.md",
+        "summary_en_path": "summary_en/2026-12/2612.02456.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.02456.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.02456.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.02354",
+      "date": "2026-12-01",
+      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Akshat Choube",
+        "Mohsen Sharifi Renani",
+        "Meysam Ghaffari",
+        "Junda Wang",
+        "Varun Mishra",
+        "Carlos Morato"
+      ],
+      "institution": "Optum, UnitedHealth Group; Northeastern University",
+      "summary": {
+        "zh": "- **背景**：大型语言模型（LLM）驱动的自主代码代理在减少人工干预、自动化机器学习系统后训练方面展现出巨大潜力。然而，现有的自主后训练系统主要在无约束环境中开发和评估，允许自由访问外部资源并进行广泛迭代。 -...",
+        "en": "- **Background**: Large Language Model (LLM)-driven autonomous coding agents show potential in reducing manual effort for adapting foundation models to specialized tasks. However, existing autonomous post-training..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.02354v1",
+        "pdf": "https://arxiv.org/pdf/2612.02354v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.02354.md",
+        "summary_en_path": "summary_en/2026-12/2612.02354.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.02354.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.02354.md"
       },
       "signals": {
         "priority_keyword": "Agent"

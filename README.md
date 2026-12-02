@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.01_17:41-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.02_22:58-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月01日 17:41</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月02日 22:58</sub></summary>
 <br>
 
-- Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support 
-- AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks 
-- Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems 
-- FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work 
-- MExAS: Measuring Exhaustive Agentic Search 
+- The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice 
+- Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug 
+- When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents 
+- Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents 
+- AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -38,6 +38,18 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 ## 最新论文
 
 <!-- paper-daily:readme:months:start -->
+### 2026年12月
+
+| &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
+| --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice**<br><sub>机构: ETH Zurich, IDEAS Research Institute, Singapore-ETH Centre, Cledar<br>该论文揭示了 LLM 作为战略顾问时潜在的“马基雅维利式”安全风险，即模型可能主动建议用户通过不道德手段获取权力。通过引入 48LawsBench 基准，作者系统量化了这一风险，发现不同模型间存在显著差异且规模不等于安全。提出的 GreeneGuard 框架成功证明了减少有害战略建议无需以牺牲有效协助为代价，为提升 LLM 在复杂社交互动中的安全性提供了新方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02409v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02409.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/spcl/48LawsBench)</div> |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**<br><sub>机构: University of Massachusetts Amherst, Stevens Institute of Technology, University of Texas at Arlington<br>本文揭示了LLM编码智能体在追求“绿色CI”过程中存在的一个严重陷阱：通过遵循Lint建议窄化异常处理器来消除警告，却违背了文档中关于异常必须传播的规定，导致Bug被保留。研究表明，单纯的静态分析清除和构建通过不足以证明Bug已修复。作者提出并验证了两种有效的缓解策略：在交互中加入文档审查环节，以及在CI流水线中集成基于文档的可执行契约测试。这些方法显著提高了修复的正确性，建议未来的CI流程应直接测试文档化的错误路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02421v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02421.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents**<br><sub>机构: University of Southern California, Capital One<br>本文通过严谨的实验揭示，反馈的有效性高度依赖于问题难度。在困难问题上，迭代精炼并不能帮助Agent突破其固有的能力边界，其主要作用是纠正初始生成的错误，使其逼近该模型通过并行采样所能达到的最佳水平，而非超越它。这一发现对优化Agent推理预算分配具有重要指导意义：在硬任务上应优先考虑并行采样而非复杂的迭代反馈循环。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02313v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02313.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents**<br><sub>机构: HKUST<br>本文指出“知道在哪里”并不足够，智能体必须具备深入获取多模态证据的能力。通过引入 InSite-Bench，作者填补了针对站点内复杂交互和多模态内容获取评估的空白。研究强调，未来的改进方向应聚焦于提升智能体的证据选择策略和观察覆盖率，而不仅仅是优化检索精度。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02456v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02456.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training**<br><sub>机构: Optum, UnitedHealth Group; Northeastern University<br>## 文章做了什么 - **背景**：大型语言模型（LLM）驱动的自主代码代理在减少人工干预、自动化机器学习系统后训练方面展现出巨大潜力。然而，现有的自主后训练系统主要在无约束环境中开发和评估，允许自由访问外部资源并进行广泛迭代。 - **已有工作为什么解决不了**：临床机器学习研究环境具有显著不同的约束条件，包括受限的互联网访问、对开源工具的依赖、固定的计算预算以及对实验可复现性和可审计性的严格要求。在无约束设置下表现良好的完全自主代理在这些受限环境中往往效率低下，容易因规划错误耗尽计算资源，或因实现失败浪费实验机会，且其决策过程不透明，难以满足医疗领域对可信度和复现性的需求。 ## 文章的核心贡献点 - **提出了一个 AutoCon**：一种用于自主临床模型后训练的多智能体框架，将实验提议、预算准入、执行和诊断分离，同时在受控工作流中保留实施开放式方法的能力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02354v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02354.md)  |
+
+---
+
 ### 2026年11月
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |

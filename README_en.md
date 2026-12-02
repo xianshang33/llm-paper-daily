@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily Daily Paper Selection</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.01_17:41-success.svg)]() [![Simplified Chinese badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.02_22:58-success.svg)]() [![Simplified Chinese badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -13,14 +13,14 @@
 
 <!-- paper-daily:readme-en:updates:start -->
 <details>
-  <summary>Click to view latest updates. &nbsp;&nbsp;<sub>Update time: 2026-12-01 17:41</sub></summary>
+  <summary>Click to view latest updates. &nbsp;&nbsp;<sub>Update time: 2026-12-02 22:58</sub></summary>
 <br>
 
-- Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support 
-- AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks 
-- Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems 
-- FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work 
-- MExAS: Measuring Exhaustive Agentic Search 
+- The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice 
+- Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug 
+- When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents 
+- Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents 
+- AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training 
 </details>
 <!-- paper-daily:readme-en:updates:end -->
 
@@ -38,6 +38,18 @@ The agent will use the `paper-subscribe` skill from this repo. It only reads the
 </details>
 
 <!-- paper-daily:readme-en:months:start -->
+## 2026-12
+
+| &nbsp;Date&nbsp; | Paper | Links & Summary |
+| --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice**<br><sub>Institution: ETH Zurich, IDEAS Research Institute, Singapore-ETH Centre, Cledar<br>## 1. What the Paper Does - **Background**: Large Language Models (LLMs) are increasingly acting as strategic advisers in social and professional contexts. Existing safety benchmarks primarily focus on direct model-to-user manipulation or deception, overlooking the risk of LLMs acting as "Machiavellian" intermediaries that help users manipulate, outmaneuver, or gain power over third parties.</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02409v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary_en/2026-12/2612.02409.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/spcl/48LawsBench)</div> |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**<br><sub>Institution: University of Massachusetts Amherst, Stevens Institute of Technology, University of Texas at Arlington<br>## 1. What the Paper Did - **Background**: LLM-based coding agents are frequently tasked with fixing static-analysis warnings to pass Continuous Integration (CI). Many pipelines accept a repair once warnings are cleared and the build is green.</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02421v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary_en/2026-12/2612.02421.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents**<br><sub>Institution: University of Southern California, Capital One<br>This paper reveals that feedback effectiveness is strongly tied to problem difficulty. For hard problems, iterative refinement does not help agents break through their inherent capability boundaries. Instead, it primarily aids in recovering from poor initial generations, approaching but not exceeding the best solutions achievable through parallel sampling.</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02313v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary_en/2026-12/2612.02313.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents**<br><sub>Institution: HKUST<br>## 1. What the Paper Does - **Background**: Agentic search enables LLM agents to discover sources and acquire evidence for reasoning and decision-making. However, end-to-end evaluations conflate source discovery with evidence acquisition, making it difficult to diagnose failures that occur after the correct resource has been found.</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02456v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary_en/2026-12/2612.02456.md)  |
+| <span style='display: inline-block; width: 42px;'>12-01</span> | **AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training**<br><sub>Institution: Optum, UnitedHealth Group; Northeastern University<br>## What the Paper Does - **Background**: Large Language Model (LLM)-driven autonomous coding agents show potential in reducing manual effort for adapting foundation models to specialized tasks. However, existing autonomous post-training systems are primarily developed and evaluated in unconstrained settings with free access to external resources. - **Why Existing Work Falls Short**: Clinical machine learning environments impose strict constraints, including restricted internet access, reliance on open-source tools, fixed computational budgets, and requirements for reproducibility and auditability.</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02354v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary_en/2026-12/2612.02354.md)  |
+
+---
+
 ## 2026-11
 
 | &nbsp;Date&nbsp; | Paper | Links & Summary |
