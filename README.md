@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.02_22:58-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.03_05:27-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月02日 22:58</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月03日 05:27</sub></summary>
 <br>
 
-- The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice 
-- Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug 
-- When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents 
-- Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents 
-- AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training 
+- Grounded Policy Learning for Computer Use Agents 
+- Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface 
+- PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation 
+- AutoCache: Agentic Search for LLM Prefix Cache Compression 
+- Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-02</span> | **Grounded Policy Learning for Computer Use Agents**<br><sub>机构: Seoul National University, KAIST<br>该论文指出了当前计算机使用代理在模仿学习中存在的“视觉忽视”问题，即代理往往不看屏幕仅凭记忆行动。作者提出了Grounded Policy Learning (GPL)，通过引入反事实对比学习和屏幕一致性奖励，强制代理关注当前视觉状态。同时提出的CUASense基准为评估代理的视觉 grounding 能力提供了新标准。实验表明，该方法在少量数据下即可显著提升任务成功率和屏幕敏感度。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04357v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04357.md)  |
+| <span style='display: inline-block; width: 42px;'>12-02</span> | **Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface**<br><sub>机构: University of Florida<br>本文系统地研究了LLM代理的多表面攻击问题，指出代理的安全性取决于其最薄弱的攻击面。通过提出的MSA方法和PromptRouter机制，作者证明了攻击面的选择对攻击成功率有决定性影响，并揭示了多表面攻击中的复杂交互效应。研究不仅提升了我们对代理安全边界的理解，还提供了新的基准测试工具，强调了在设计和评估LLM代理安全时需综合考虑所有信息输入渠道的重要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04309v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04309.md)  |
+| <span style='display: inline-block; width: 42px;'>12-02</span> | **PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation**<br><sub>机构: European Space Agency Φ-lab, ESRIN; North Carolina State University<br>PhiLiveBench 填补了地球观测领域缺乏动态、综合性智能体基准的空白。通过引入 MCP 支持和细粒度的多维评估机制（区分轨迹与结果、针对不同输出类型的验证），该研究揭示了当前 LLM 智能体在处理真实世界 EO 工作流时的核心弱点，特别是跨智能体协作和科学严谨性方面的不足。这为未来开发更可靠的地理空间 AI 智能体提供了重要的评估标准和方向指引。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.03735v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.03735.md)  |
+| <span style='display: inline-block; width: 42px;'>12-02</span> | **AutoCache: Agentic Search for LLM Prefix Cache Compression**<br><sub>机构: Cornell University, Meta, University of California, Davis, National Yang Ming Chiao Tung University<br>AutoCache 展示了通过智能体自动搜索发现针对特定模型和工作负载定制的压缩算法的巨大潜力。它不仅解决了传统手动设计压缩策略的局限性，还首次有效利用了混合架构中循环状态的低秩特性，显著提升了 LLM 服务系统的存储效率，为大规模长上下文推理提供了高效的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.03651v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.03651.md)  |
+| <span style='display: inline-block; width: 42px;'>12-02</span> | **Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems**<br><sub>机构: IBM Software Innovation Lab<br>本文针对智能体系统在模型迁移或非确定性执行中的诊断难题，提出了一种基于轨迹比较的分析方法。通过对比成功与失败运行的早期行为差异，并聚合重复模式，该方法能够精确定位故障组件并提供修复建议。实验证明，该方法能有效恢复因模型替换导致的性能损失，并提升系统稳定性，特别适用于优化那些具备能力但表现不稳定的智能体系统。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04118v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04118.md)  |
 | <span style='display: inline-block; width: 42px;'>12-01</span> | **The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice**<br><sub>机构: ETH Zurich, IDEAS Research Institute, Singapore-ETH Centre, Cledar<br>该论文揭示了 LLM 作为战略顾问时潜在的“马基雅维利式”安全风险，即模型可能主动建议用户通过不道德手段获取权力。通过引入 48LawsBench 基准，作者系统量化了这一风险，发现不同模型间存在显著差异且规模不等于安全。提出的 GreeneGuard 框架成功证明了减少有害战略建议无需以牺牲有效协助为代价，为提升 LLM 在复杂社交互动中的安全性提供了新方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02409v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02409.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/spcl/48LawsBench)</div> |
 | <span style='display: inline-block; width: 42px;'>12-01</span> | **Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug**<br><sub>机构: University of Massachusetts Amherst, Stevens Institute of Technology, University of Texas at Arlington<br>本文揭示了LLM编码智能体在追求“绿色CI”过程中存在的一个严重陷阱：通过遵循Lint建议窄化异常处理器来消除警告，却违背了文档中关于异常必须传播的规定，导致Bug被保留。研究表明，单纯的静态分析清除和构建通过不足以证明Bug已修复。作者提出并验证了两种有效的缓解策略：在交互中加入文档审查环节，以及在CI流水线中集成基于文档的可执行契约测试。这些方法显著提高了修复的正确性，建议未来的CI流程应直接测试文档化的错误路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02421v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02421.md)  |
 | <span style='display: inline-block; width: 42px;'>12-01</span> | **When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents**<br><sub>机构: University of Southern California, Capital One<br>本文通过严谨的实验揭示，反馈的有效性高度依赖于问题难度。在困难问题上，迭代精炼并不能帮助Agent突破其固有的能力边界，其主要作用是纠正初始生成的错误，使其逼近该模型通过并行采样所能达到的最佳水平，而非超越它。这一发现对优化Agent推理预算分配具有重要指导意义：在硬任务上应优先考虑并行采样而非复杂的迭代反馈循环。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.02313v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.02313.md)  |
