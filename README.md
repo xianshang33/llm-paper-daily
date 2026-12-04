@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.03_05:27-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.04_02:14-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月03日 05:27</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月04日 02:14</sub></summary>
 <br>
 
-- Grounded Policy Learning for Computer Use Agents 
-- Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface 
-- PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation 
-- AutoCache: Agentic Search for LLM Prefix Cache Compression 
-- Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems 
+- MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data 
+- LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents 
+- PingParty: Real-Time Coordination of Embodied Agent Teams 
+- When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools 
+- PAT: A Local Physical Agent That Teaches Its Own VLA 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-03</span> | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data**<br><sub>机构: The University of Sydney<br>MARPA 证明了多智能体 LLM 框架在将时间性身体活动数据、饮食和用户上下文转化为个性化健康建议方面的巨大潜力。通过引入 XAI 驱动的时间分析和多源数据整合，该框架有效解决了现有方法缺乏时效性和情境感知的缺陷，为数字健康干预提供了新的技术路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04820v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04820.md)  |
+| <span style='display: inline-block; width: 42px;'>12-03</span> | **LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents**<br><sub>机构: Fidwell Technology (Dalian Fidwell Technology Co., Ltd.)<br>LongMemOS 通过摒弃写入阶段的 LLM 和嵌入模型调用，提出了一种 deterministic、低成本且高隐私保护的长期记忆解决方案。它利用轻量级的本地存储结构和显式版本控制机制，成功解决了企业级 Agent 在长程记忆中的成本耦合和出处丢失问题，并在多个标准基准测试中证明了其有效性，为离线和受监管环境下的 AI Agent 部署提供了新的基础设施选择。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04831v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04831.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/LongmemOS/longmemos-benchmarks)</div> |
+| <span style='display: inline-block; width: 42px;'>12-03</span> | **PingParty: Real-Time Coordination of Embodied Agent Teams**<br><sub>机构: Shanghai Jiao Tong University, University of Science and Technology of China, Wuhan University, Nankai University, Shanda Group<br>PingParty 填补了具身智能团队在实时、非暂停环境中协作评估的空白。研究表明，决策延迟是连续运行世界中实时协作的主要障碍。通过在紧密和松散耦合任务中的广泛测试，论文揭示了 LLM 在速度与表达力之间的权衡：高推理能力的模型在实时高压环境下往往因延迟而失效，而轻量级快速响应模型在特定松散耦合场景下更具优势，但在极端复杂协作中仍面临巨大挑战。该基准为未来多智能体协作系统的优化提供了重要的测试平台。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04935v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04935.md)  |
+| <span style='display: inline-block; width: 42px;'>12-03</span> | **When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools**<br><sub>机构: Shanghai Maritime University<br>本文揭示了小型工具使用代理中存在系统性的“知识-行动差距”：模型能够内部识别工具返回的损坏结果，并在口头判断中指出错误，但在实际行动中却继续使用这些错误结果。这种现象在涉及表格和SQL的任务中尤为严重，且不能简单归因于能力不足、谄媚或校准错误。研究指出，仅仅提升模型的检测能力不足以解决此问题，未来的代理设计需要专门针对这种知行不一的决策机制进行优化。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04866v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04866.md)  |
+| <span style='display: inline-block; width: 42px;'>12-03</span> | **PAT: A Local Physical Agent That Teaches Its Own VLA**<br><sub>机构: Northeastern University, The Chinese University of Hong Kong, University of Georgia, Rutgers University<br>PAT展示了一种分层智能体如何通过自身的成功经验来改进其底层VLA执行器，而无需额外的人类专家演示。通过执行器自举和编排器蒸馏，PAT解决了VLA在复杂指令下的脆弱性和云端依赖问题，实现了高效、本地化且不断自我进化的机器人控制策略。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04896v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04896.md)  |
 | <span style='display: inline-block; width: 42px;'>12-02</span> | **Grounded Policy Learning for Computer Use Agents**<br><sub>机构: Seoul National University, KAIST<br>该论文指出了当前计算机使用代理在模仿学习中存在的“视觉忽视”问题，即代理往往不看屏幕仅凭记忆行动。作者提出了Grounded Policy Learning (GPL)，通过引入反事实对比学习和屏幕一致性奖励，强制代理关注当前视觉状态。同时提出的CUASense基准为评估代理的视觉 grounding 能力提供了新标准。实验表明，该方法在少量数据下即可显著提升任务成功率和屏幕敏感度。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04357v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04357.md)  |
 | <span style='display: inline-block; width: 42px;'>12-02</span> | **Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface**<br><sub>机构: University of Florida<br>本文系统地研究了LLM代理的多表面攻击问题，指出代理的安全性取决于其最薄弱的攻击面。通过提出的MSA方法和PromptRouter机制，作者证明了攻击面的选择对攻击成功率有决定性影响，并揭示了多表面攻击中的复杂交互效应。研究不仅提升了我们对代理安全边界的理解，还提供了新的基准测试工具，强调了在设计和评估LLM代理安全时需综合考虑所有信息输入渠道的重要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04309v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04309.md)  |
 | <span style='display: inline-block; width: 42px;'>12-02</span> | **PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation**<br><sub>机构: European Space Agency Φ-lab, ESRIN; North Carolina State University<br>PhiLiveBench 填补了地球观测领域缺乏动态、综合性智能体基准的空白。通过引入 MCP 支持和细粒度的多维评估机制（区分轨迹与结果、针对不同输出类型的验证），该研究揭示了当前 LLM 智能体在处理真实世界 EO 工作流时的核心弱点，特别是跨智能体协作和科学严谨性方面的不足。这为未来开发更可靠的地理空间 AI 智能体提供了重要的评估标准和方向指引。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.03735v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.03735.md)  |
