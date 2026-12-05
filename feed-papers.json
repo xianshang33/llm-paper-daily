@@ -1,42 +1,38 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-04T02:14:03.170992+00:00",
-  "run_date": "2026-12-03",
+  "generated_at": "2026-12-05T09:25:39.945100+00:00",
+  "run_date": "2026-11-29",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.04820",
-      "date": "2026-12-03",
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "id": "arxiv:2611.40028",
+      "date": "2026-11-29",
+      "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Xiaotong Yu",
-        "Joshua Y. Kim",
-        "HaeJin Lee",
-        "Xumou Zhang",
-        "Corinne Caillaud",
-        "Kalina Yacef"
+        "Sai Praveen Chettupalli",
+        "Narahara C. Dingari"
       ],
-      "institution": "The University of Sydney",
+      "institution": "Worcester Polytechnic Institute",
       "summary": {
-        "zh": "MARPA 证明了多智能体 LLM 框架在将时间性身体活动数据、饮食和用户上下文转化为个性化健康建议方面的巨大潜力。通过引入 XAI 驱动的时间分析和多源数据整合，该框架有效解决了现有方法缺乏时效性和情境感知的缺陷，为数字健康干预提供了新的技术路径。",
-        "en": "MARPA demonstrates the potential of multi-agent LLM frameworks to convert temporal PA data, diet, and user context into personalized health recommendations. By introducing XAI-driven temporal analysis and multi-source..."
+        "zh": "本文提出了一种严格的统计框架，用于LLM智能体技能注册表的准入认证。通过结合配对考试、投注检验和在线e-value错误发现控制，解决了顺序测试、多重比较和防重提交三大难题。理论分析表明防重提交的代价极低，实验验证了该方法在实际应用中能有效区分有益技能和无效/有害技能，且全过程可公开验证。尽管当前公共基准的数据量尚不足以支持高效的顺序认证，但该方法为构建可信的技能生态系统提供了坚实的基础。",
+        "en": "This paper proposes a rigorous statistical framework for certifying LLM agent skills. By combining paired exams, betting tests, and online e-value FDR control, it addresses sequential testing, multiplicity, and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.04820v1",
-        "pdf": "https://arxiv.org/pdf/2612.04820v1",
+        "abs": "http://arxiv.org/abs/2611.40028v1",
+        "pdf": "https://arxiv.org/pdf/2611.40028v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.04820.md",
-        "summary_en_path": "summary_en/2026-12/2612.04820.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.04820.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.04820.md"
+        "summary_zh_path": "summary/2026-11/2611.40028.md",
+        "summary_en_path": "summary_en/2026-11/2611.40028.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.40028.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.40028.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -53,32 +49,37 @@
       }
     },
     {
-      "id": "arxiv:2612.04831",
-      "date": "2026-12-03",
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "id": "arxiv:2611.39889",
+      "date": "2026-11-29",
+      "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yi Wang"
+        "Jingjie Hu",
+        "Lei Li",
+        "Jiayi Su",
+        "Runmin Cong",
+        "Cong Zhang",
+        "Wencheng Han"
       ],
-      "institution": "Fidwell Technology (Dalian Fidwell Technology Co., Ltd.)",
+      "institution": "School of Control Science and Engineering, Shandong University",
       "summary": {
-        "zh": "LongMemOS 通过摒弃写入阶段的 LLM 和嵌入模型调用，提出了一种 deterministic、低成本且高隐私保护的长期记忆解决方案。它利用轻量级的本地存储结构和显式版本控制机制，成功解决了企业级 Agent 在长程记忆中的成本耦合和出处丢失问题，并在多个标准基准测试中证明了其有效性，为离线和受监管环境下的 AI Agent 部署提供了新的基础设施选择。",
-        "en": "LongMemOS introduces a deterministic, low-cost, and privacy-preserving solution for long-term agent memory by removing LLM and embedding calls from the write path. By leveraging lightweight local storage structures and..."
+        "zh": "本文指出了当前LLM驾驶智能体评估中忽视动态城市环境和用户体验的缺陷，提出了 DynaDrive-Bench 基准和 LivingCity 模拟器，实现了基于执行结果的自动化、细粒度用户体验评分。研究发现现有智能体在动态适应和长期规划上存在不足，并提出了 SimAct 方法作为改进基线。该工作为开发面向动态城市、以用户为中心的驾驶智能体提供了可复现的测试平台和研究方向。",
+        "en": "This paper addresses the neglect of dynamic urban environments and user experience in current LLM driving agent evaluations. It introduces DynaDrive-Bench and LivingCity, enabling automated, fine-grained user experience..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.04831v1",
-        "pdf": "https://arxiv.org/pdf/2612.04831v1",
-        "github": "https://github.com/LongmemOS/longmemos-benchmarks"
+        "abs": "http://arxiv.org/abs/2611.39889v1",
+        "pdf": "https://arxiv.org/pdf/2611.39889v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.04831.md",
-        "summary_en_path": "summary_en/2026-12/2612.04831.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.04831.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.04831.md"
+        "summary_zh_path": "summary/2026-11/2611.39889.md",
+        "summary_en_path": "summary_en/2026-11/2611.39889.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39889.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39889.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -95,40 +96,41 @@
       }
     },
     {
-      "id": "arxiv:2612.04935",
-      "date": "2026-12-03",
-      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "id": "arxiv:2611.39796",
+      "date": "2026-11-29",
+      "title": "How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yunwei Jiang",
-        "Fanrui Zhang",
-        "Kang He",
-        "Zizhen Li",
-        "Jianwen Sun",
-        "Yukang Feng",
-        "Yufei Zheng",
-        "Hongyi Xin",
-        "Kaipeng Zhang"
+        "Jiayuan Wang",
+        "Kaikai Wang",
+        "Weijun Huang",
+        "Jingkai Shao",
+        "Chen Shu",
+        "Xiaowen Zhang",
+        "Sutong Wang",
+        "Qingshi Zhou",
+        "Chen Yao",
+        "Shiping Wang"
       ],
-      "institution": "Shanghai Jiao Tong University, University of Science and Technology of China, Wuhan University, Nankai University, Shanda Group",
+      "institution": "Ant Group, Northwest Polytechnical University, Shanghai Jiao Tong University, Fuzhou University",
       "summary": {
-        "zh": "PingParty 填补了具身智能团队在实时、非暂停环境中协作评估的空白。研究表明，决策延迟是连续运行世界中实时协作的主要障碍。通过在紧密和松散耦合任务中的广泛测试，论文揭示了 LLM 在速度与表达力之间的权衡：高推理能力的模型在实时高压环境下往往因延迟而失效，而轻量级快速响应模型在特定松散耦合场景下更具优势，但在极端复杂协作中仍面临巨大挑战。该基准为未来多智能体协作系统的优化提供了重要的测试平台。",
-        "en": "- **Background**: Embodied foundation model teams are mostly evaluated in environments where the world pauses while agents think. This isolates paused task capability but hides the physical costs of deliberation and..."
+        "zh": "H-Search 通过引入显式的搜索状态管理和决策级别的密集监督，有效解决了无状态大模型在代理搜索中的上下文遗忘和反馈稀疏问题。该方法不仅在性能上显著优于现有的同规模及更大规模的基线模型，还证明了将状态管理与细粒度训练相结合的巨大潜力，为实现高效、准确的代理搜索提供了新的范式。",
+        "en": "- **Background**: Agentic search requires reasoning over evidence accumulated across multiple interactions, yet underlying Large Language Models (LLMs) are stateless across invocations. Existing approaches typically..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.04935v1",
-        "pdf": "https://arxiv.org/pdf/2612.04935v1",
+        "abs": "http://arxiv.org/abs/2611.39796v1",
+        "pdf": "https://arxiv.org/pdf/2611.39796v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.04935.md",
-        "summary_en_path": "summary_en/2026-12/2612.04935.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.04935.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.04935.md"
+        "summary_zh_path": "summary/2026-11/2611.39796.md",
+        "summary_en_path": "summary_en/2026-11/2611.39796.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39796.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39796.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -145,33 +147,36 @@
       }
     },
     {
-      "id": "arxiv:2612.04866",
-      "date": "2026-12-03",
-      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+      "id": "arxiv:2611.39550",
+      "date": "2026-11-29",
+      "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yuze Gao",
-        "Yu Yuan"
+        "Taiyi Wang",
+        "Sian Gooding",
+        "Florian Hartmann",
+        "Oriana Riva",
+        "Edward Grefenstette"
       ],
-      "institution": "Shanghai Maritime University",
+      "institution": "Google DeepMind",
       "summary": {
-        "zh": "本文揭示了小型工具使用代理中存在系统性的“知识-行动差距”：模型能够内部识别工具返回的损坏结果，并在口头判断中指出错误，但在实际行动中却继续使用这些错误结果。这种现象在涉及表格和SQL的任务中尤为严重，且不能简单归因于能力不足、谄媚或校准错误。研究指出，仅仅提升模型的检测能力不足以解决此问题，未来的代理设计需要专门针对这种知行不一的决策机制进行优化。",
-        "en": "- **Background**: Small language model agents (≤8B parameters) are increasingly used as execution layers in data pipelines due to their low cost, interacting with tools like SQL engines and calculators. However, their..."
+        "zh": "本文针对 LLM 网页代理在长程任务中因稀疏奖励导致的规划能力下降问题，提出了 MiRA 框架。通过引入子目标生成器和基于势函数的评论家，将稀疏的终端奖励转化为密集的里程碑奖励，有效解决了长程信用分配难题。实验表明，该方法在 WebArena-Lite 上取得了 43.0% 的优异成绩，超越了包括 GPT-4 系列在内的多个专有模型及之前的开源 SOTA，为构建更鲁棒的通用自主系统提供了新路径。",
+        "en": "This paper addresses the degradation of long-horizon planning in LLM web agents caused by sparse rewards. It proposes MiRA, a framework that leverages subgoal generation and a learned potential critic to transform..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.04866v1",
-        "pdf": "https://arxiv.org/pdf/2612.04866v1",
+        "abs": "http://arxiv.org/abs/2611.39550v1",
+        "pdf": "https://arxiv.org/pdf/2611.39550v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.04866.md",
-        "summary_en_path": "summary_en/2026-12/2612.04866.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.04866.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.04866.md"
+        "summary_zh_path": "summary/2026-11/2611.39550.md",
+        "summary_en_path": "summary_en/2026-11/2611.39550.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39550.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39550.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -188,40 +193,33 @@
       }
     },
     {
-      "id": "arxiv:2612.04896",
-      "date": "2026-12-03",
-      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "id": "arxiv:2611.39561",
+      "date": "2026-11-29",
+      "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Juyi Lin",
-        "Siyuan Ma",
-        "Yu Qi",
-        "Jingwu Luo",
-        "Xiaomeng Yang",
-        "Chence Yang",
-        "Sen Fang",
-        "Geng Yuan",
-        "Yanzhi Wang"
+        "Thanh-Huy Nguyen",
+        "Ulas Bagci"
       ],
-      "institution": "Northeastern University, The Chinese University of Hong Kong, University of Georgia, Rutgers University",
+      "institution": "Northwestern University",
       "summary": {
-        "zh": "PAT展示了一种分层智能体如何通过自身的成功经验来改进其底层VLA执行器，而无需额外的人类专家演示。通过执行器自举和编排器蒸馏，PAT解决了VLA在复杂指令下的脆弱性和云端依赖问题，实现了高效、本地化且不断自我进化的机器人控制策略。",
-        "en": "- **Background**: Vision-Language-Action (VLA) models can follow language commands but struggle with vague or knowledge-intensive instructions, multi-step tasks, and failure recovery. Existing hierarchical approaches..."
+        "zh": "PaperAnchor解决了AI科学写作中数值幻觉和验证滞后的关键问题。通过将数值验证左移至编辑时刻，并采用“重算而非查找”的策略，它有效弥补了LLM审稿人审查不力及事后审计灵活性不足的缺陷。实验表明，自动化的即时重算机制能彻底消除植入的数值错误，显著提升了AI生成科学论文的可靠性和可复现性。",
+        "en": "- **Background**: In agentic science, coding agents act as AI scientists, writing research papers from repositories and revising them under LLM reviewers. However, this loop lacks mechanisms to verify that the numbers..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.04896v1",
-        "pdf": "https://arxiv.org/pdf/2612.04896v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2611.39561v2",
+        "pdf": "https://arxiv.org/pdf/2611.39561v2",
+        "github": "https://github.com/ScientistCrew/paperanchor"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.04896.md",
-        "summary_en_path": "summary_en/2026-12/2612.04896.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.04896.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.04896.md"
+        "summary_zh_path": "summary/2026-11/2611.39561.md",
+        "summary_en_path": "summary_en/2026-11/2611.39561.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39561.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39561.md"
       },
       "signals": {
         "priority_keyword": "Agent"
