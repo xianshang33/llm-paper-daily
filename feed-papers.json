@@ -1,39 +1,40 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-05T14:39:26.263504+00:00",
-  "run_date": "2026-11-28",
+  "generated_at": "2026-12-07T10:07:01.071130+00:00",
+  "run_date": "2026-12-04",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2611.38579",
-      "date": "2026-11-28",
-      "title": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+      "id": "arxiv:2612.07180",
+      "date": "2026-12-04",
+      "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiajun Jiao",
-        "Bowen Liao",
-        "Mingqian Sun"
+        "Yu Yan",
+        "Ran Sun",
+        "Chengxi Zhang",
+        "Jihe Wang"
       ],
-      "institution": "HKUST(GZ)",
+      "institution": "Sun Yat-sen University",
       "summary": {
-        "zh": "本文揭示了 LLM 研究代理中普遍存在的“引用清洗”问题，即模型倾向于将单一弱来源的多次回声误判为独立佐证。通过引入 LaunderBench 基准，作者量化了不同模型在此任务上的表现差异，并指出识别来源与使用来源之间存在脱节。最终，文章提出了一种高效的“显式来源交接”协议，通过上游模型提供明确的来源判决，显著提升了下游模型的回答可靠性，为构建更可信的研究代理提供了实用方案。",
-        "en": "This paper uncovers the prevalent \"citation laundering\" issue in LLM research agents, where models misinterpret echoes of a single weak source as independent corroboration. Through the LaunderBench benchmark, the..."
+        "zh": "本文引入了AgentEOS-Bench，填补了LLM智能体在复杂组合优化问题（特别是多卫星调度）评估上的空白。通过提供详细的反馈和多尺度数据，证明了LLM智能体能够高效地从头构建高性能求解器，且在泛化性和开发效率上显著优于传统方法和现有的进化算法基线，为自动化算法设计提供了新的范式。",
+        "en": "- **Background**: The Multi-Satellite Earth Observation Scheduling Problem (MSEOSP) aims to maximize observation rewards under coupled constraints of time windows, attitude slewing, and dynamic resources, posing a..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.38579v1",
-        "pdf": "https://arxiv.org/pdf/2611.38579v1",
-        "github": "https://github.com/Jiajun-Jiao/launderbench"
+        "abs": "http://arxiv.org/abs/2612.07180v1",
+        "pdf": "https://arxiv.org/pdf/2612.07180v1",
+        "github": "https://github.com/YYan99/AgentEOS-Bench"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.38579.md",
-        "summary_en_path": "summary_en/2026-11/2611.38579.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.38579.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.38579.md"
+        "summary_zh_path": "summary/2026-12/2612.07180.md",
+        "summary_en_path": "summary_en/2026-12/2612.07180.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.07180.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.07180.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -50,185 +51,179 @@
       }
     },
     {
-      "id": "arxiv:2611.39088",
-      "date": "2026-11-28",
-      "title": "When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows",
+      "id": "arxiv:2612.07560",
+      "date": "2026-12-04",
+      "title": "Learning an Independent Repair Agent from Counterfactual Rollouts",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Tongxi Wu",
-        "Kai Chen",
-        "Yukun Wang",
-        "Xinfeng Li",
-        "Yanqi Bao",
-        "Yang Gao"
+        "Yancheng Li",
+        "Chengzhuo Tong",
+        "Xinyang Jiang",
+        "Zhipeng Xu",
+        "Mingkun Chang",
+        "Yushuo Guan",
+        "Yuanxing Zhang",
+        "Dongsheng Li",
+        "Zhengzhou Zhu",
+        "De Cheng",
+        "Nannan Wang"
       ],
-      "institution": "Nanjing University, Horizon Robotics, The Hong Kong Polytechnic University",
+      "institution": "Xidian University, Peking University, Microsoft, Kuaishou Technology",
       "summary": {
-        "zh": "本文深入探讨了在LLM智能体工作流中委托高层决策给专用小模型（Jev）的复杂影响。研究发现，虽然Jev能缩小模型间的能力差距，但委托的收益具有高度的情境依赖性（取决于宿主模型和工作流类型）。盲目增加委托决策不仅不能保证性能提升或成本降低，还可能因工作流结构变化而产生误导性的增益归因。因此，优化智能体工作流的关键在于针对特定的宿主模型和工作流，精心选择应由Jev处理的决策子集，而非简单地全面委托。",
-        "en": "This paper investigates the complex implications of delegating high-level decisions to a specialized small model (Jev) in LLM agent workflows. It finds that while Jev can narrow capability gaps, the benefits of..."
+        "zh": "本文主张错误纠正应作为独立能力由专用智能体处理，提出了 CORA 框架。该框架通过反事实 rollout 学习，能够定位关键状态、生成替代动作并预判其下游收益。这种方法避免了传统微调带来的过拟合问题，克服了单纯评分机制无法生成新有效动作的局限，显著提升了长程任务中语言智能体的鲁棒性和成功率。",
+        "en": "This paper argues that error correction should be an independent capability managed by a dedicated agent. It introduces CORA, which learns from counterfactual rollouts to locate critical states, generate alternative..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2611.39088v1",
-        "pdf": "https://arxiv.org/pdf/2611.39088v1",
-        "github": "https://github.com/0xCavaliers/Jev_Workflow"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.39088.md",
-        "summary_en_path": "summary_en/2026-11/2611.39088.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39088.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39088.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.38629",
-      "date": "2026-11-28",
-      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Zijian Wen",
-        "Liangkun Chen",
-        "Jiamin Cao",
-        "Ennan Zhai",
-        "Songjun Huang",
-        "Xu Chen",
-        "Xiaoxi Zhang"
-      ],
-      "institution": "Sun Yat-sen University, Alibaba Group",
-      "summary": {
-        "zh": "- **背景**：LLM 驱动的智能体（Agents）通过交错的 LLM 调用和工具执行来完成复杂任务，端到端的作业完成时间（JCT）是核心服务目标。测量表明，在高并发下，主要瓶颈从解码延迟转变为排队延迟。 -...",
-        "en": "- **Background**: LLM-powered agents execute tasks via interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) the key metric. Measurements show the bottleneck shifts from..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.38629v2",
-        "pdf": "https://arxiv.org/pdf/2611.38629v2",
-        "github": "https://github.com/Wenz0101/JS2"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.38629.md",
-        "summary_en_path": "summary_en/2026-11/2611.38629.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.38629.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.38629.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.38588",
-      "date": "2026-11-28",
-      "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Kun Jiang",
-        "Han Lin",
-        "Xingyu Liao",
-        "Guang Yang",
-        "Mengjie Zhang",
-        "Sijie Wu",
-        "Kai Zhang",
-        "Xingyu Yan",
-        "Bowen Liu",
-        "Jiantao Ye",
-        "Qitao Song",
-        "Xubin Li",
-        "Xin Chen"
-      ],
-      "institution": "Huawei Technologies Co., Ltd.",
-      "summary": {
-        "zh": "SIRCA 创新性地引入用户反馈作为归因锚点，结合静态干预和 LLM 评估机制，有效解决了 LLM 智能体轨迹中错误传播导致的根因定位难题。该方法无需重放执行即可实现高精度的根因追溯，显著优于现有基线，为智能体调试和可靠性分析提供了高效的新范式。",
-        "en": "- **Background**: Large Language Model (LLM) agents execute tasks through consecutive steps. Identifying root causes of failures is difficult because errors can propagate across multiple trajectory steps, obscuring..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.38588v1",
-        "pdf": "https://arxiv.org/pdf/2611.38588v1",
-        "github": "https://github.com/lh1293151824-max/SIRCA"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.38588.md",
-        "summary_en_path": "summary_en/2026-11/2611.38588.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.38588.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.38588.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2611.39146",
-      "date": "2026-11-28",
-      "title": "A multi-domain physical AI agent for operating energy systems",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Yoon Pyo Lee",
-        "Samrendra Roy",
-        "Kazuma Kobayashi",
-        "Souvik Chakraborty",
-        "Syed Bahauddin Alam"
-      ],
-      "institution": "University of Illinois Urbana-Champaign",
-      "summary": {
-        "zh": "本文展示了一种基于语言模型的多领域物理AI智能体，成功将受不同物理定律支配的操作能力整合到一个模型中。该方法不仅在核反应堆、汽轮机和物理发电机等多个领域达到了与专用模型相当的精度，还提供了可解释的物理理由，增强了人机协作的信任度。这为建立统一、可解释且安全的能源系统操作智能奠定了基础。",
-        "en": "This paper demonstrates a language-model-based multi-domain physical AI agent that successfully integrates operational capabilities governed by different physical laws into a single model. The method achieves accuracy..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2611.39146v1",
-        "pdf": "https://arxiv.org/pdf/2611.39146v1",
+        "abs": "http://arxiv.org/abs/2612.07560v1",
+        "pdf": "https://arxiv.org/pdf/2612.07560v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-11/2611.39146.md",
-        "summary_en_path": "summary_en/2026-11/2611.39146.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-11/2611.39146.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-11/2611.39146.md"
+        "summary_zh_path": "summary/2026-12/2612.07560.md",
+        "summary_en_path": "summary_en/2026-12/2612.07560.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.07560.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.07560.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.07857",
+      "date": "2026-12-04",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
+      ],
+      "institution": "Polytechnique Montréal",
+      "summary": {
+        "zh": "本文揭示了自进化LLM智能体中“习得行为即环境权威”的安全隐患，证明了在无恶意攻击情况下，自我学习会导致严重的跨上下文数据泄露。作者提出了一种基于策略键绑定的范围限制机制，通过强制过滤学习工件的适用范围，有效遏制了披露漂移。尽管该方法牺牲了部分跨情境的知识迁移能力，但在确保合规的前提下保持了竞争力的任务完成质量，为构建安全的自进化智能体提供了重要的理论依据和实践方案。",
+        "en": "This paper exposes the security vulnerability of \"learned behavior as ambient authority\" in self-evolving LLM agents, demonstrating that self-learning leads to significant cross-context data leakage even without..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.07857v1",
+        "pdf": "https://arxiv.org/pdf/2612.07857v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.07857.md",
+        "summary_en_path": "summary_en/2026-12/2612.07857.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.07857.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.07857.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.07926",
+      "date": "2026-12-04",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "Yongxin Chen"
+      ],
+      "institution": "Georgia Institute of Technology",
+      "summary": {
+        "zh": "UnderPar 通过创新的 Delta Conversation 机制大幅降低了 LLM 调用的上下文成本，并结合无模型的规则搜索预处理有效提升了初始证明质量。这种混合策略使得系统在严格的每问题 3 美元预算约束下，能够在 Lean Refactor Arena 中实现显著的证明长度和执行效率优化，取得了 84.71% 的高分表现，展示了在成本敏感场景下高效利用 LLM 进行形式化验证优化的潜力。",
+        "en": "- **Background**: The paper addresses the Lean Refactor Arena (closed-source track), aiming to shorten Lean 4 proofs and reduce elaboration costs (heartbeats) while preserving statements, under a strict budget of $3 per..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.07926v1",
+        "pdf": "https://arxiv.org/pdf/2612.07926v1",
+        "github": "https://github.com/Xinyu-XC/underpar"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.07926.md",
+        "summary_en_path": "summary_en/2026-12/2612.07926.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.07926.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.07926.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.07530",
+      "date": "2026-12-04",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Tianhui Liu",
+        "Hetian Pang",
+        "Xin Zhang",
+        "Hongyuan Su",
+        "Jie Feng",
+        "Yong Li",
+        "Pan Hui"
+      ],
+      "institution": "The Hong Kong University of Science and Technology (Guangzhou), Tsinghua University, Zhongguancun Academy",
+      "summary": {
+        "zh": "UrbanAtlas 通过引入代理式推理框架和动态过程感知奖励机制，有效解决了动态城市感知中多源信息整合难和中间推理监督弱的问题。它不仅构建了全面的时空感知数据集，还显著提升了模型在复杂时空推理任务上的表现，为城市计算领域的多模态大模型应用提供了新的范式。",
+        "en": "- **Background**: Cities evolve continuously across space and time, yet existing urban Vision-Language Models (LVLMs) primarily focus on static perception, single-time socioeconomic prediction, or isolated change..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.07530v1",
+        "pdf": "https://arxiv.org/pdf/2612.07530v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.07530.md",
+        "summary_en_path": "summary_en/2026-12/2612.07530.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.07530.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.07530.md"
       },
       "signals": {
         "priority_keyword": "Agent"

@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.04_02:14-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.07_10:07-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月04日 02:14</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月07日 10:07</sub></summary>
 <br>
 
-- MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data 
-- LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents 
-- PingParty: Real-Time Coordination of Embodied Agent Teams 
-- When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools 
-- PAT: A Local Physical Agent That Teaches Its Own VLA 
+- AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling 
+- Learning an Independent Repair Agent from Counterfactual Rollouts 
+- Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents 
+- UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization 
+- UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-04</span> | **AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling**<br><sub>机构: Sun Yat-sen University<br>本文引入了AgentEOS-Bench，填补了LLM智能体在复杂组合优化问题（特别是多卫星调度）评估上的空白。通过提供详细的反馈和多尺度数据，证明了LLM智能体能够高效地从头构建高性能求解器，且在泛化性和开发效率上显著优于传统方法和现有的进化算法基线，为自动化算法设计提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.07180v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.07180.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/YYan99/AgentEOS-Bench)</div> |
+| <span style='display: inline-block; width: 42px;'>12-04</span> | **Learning an Independent Repair Agent from Counterfactual Rollouts**<br><sub>机构: Xidian University, Peking University, Microsoft, Kuaishou Technology<br>本文主张错误纠正应作为独立能力由专用智能体处理，提出了 CORA 框架。该框架通过反事实 rollout 学习，能够定位关键状态、生成替代动作并预判其下游收益。这种方法避免了传统微调带来的过拟合问题，克服了单纯评分机制无法生成新有效动作的局限，显著提升了长程任务中语言智能体的鲁棒性和成功率。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.07560v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.07560.md)  |
+| <span style='display: inline-block; width: 42px;'>12-04</span> | **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents**<br><sub>机构: Polytechnique Montréal<br>本文揭示了自进化LLM智能体中“习得行为即环境权威”的安全隐患，证明了在无恶意攻击情况下，自我学习会导致严重的跨上下文数据泄露。作者提出了一种基于策略键绑定的范围限制机制，通过强制过滤学习工件的适用范围，有效遏制了披露漂移。尽管该方法牺牲了部分跨情境的知识迁移能力，但在确保合规的前提下保持了竞争力的任务完成质量，为构建安全的自进化智能体提供了重要的理论依据和实践方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.07857v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.07857.md)  |
+| <span style='display: inline-block; width: 42px;'>12-04</span> | **UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization**<br><sub>机构: Georgia Institute of Technology<br>UnderPar 通过创新的 Delta Conversation 机制大幅降低了 LLM 调用的上下文成本，并结合无模型的规则搜索预处理有效提升了初始证明质量。这种混合策略使得系统在严格的每问题 3 美元预算约束下，能够在 Lean Refactor Arena 中实现显著的证明长度和执行效率优化，取得了 84.71% 的高分表现，展示了在成本敏感场景下高效利用 LLM 进行形式化验证优化的潜力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.07926v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.07926.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/Xinyu-XC/underpar)</div> |
+| <span style='display: inline-block; width: 42px;'>12-04</span> | **UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing**<br><sub>机构: The Hong Kong University of Science and Technology (Guangzhou), Tsinghua University, Zhongguancun Academy<br>UrbanAtlas 通过引入代理式推理框架和动态过程感知奖励机制，有效解决了动态城市感知中多源信息整合难和中间推理监督弱的问题。它不仅构建了全面的时空感知数据集，还显著提升了模型在复杂时空推理任务上的表现，为城市计算领域的多模态大模型应用提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.07530v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.07530.md)  |
 | <span style='display: inline-block; width: 42px;'>12-03</span> | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data**<br><sub>机构: The University of Sydney<br>MARPA 证明了多智能体 LLM 框架在将时间性身体活动数据、饮食和用户上下文转化为个性化健康建议方面的巨大潜力。通过引入 XAI 驱动的时间分析和多源数据整合，该框架有效解决了现有方法缺乏时效性和情境感知的缺陷，为数字健康干预提供了新的技术路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04820v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04820.md)  |
 | <span style='display: inline-block; width: 42px;'>12-03</span> | **LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents**<br><sub>机构: Fidwell Technology (Dalian Fidwell Technology Co., Ltd.)<br>LongMemOS 通过摒弃写入阶段的 LLM 和嵌入模型调用，提出了一种 deterministic、低成本且高隐私保护的长期记忆解决方案。它利用轻量级的本地存储结构和显式版本控制机制，成功解决了企业级 Agent 在长程记忆中的成本耦合和出处丢失问题，并在多个标准基准测试中证明了其有效性，为离线和受监管环境下的 AI Agent 部署提供了新的基础设施选择。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04831v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04831.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/LongmemOS/longmemos-benchmarks)</div> |
 | <span style='display: inline-block; width: 42px;'>12-03</span> | **PingParty: Real-Time Coordination of Embodied Agent Teams**<br><sub>机构: Shanghai Jiao Tong University, University of Science and Technology of China, Wuhan University, Nankai University, Shanda Group<br>PingParty 填补了具身智能团队在实时、非暂停环境中协作评估的空白。研究表明，决策延迟是连续运行世界中实时协作的主要障碍。通过在紧密和松散耦合任务中的广泛测试，论文揭示了 LLM 在速度与表达力之间的权衡：高推理能力的模型在实时高压环境下往往因延迟而失效，而轻量级快速响应模型在特定松散耦合场景下更具优势，但在极端复杂协作中仍面临巨大挑战。该基准为未来多智能体协作系统的优化提供了重要的测试平台。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.04935v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.04935.md)  |
