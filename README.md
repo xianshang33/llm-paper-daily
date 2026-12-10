@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.09_13:06-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.10_15:36-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月09日 13:06</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月10日 15:36</sub></summary>
 <br>
 
-- OfficeRL: Training Office-Editing Agents via Verified Task Synthesis 
-- OpticsLab: Can LLM Agents Run Laboratory Experiments? 
-- Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue 
-- AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent 
-- Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds 
+- Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups 
+- Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents 
+- From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail 
+- cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents 
+- Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-09</span> | **Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups**<br><sub>机构: Stevens Institute of Technology, University of Massachusetts Boston<br>本文深入剖析了递归集体智能（RCI）的学习机制，得出结论：RCI主要教会了LLM智能体群体“共享”而非“推理”。递归训练有效地消除了隐藏档案任务中的沟通失败，使私有信息得以流通，但智能体的基础推理能力构成了准确率的上限。这一发现表明，未来的多智能体系统优化应侧重于打破推理瓶颈，而不仅仅是优化信息交换协议。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15369v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15369.md)  |
+| <span style='display: inline-block; width: 42px;'>12-09</span> | **Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents**<br><sub>机构: Xidian University<br>本文揭示了多用户 LLM 代理中存在的“授权识别-执行差距”，指出单纯的权限识别不足以防止信息泄露。通过提出 PGVR 方法，文章证明了在推理阶段基于资源谱系对 Value 缓存进行细粒度门控，可以有效解决长程交互中的隐私泄露问题，为构建安全的多主体 LLM 系统提供了新的技术路径和评估标准。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15113v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15113.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/AstorYH/PGVR)</div> |
+| <span style='display: inline-block; width: 42px;'>12-09</span> | **From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail**<br><sub>机构: SumUp<br>本文提供了一个可复现的模板，用于从描述性仪表板转向负责任的对话式决策支持。通过耦合因果推断与 LLM 代理，并辅以严格的评估和治理层，该框架能够更安全地回答干预性问题。研究强调，仅仅集成因果工具是不够的，必须通过多维度的因果反驳和透明的错误报告来建立信任，特别是在自动化评估指标可能失效的情况下。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15411v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15411.md)  |
+| <span style='display: inline-block; width: 42px;'>12-09</span> | **cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents**<br><sub>机构: Polycog AI<br>cognition 框架通过整合 LLM 的自然语言处理能力与符号系统的确定性推理能力，解决了自主智能体在严格规则任务中不可靠、不可控和不可解释的问题。实验表明，该框架在多个需要复杂推理的领域中，不仅在性能上超越了先进的纯 LLM 方案，还实现了更高的效率和可信度，为构建值得信赖的自主智能体提供了坚实的基础。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15388v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15388.md)  |
+| <span style='display: inline-block; width: 42px;'>12-09</span> | **Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work**<br><sub>机构: Alibaba Token Foundry, Tencent, UCAS<br>本文提出了 Robot Daily Exam (RDE) 基准，填补了现有具身智能评估在连续性、交互性和自我改进能力方面的空白。通过模拟真实工作场所中长达 10 天的连续工作，RDE 揭示了当前前沿 MLLM 在长期状态管理和隐含上下文适应方面的能力与局限。研究发现，虽然顶级模型在跨天自我改进方面表现出色，但模拟验证存在高估倾向，强调了未来研究中区分对话反馈与物理真实性的必要性。该基准为开发更具鲁棒性和适应性的机器人智能体提供了重要的评估工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15352v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15352.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/tapeo-ai/robot-daily-exam)</div> |
 | <span style='display: inline-block; width: 42px;'>12-08</span> | **OfficeRL: Training Office-Editing Agents via Verified Task Synthesis**<br><sub>机构: Fudan University, Baidu Inc.<br>OfficeRL 通过构建基于 OOXML 规则的可验证强化学习环境，解决了 Office 编辑智能体训练中奖励信号不可靠和数据稀缺的问题。该方法不仅统一了 Word、Excel 和 PowerPoint 的编辑任务验证标准，还通过合成数据 pipeline 实现了高效训练。实验表明，经过 OfficeRL 训练的 9B 参数模型在多项专业基准上取得了超越更大规模模型的优异性能，为提升 LLM 在知识工作场景下的精确编辑能力提供了新的范式。所有资源已开源。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.13448v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.13448.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/baidu-frontier-research/OfficeRL)</div> |
 | <span style='display: inline-block; width: 42px;'>12-08</span> | **OpticsLab: Can LLM Agents Run Laboratory Experiments?**<br><sub>机构: Beijing Academy of Artificial Intelligence, Kansas State University, Renmin University of China<br>OpticsLab 是首个针对LLM代理运行真实物理实验能力的交互式基准。通过高保真模拟光学实验中的噪声和系统误差，它揭示了当前最先进的LLM在从“理论知识”到“精确实验操作”转化过程中的巨大缺陷。尽管顶级模型在简单任务上表现尚可，但在复杂、需从头组装且受噪声影响的实验中表现糟糕，表明AI辅助实验科学仍面临严峻挑战，特别是在处理物理不确定性和仪器非理想性方面。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.13082v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.13082.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/qhjqhj00/OpticsLab)</div> |
 | <span style='display: inline-block; width: 42px;'>12-08</span> | **Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue**<br><sub>机构: University of Edinburgh<br>本文指出当前LLM代理评估中“评分与结果脱节”的关键问题，提出了一种基于结果 grounding 的过程评估方法。通过理论驱动的细则，该方法不仅在谈判和劝说任务中显著提高了对最终决策的预测精度，还揭示了行为随时间变化的动态影响。这为研究人员提供了一种衡量代理行为如何影响人类决策的有效工具，也为开发者提供了可操作的行为改进反馈，有助于构建更透明、负责任的AI社会代理。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.13673v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.13673.md)  |
