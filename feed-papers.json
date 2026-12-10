@@ -1,41 +1,39 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-09T13:06:00.721981+00:00",
-  "run_date": "2026-12-08",
+  "generated_at": "2026-12-10T00:18:39.925289+00:00",
+  "run_date": "2026-12-06",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.13448",
-      "date": "2026-12-08",
-      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "id": "arxiv:2612.10099",
+      "date": "2026-12-06",
+      "title": "Effort Reallocation in Self-Verifying LLM Agent Teams",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Mingxuan Li",
-        "Jingbo Zhou",
-        "Le Zhang",
-        "Dejing Dou",
-        "Hua Wu"
+        "Ömer Bıçakcıoğlu",
+        "Mehmet M. Dalkilic",
+        "Hasan Kurban"
       ],
-      "institution": "Fudan University, Baidu Inc.",
+      "institution": "Indiana University Bloomington; Hamad Bin Khalifa University",
       "summary": {
-        "zh": "OfficeRL 通过构建基于 OOXML 规则的可验证强化学习环境，解决了 Office 编辑智能体训练中奖励信号不可靠和数据稀缺的问题。该方法不仅统一了 Word、Excel 和 PowerPoint 的编辑任务验证标准，还通过合成数据 pipeline 实现了高效训练。实验表明，经过 OfficeRL 训练的 9B 参数模型在多项专业基准上取得了超越更大规模模型的优异性能，为提升 LLM...",
-        "en": "- **Background**: Large language model (LLM) agents show promise in enhancing productivity for knowledge work, particularly in editing documents, spreadsheets, and presentations. However, prior research has largely..."
+        "zh": "本文深入分析了自验证LLM代理团队中“停止并交付”机制下的资源再分配问题。通过定义“放弃努力”并推导其理论形式，揭示了验证器错误接受如何不成比例地损害困难任务的解决机会。提出的 Assay 框架通过日志重放技术，在不依赖地面真值的情况下实现了对验证器误差和系统性能的精确评估，为优化共享预算下的多代理系统设计提供了重要见解。",
+        "en": "- **Background**: Autonomous problem-solving systems rely on solver agents and verifiers sharing a compute budget. To save costs, systems often use a \"stop-and-ship\" regime, where a task terminates upon the verifier's..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.13448v1",
-        "pdf": "https://arxiv.org/pdf/2612.13448v1",
-        "github": "https://github.com/baidu-frontier-research/OfficeRL"
+        "abs": "http://arxiv.org/abs/2612.10099v1",
+        "pdf": "https://arxiv.org/pdf/2612.10099v1",
+        "github": "https://github.com/KurbanIntelligenceLab/assay"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.13448.md",
-        "summary_en_path": "summary_en/2026-12/2612.13448.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.13448.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.13448.md"
+        "summary_zh_path": "summary/2026-12/2612.10099.md",
+        "summary_en_path": "summary_en/2026-12/2612.10099.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.10099.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.10099.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -52,83 +50,36 @@
       }
     },
     {
-      "id": "arxiv:2612.13082",
-      "date": "2026-12-08",
-      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "id": "arxiv:2612.09790",
+      "date": "2026-12-06",
+      "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Hongjin Qian",
-        "Jingsong Gao",
-        "Lei Xiong",
-        "Yuyang Hu",
-        "Guanting Dong",
-        "Yutao Zhu",
-        "Zhicheng Dou",
-        "Zheng Liu"
+        "Ziheng Qin",
+        "Jiuchen Shi",
+        "Zhiyuan Hu",
+        "Yuhui Li",
+        "Jiannong Cao"
       ],
-      "institution": "Beijing Academy of Artificial Intelligence, Kansas State University, Renmin University of China",
+      "institution": "The Hong Kong Polytechnic University",
       "summary": {
-        "zh": "OpticsLab 是首个针对LLM代理运行真实物理实验能力的交互式基准。通过高保真模拟光学实验中的噪声和系统误差，它揭示了当前最先进的LLM在从“理论知识”到“精确实验操作”转化过程中的巨大缺陷。尽管顶级模型在简单任务上表现尚可，但在复杂、需从头组装且受噪声影响的实验中表现糟糕，表明AI辅助实验科学仍面临严峻挑战，特别是在处理物理不确定性和仪器非理想性方面。",
-        "en": "- **Background**: Large Language Models (LLMs) are advancing rapidly in reasoning and agentic capabilities, with claims of solving major scientific problems. However, experimental science requires more than sound..."
+        "zh": "本文针对 LLM 智能体服务中约束解码吞吐量低的问题，提出了 FACT 系统。通过将约束检查从 CPU 迁移至 GPU，并利用 DFA 表查找和批量处理技术，FACT 有效消除了 GPU 等待气泡。实验表明，FACT 在保持 100% 输出合法性的前提下，将吞吐量提升了超过 2 倍，显著优化了大规模多 Schema 场景下的服务效率。",
+        "en": "This paper addresses the low throughput of constrained decoding in LLM agent serving by proposing FACT. By migrating constraint checking from the CPU to the GPU and utilizing DFA table lookups with batch processing,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.13082v1",
-        "pdf": "https://arxiv.org/pdf/2612.13082v1",
-        "github": "https://github.com/qhjqhj00/OpticsLab"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.13082.md",
-        "summary_en_path": "summary_en/2026-12/2612.13082.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.13082.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.13082.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.13673",
-      "date": "2026-12-08",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Laurentiu-Georgian Vasilescu",
-        "Ritvik Gupta",
-        "Pavlos Andreadis"
-      ],
-      "institution": "University of Edinburgh",
-      "summary": {
-        "zh": "本文指出当前LLM代理评估中“评分与结果脱节”的关键问题，提出了一种基于结果 grounding 的过程评估方法。通过理论驱动的细则，该方法不仅在谈判和劝说任务中显著提高了对最终决策的预测精度，还揭示了行为随时间变化的动态影响。这为研究人员提供了一种衡量代理行为如何影响人类决策的有效工具，也为开发者提供了可操作的行为改进反馈，有助于构建更透明、负责任的AI社会代理。",
-        "en": "- **Background**: Large Language Models (LLMs) are evolving from question-answering systems to social actors engaged in goal-directed, multi-turn interactions such as persuasion and negotiation. Understanding which..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.13673v1",
-        "pdf": "https://arxiv.org/pdf/2612.13673v1",
+        "abs": "http://arxiv.org/abs/2612.09790v1",
+        "pdf": "https://arxiv.org/pdf/2612.09790v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.13673.md",
-        "summary_en_path": "summary_en/2026-12/2612.13673.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.13673.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.13673.md"
+        "summary_zh_path": "summary/2026-12/2612.09790.md",
+        "summary_en_path": "summary_en/2026-12/2612.09790.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09790.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09790.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -145,41 +96,63 @@
       }
     },
     {
-      "id": "arxiv:2612.13684",
-      "date": "2026-12-08",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "id": "arxiv:2612.09625",
+      "date": "2026-12-06",
+      "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiaqi Li",
-        "Yutong Bian",
-        "Yanglin Zhang",
-        "Zihao Wang",
-        "Wancheng Niu",
-        "Luoyuan Zhang",
-        "Junjie Ma",
-        "Yingda Shen",
-        "Yuxiang Wang",
-        "Zhizheng Wu"
+        "Huawei Code Model Team",
+        "Bin Wang",
+        "Bin Yu",
+        "Bing Wang",
+        "Chao Gao",
+        "Chongjian Yue",
+        "Chunsheng Deng",
+        "Dewu Zheng",
+        "Dongxu Wang",
+        "Ensheng Shi",
+        "Haoyang Xie",
+        "Hongtao Yu",
+        "Jian Dong",
+        "Jiarui Yang",
+        "Jingyuan Tan",
+        "Jinpeng Huang",
+        "Meishan Zhang",
+        "Mian Wu",
+        "Pan Qin",
+        "Peiming Guo",
+        "Qidong Zhang",
+        "Runqing Tang",
+        "Yangqing Fu",
+        "Yanlin Wang",
+        "Yuchi Ma",
+        "Yuna Xu",
+        "Zhaojie Hou",
+        "Zheng Zhu",
+        "Zhihang Lu",
+        "Zhihong Zhu",
+        "Ziwen Xie",
+        "Zixiang Lu"
       ],
-      "institution": "Amphion Technology Co., Ltd.; The Chinese University of Hong Kong, Shenzhen",
+      "institution": "Huawei Code Model Team",
       "summary": {
-        "zh": "AmphionLive 填补了开源全双工语音交互领域的空白，通过引入“思考者-讲述者”前端架构和异步委托机制，有效解决了复杂任务下的实时响应问题。其发布的 EmiliaDuplex 数据集和 AmphionLive-1.0 模型在延迟、打断处理和工具使用能力上均达到了业界领先水平，为构建下一代实时语音智能体提供了重要的基础设施。",
-        "en": "- **Background**: As personal and super-agent architectures evolve, complex tasks (e.g., multi-step reasoning, code editing) require asynchronous execution, causing traditional single-model assistants to lose..."
+        "zh": "AscendLLM通过构建世界沙盒模拟真实开发环境，并利用递归自我改进机制有效重用开发经验，成功解决了LLM在Ascend C内核生成中面临的长 horizon 决策和经验复用难题。实验证明，该方法不仅显著提升了内核生成的正确性和执行效率，还保持了良好的通用代码能力，为特定硬件领域的代码生成提供了新的范式。",
+        "en": "- **Background**: Efficient training and inference on Ascend NPUs critically depend on low-level Ascend C kernels, which require explicit control over compute tiling, data movement, on-chip memory, and pipeline..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.13684v1",
-        "pdf": "https://arxiv.org/pdf/2612.13684v1",
-        "github": "https://github.com/AmphionTeam/AmphionLive"
+        "abs": "http://arxiv.org/abs/2612.09625v1",
+        "pdf": "https://arxiv.org/pdf/2612.09625v1",
+        "github": "https://gitcode.com/HuaweiCodeModelTeam/AscendLLM"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.13684.md",
-        "summary_en_path": "summary_en/2026-12/2612.13684.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.13684.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.13684.md"
+        "summary_zh_path": "summary/2026-12/2612.09625.md",
+        "summary_en_path": "summary_en/2026-12/2612.09625.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09625.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09625.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -196,34 +169,78 @@
       }
     },
     {
-      "id": "arxiv:2612.13520",
-      "date": "2026-12-08",
-      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
+      "id": "arxiv:2612.09905",
+      "date": "2026-12-06",
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ali Saeizadeh",
-        "Pedram Johari",
-        "Tommaso Melodia"
+        "Jieke Wu",
+        "Balsam Alkouz",
+        "Basem Shihada"
       ],
-      "institution": "Northeastern University",
+      "institution": null,
       "summary": {
-        "zh": "本文提出了一种利用无线数字孪生作为训练场的自进化 AI 代理框架。通过引入独立验证机制，确保只有有效的工程修复才能用于更新代理的知识（无论是通过权重微调还是 Harness 优化）。实验表明，这种方法能显著提升代理在仿真和真实物理环境中处理未知无线网络故障的能力，为实现自主进化的工程 AI 代理提供了可行路径。",
-        "en": "- **Background**: AI agents can write code and run experiments, but transferring lessons from past wireless experiments to unseen tasks remains challenging. Wireless Digital Twins (DTs) offer a risk-free environment for..."
+        "zh": "ResearchWorld 通过解耦持久研究状态与可插拔工人，解决了自主科研智能体迭代成本高和归因难的问题。其核心创新在于支持中途替换工人以进行细粒度评估，并通过优化器蒸馏和重用角色技能。实验证明，该方法在多项基准测试中均优于当前的最先进系统（SOTA），为自动化科学研究提供了更高效、可解释的框架。",
+        "en": "- **Background**: Autonomous research systems (e.g., AI Scientist-v3, EvoScientist) now handle the full scientific workflow from open questions to finished manuscripts, driven by advances in coding agents. -..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.13520v1",
-        "pdf": "https://arxiv.org/pdf/2612.13520v1",
+        "abs": "http://arxiv.org/abs/2612.09905v1",
+        "pdf": "https://arxiv.org/pdf/2612.09905v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.13520.md",
-        "summary_en_path": "summary_en/2026-12/2612.13520.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.13520.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.13520.md"
+        "summary_zh_path": "summary/2026-12/2612.09905.md",
+        "summary_en_path": "summary_en/2026-12/2612.09905.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09905.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09905.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.09903",
+      "date": "2026-12-06",
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Haolun Li",
+        "Peixuan Han",
+        "Jiaxuan You"
+      ],
+      "institution": "University of Illinois Urbana-Champaign",
+      "summary": {
+        "zh": "HER-Bench 是首个专注于评估 LLM Agent 在科学研究场景中构建和演化 Harness 能力的基准测试。通过重构真实科研论文任务，它证明了当前的 LLM Agent 能够通过迭代演化显著提升其执行科研任务的 Harness 性能，并在 unseen 测试集上展现出良好的泛化能力。该工作为未来研究自动化 Agent 基础设施设计提供了重要的评估工具和洞察，特别是关于质量-成本权衡及不同模型作为 Builder 的潜力差异。",
+        "en": "- **Background**: The capability of an LLM agent depends not only on the underlying model but also on its \"harness\"—the operational infrastructure (prompts, workflows, tools) surrounding it. As agents are deployed for..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.09903v1",
+        "pdf": "https://arxiv.org/pdf/2612.09903v1",
+        "github": "https://github.com/kekekawaii2839/her-bench"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.09903.md",
+        "summary_en_path": "summary_en/2026-12/2612.09903.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09903.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09903.md"
       },
       "signals": {
         "priority_keyword": "Agent"
