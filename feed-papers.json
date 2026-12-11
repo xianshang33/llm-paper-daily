@@ -1,39 +1,40 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-10T15:36:32.949874+00:00",
-  "run_date": "2026-12-09",
+  "generated_at": "2026-12-11T02:50:00.674686+00:00",
+  "run_date": "2026-12-10",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.15369",
-      "date": "2026-12-09",
-      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "id": "arxiv:2612.15928",
+      "date": "2026-12-10",
+      "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Di Zhu",
-        "Zihan Chen",
-        "Lei Nico Zheng"
+        "Guanxiong Luo",
+        "Qianjun Zheng",
+        "Tianchi Yu",
+        "Junqing Ma"
       ],
-      "institution": "Stevens Institute of Technology, University of Massachusetts Boston",
+      "institution": "Weekends Lab, TUM, UniPD, UTokyo",
       "summary": {
-        "zh": "本文深入剖析了递归集体智能（RCI）的学习机制，得出结论：RCI主要教会了LLM智能体群体“共享”而非“推理”。递归训练有效地消除了隐藏档案任务中的沟通失败，使私有信息得以流通，但智能体的基础推理能力构成了准确率的上限。这一发现表明，未来的多智能体系统优化应侧重于打破推理瓶颈，而不仅仅是优化信息交换协议。",
-        "en": "- **Background**: In hidden-profile tasks, critical information is distributed among group members. Both human groups and existing LLM agent groups struggle to share this private information, resulting in collective..."
+        "zh": "LoopBit成功解决了极低比特量化下长链推理能力丧失的问题。通过引入带有16-bit低秩修正的循环结构，并利用量化误差初始化，模型能够在不增加位宽的情况下通过多次迭代精炼输出。此外，其独特的架构允许在不改变核心权重和模型大小的情况下进行高效的强化学习微调，显著提升了数学和复杂推理任务的性能，为边缘设备上的高性能LLM部署提供了新范式。",
+        "en": "- **Background**: Running LLMs on resource-constrained edge devices requires extremely low bit-widths (<2 bits/weight). While distillation preserves general knowledge, long-chain reasoning capabilities collapse at such..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15369v1",
-        "pdf": "https://arxiv.org/pdf/2612.15369v1",
+        "abs": "http://arxiv.org/abs/2612.15928v1",
+        "pdf": "https://arxiv.org/pdf/2612.15928v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15369.md",
-        "summary_en_path": "summary_en/2026-12/2612.15369.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15369.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15369.md"
+        "summary_zh_path": "summary/2026-12/2612.15928.md",
+        "summary_en_path": "summary_en/2026-12/2612.15928.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15928.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15928.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -50,76 +51,32 @@
       }
     },
     {
-      "id": "arxiv:2612.15113",
-      "date": "2026-12-09",
-      "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+      "id": "arxiv:2612.15941",
+      "date": "2026-12-10",
+      "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yuhang Wang",
-        "Zhenxing Niu",
-        "Haichang Gao"
+        "Sudipto Guha"
       ],
-      "institution": "Xidian University",
+      "institution": null,
       "summary": {
-        "zh": "本文揭示了多用户 LLM 代理中存在的“授权识别-执行差距”，指出单纯的权限识别不足以防止信息泄露。通过提出 PGVR 方法，文章证明了在推理阶段基于资源谱系对 Value 缓存进行细粒度门控，可以有效解决长程交互中的隐私泄露问题，为构建安全的多主体 LLM 系统提供了新的技术路径和评估标准。",
-        "en": "- **Background**: As Large Language Model (LLM) agents are increasingly deployed in multi-user settings, shared agents must serve multiple principals with varying objectives and access permissions. Existing safety..."
+        "zh": "本文批判了当前依赖第三方、基于基准测试固定参数的解释方法（如TreeSHAP）在实际高风险决策中的不可靠性。作者提出了一种自认证的解释范式，借鉴流式算法思想，通过动态调整计算复杂度（“阶梯”策略）来确保每个解释的正确性。该方法在提供严格正确性保证的同时，通过高效的实现（如GPU加速和低内存优化）甚至在某些指标上超越了现有SOTA，为去中心化和代理式ML系统中的可信解释提供了新方向。",
+        "en": "This paper critiques the unreliability of current third-party, benchmark-fixed explanation methods (like TreeSHAP) in high-stakes decision-making. The authors propose a self-certifying explanation paradigm inspired by..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15113v1",
-        "pdf": "https://arxiv.org/pdf/2612.15113v1",
-        "github": "https://github.com/AstorYH/PGVR"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15113.md",
-        "summary_en_path": "summary_en/2026-12/2612.15113.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15113.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15113.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.15411",
-      "date": "2026-12-09",
-      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Sourish Dey"
-      ],
-      "institution": "SumUp",
-      "summary": {
-        "zh": "本文提供了一个可复现的模板，用于从描述性仪表板转向负责任的对话式决策支持。通过耦合因果推断与 LLM 代理，并辅以严格的评估和治理层，该框架能够更安全地回答干预性问题。研究强调，仅仅集成因果工具是不够的，必须通过多维度的因果反驳和透明的错误报告来建立信任，特别是在自动化评估指标可能失效的情况下。",
-        "en": "- **Background**: Large Language Model (LLM) agents are increasingly used as natural-language interfaces for business data, but the analytics they invoke are predominantly predictive rather than interventional. Business..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.15411v1",
-        "pdf": "https://arxiv.org/pdf/2612.15411v1",
+        "abs": "http://arxiv.org/abs/2612.15941v1",
+        "pdf": "https://arxiv.org/pdf/2612.15941v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15411.md",
-        "summary_en_path": "summary_en/2026-12/2612.15411.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15411.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15411.md"
+        "summary_zh_path": "summary/2026-12/2612.15941.md",
+        "summary_en_path": "summary_en/2026-12/2612.15941.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15941.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15941.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -136,33 +93,35 @@
       }
     },
     {
-      "id": "arxiv:2612.15388",
-      "date": "2026-12-09",
-      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "id": "arxiv:2612.16094",
+      "date": "2026-12-10",
+      "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Shiwali Mohan",
-        "Nate Derbinsky"
+        "Alexandra Savelieva",
+        "Dimitra Emmanouilidou",
+        "Billy Dickson",
+        "Ivan Tashev"
       ],
-      "institution": "Polycog AI",
+      "institution": "Microsoft, Indiana University",
       "summary": {
-        "zh": "cognition 框架通过整合 LLM 的自然语言处理能力与符号系统的确定性推理能力，解决了自主智能体在严格规则任务中不可靠、不可控和不可解释的问题。实验表明，该框架在多个需要复杂推理的领域中，不仅在性能上超越了先进的纯 LLM 方案，还实现了更高的效率和可信度，为构建值得信赖的自主智能体提供了坚实的基础。",
-        "en": "The cognition framework addresses the unreliability, uncontrollability, and unexplainability of autonomous agents in strict-rule tasks by integrating LLMs' natural language capabilities with the deterministic reasoning..."
+        "zh": "本文提出了 UNAGI，一个用于衡量代理编码中开发者性能的操作框架。通过结合正式的方法论和实验工具，UNAGI 解决了现有基准测试无法全面评估开发者在监督代理时的表现的问题。实证研究表明，开发者的主观可持续工作负载限制与实际最佳性能之间存在显著差异，强调了在代理式软件工程中需要更细致、上下文敏感的评估方法。",
+        "en": "This paper presents UNAGI, an operational framework for measuring developer performance in agentic coding. By combining formal methodology with experimental tooling, UNAGI addresses the limitations of existing..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15388v1",
-        "pdf": "https://arxiv.org/pdf/2612.15388v1",
+        "abs": "http://arxiv.org/abs/2612.16094v1",
+        "pdf": "https://arxiv.org/pdf/2612.16094v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15388.md",
-        "summary_en_path": "summary_en/2026-12/2612.15388.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15388.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15388.md"
+        "summary_zh_path": "summary/2026-12/2612.16094.md",
+        "summary_en_path": "summary_en/2026-12/2612.16094.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.16094.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.16094.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -179,36 +138,33 @@
       }
     },
     {
-      "id": "arxiv:2612.15352",
-      "date": "2026-12-09",
-      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "id": "arxiv:2612.15967",
+      "date": "2026-12-10",
+      "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiaji Deng",
-        "Hao Chen",
-        "Yue Wu",
-        "Zhaoyang Liu",
-        "Bolin Ding"
+        "Brian Jalaian",
+        "Venkat R. Dasari"
       ],
-      "institution": "Alibaba Token Foundry, Tencent, UCAS",
+      "institution": "University of West Florida",
       "summary": {
-        "zh": "本文提出了 Robot Daily Exam (RDE) 基准，填补了现有具身智能评估在连续性、交互性和自我改进能力方面的空白。通过模拟真实工作场所中长达 10 天的连续工作，RDE 揭示了当前前沿 MLLM...",
-        "en": "This paper introduces the Robot Daily Exam (RDE) benchmark, addressing gaps in continuity, interactivity, and self-improvement in existing embodied AI evaluations. By simulating 10 consecutive workdays in realistic..."
+        "zh": "本文揭示了当前自主 AI 研究循环中的核心缺陷：忽视重执行噪声导致的伪优化。通过实证测量，证明了在 LLM 量化等场景中，噪声幅度往往超过优化收益，使得基于单次运行的决策规则失效。文章呼吁建立严格的统计接受规则，建议采用多次重复实验（如5次或更多）并正确使用统计检验，而非依赖有偏的“最佳单次”或无效的序列检验方法，以确保自主科研的严谨性。",
+        "en": "- **Background**: Autonomous research loops are increasingly common, where agents automatically propose code changes, train models, and accept changes if metrics improve compared to an incumbent. Systems like Karpathy's..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15352v1",
-        "pdf": "https://arxiv.org/pdf/2612.15352v1",
-        "github": "https://github.com/tapeo-ai/robot-daily-exam"
+        "abs": "http://arxiv.org/abs/2612.15967v1",
+        "pdf": "https://arxiv.org/pdf/2612.15967v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15352.md",
-        "summary_en_path": "summary_en/2026-12/2612.15352.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15352.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15352.md"
+        "summary_zh_path": "summary/2026-12/2612.15967.md",
+        "summary_en_path": "summary_en/2026-12/2612.15967.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15967.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15967.md"
       },
       "signals": {
         "priority_keyword": "Agent"

@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.10_15:36-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.11_02:50-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,13 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月10日 15:36</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月11日 02:50</sub></summary>
 <br>
 
-- Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups 
-- Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents 
-- From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail 
-- cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents 
-- Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work 
+- LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine 
+- Who explains the explanations? Correctness, Memory, Shape and Streams 
+- UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding 
+- Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +41,10 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-10</span> | **LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine**<br><sub>机构: Weekends Lab, TUM, UniPD, UTokyo<br>LoopBit成功解决了极低比特量化下长链推理能力丧失的问题。通过引入带有16-bit低秩修正的循环结构，并利用量化误差初始化，模型能够在不增加位宽的情况下通过多次迭代精炼输出。此外，其独特的架构允许在不改变核心权重和模型大小的情况下进行高效的强化学习微调，显著提升了数学和复杂推理任务的性能，为边缘设备上的高性能LLM部署提供了新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15928v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15928.md)  |
+| <span style='display: inline-block; width: 42px;'>12-10</span> | **Who explains the explanations? Correctness, Memory, Shape and Streams**<br><sub>本文批判了当前依赖第三方、基于基准测试固定参数的解释方法（如TreeSHAP）在实际高风险决策中的不可靠性。作者提出了一种自认证的解释范式，借鉴流式算法思想，通过动态调整计算复杂度（“阶梯”策略）来确保每个解释的正确性。该方法在提供严格正确性保证的同时，通过高效的实现（如GPU加速和低内存优化）甚至在某些指标上超越了现有SOTA，为去中心化和代理式ML系统中的可信解释提供了新方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15941v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15941.md)  |
+| <span style='display: inline-block; width: 42px;'>12-10</span> | **UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding**<br><sub>机构: Microsoft, Indiana University<br>本文提出了 UNAGI，一个用于衡量代理编码中开发者性能的操作框架。通过结合正式的方法论和实验工具，UNAGI 解决了现有基准测试无法全面评估开发者在监督代理时的表现的问题。实证研究表明，开发者的主观可持续工作负载限制与实际最佳性能之间存在显著差异，强调了在代理式软件工程中需要更细致、上下文敏感的评估方法。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.16094v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.16094.md)  |
+| <span style='display: inline-block; width: 42px;'>12-10</span> | **Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation**<br><sub>机构: University of West Florida<br>本文揭示了当前自主 AI 研究循环中的核心缺陷：忽视重执行噪声导致的伪优化。通过实证测量，证明了在 LLM 量化等场景中，噪声幅度往往超过优化收益，使得基于单次运行的决策规则失效。文章呼吁建立严格的统计接受规则，建议采用多次重复实验（如5次或更多）并正确使用统计检验，而非依赖有偏的“最佳单次”或无效的序列检验方法，以确保自主科研的严谨性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15967v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15967.md)  |
 | <span style='display: inline-block; width: 42px;'>12-09</span> | **Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups**<br><sub>机构: Stevens Institute of Technology, University of Massachusetts Boston<br>本文深入剖析了递归集体智能（RCI）的学习机制，得出结论：RCI主要教会了LLM智能体群体“共享”而非“推理”。递归训练有效地消除了隐藏档案任务中的沟通失败，使私有信息得以流通，但智能体的基础推理能力构成了准确率的上限。这一发现表明，未来的多智能体系统优化应侧重于打破推理瓶颈，而不仅仅是优化信息交换协议。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15369v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15369.md)  |
 | <span style='display: inline-block; width: 42px;'>12-09</span> | **Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents**<br><sub>机构: Xidian University<br>本文揭示了多用户 LLM 代理中存在的“授权识别-执行差距”，指出单纯的权限识别不足以防止信息泄露。通过提出 PGVR 方法，文章证明了在推理阶段基于资源谱系对 Value 缓存进行细粒度门控，可以有效解决长程交互中的隐私泄露问题，为构建安全的多主体 LLM 系统提供了新的技术路径和评估标准。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15113v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15113.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/AstorYH/PGVR)</div> |
 | <span style='display: inline-block; width: 42px;'>12-09</span> | **From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail**<br><sub>机构: SumUp<br>本文提供了一个可复现的模板，用于从描述性仪表板转向负责任的对话式决策支持。通过耦合因果推断与 LLM 代理，并辅以严格的评估和治理层，该框架能够更安全地回答干预性问题。研究强调，仅仅集成因果工具是不够的，必须通过多维度的因果反驳和透明的错误报告来建立信任，特别是在自动化评估指标可能失效的情况下。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15411v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15411.md)  |
