@@ -1,82 +1,44 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-11T02:50:00.674686+00:00",
-  "run_date": "2026-12-10",
+  "generated_at": "2026-12-12T02:44:55.860744+00:00",
+  "run_date": "2026-12-05",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.15928",
-      "date": "2026-12-10",
-      "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+      "id": "arxiv:2612.08999",
+      "date": "2026-12-05",
+      "title": "The Idea Gap: Why Open LLM Agents Fail New Environments",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Guanxiong Luo",
-        "Qianjun Zheng",
-        "Tianchi Yu",
-        "Junqing Ma"
-      ],
-      "institution": "Weekends Lab, TUM, UniPD, UTokyo",
-      "summary": {
-        "zh": "LoopBit成功解决了极低比特量化下长链推理能力丧失的问题。通过引入带有16-bit低秩修正的循环结构，并利用量化误差初始化，模型能够在不增加位宽的情况下通过多次迭代精炼输出。此外，其独特的架构允许在不改变核心权重和模型大小的情况下进行高效的强化学习微调，显著提升了数学和复杂推理任务的性能，为边缘设备上的高性能LLM部署提供了新范式。",
-        "en": "- **Background**: Running LLMs on resource-constrained edge devices requires extremely low bit-widths (<2 bits/weight). While distillation preserves general knowledge, long-chain reasoning capabilities collapse at such..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.15928v1",
-        "pdf": "https://arxiv.org/pdf/2612.15928v1",
-        "github": null
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15928.md",
-        "summary_en_path": "summary_en/2026-12/2612.15928.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15928.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15928.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.15941",
-      "date": "2026-12-10",
-      "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Sudipto Guha"
+        "Satyam Dwivedi",
+        "Nishi Kumari",
+        "Diwakar Mishra",
+        "Avinash Pandey",
+        "Anurag Purushottam",
+        "Pawan Rajput",
+        "Piyush Tripathi",
+        "Rakhi Verma"
       ],
       "institution": null,
       "summary": {
-        "zh": "本文批判了当前依赖第三方、基于基准测试固定参数的解释方法（如TreeSHAP）在实际高风险决策中的不可靠性。作者提出了一种自认证的解释范式，借鉴流式算法思想，通过动态调整计算复杂度（“阶梯”策略）来确保每个解释的正确性。该方法在提供严格正确性保证的同时，通过高效的实现（如GPU加速和低内存优化）甚至在某些指标上超越了现有SOTA，为去中心化和代理式ML系统中的可信解释提供了新方向。",
-        "en": "This paper critiques the unreliability of current third-party, benchmark-fixed explanation methods (like TreeSHAP) in high-stakes decision-making. The authors propose a self-certifying explanation paradigm inspired by..."
+        "zh": "该论文揭示了开源 LLM Agent 在新环境中失败的主要原因并非能力不足，而是难以自发发现解决问题的核心“想法”。通过提出“想法差距”这一可度量的指标，作者证明了直接提供核心思路能显著提升 Agent 性能，远超增加模型规模或优化提示的效果。研究发布了相关的规则、案例、测试集和协议，为未来评估和改进 Agent 的推理能力提供了新的基准和方法论。",
+        "en": "- **Background**: Current LLM Agent benchmarks (e.g., ARC-AGI) typically report a single score per task. When an agent fails on unseen tasks, the score does not reveal the root cause: whether it lacked context, tools,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15941v1",
-        "pdf": "https://arxiv.org/pdf/2612.15941v1",
+        "abs": "http://arxiv.org/abs/2612.08999v1",
+        "pdf": "https://arxiv.org/pdf/2612.08999v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15941.md",
-        "summary_en_path": "summary_en/2026-12/2612.15941.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15941.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15941.md"
+        "summary_zh_path": "summary/2026-12/2612.08999.md",
+        "summary_en_path": "summary_en/2026-12/2612.08999.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08999.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08999.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -93,35 +55,33 @@
       }
     },
     {
-      "id": "arxiv:2612.16094",
-      "date": "2026-12-10",
-      "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding",
+      "id": "arxiv:2612.09188",
+      "date": "2026-12-05",
+      "title": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Alexandra Savelieva",
-        "Dimitra Emmanouilidou",
-        "Billy Dickson",
-        "Ivan Tashev"
+        "Yishan Du",
+        "Mutlu Cukurova"
       ],
-      "institution": "Microsoft, Indiana University",
+      "institution": "University College London",
       "summary": {
-        "zh": "本文提出了 UNAGI，一个用于衡量代理编码中开发者性能的操作框架。通过结合正式的方法论和实验工具，UNAGI 解决了现有基准测试无法全面评估开发者在监督代理时的表现的问题。实证研究表明，开发者的主观可持续工作负载限制与实际最佳性能之间存在显著差异，强调了在代理式软件工程中需要更细致、上下文敏感的评估方法。",
-        "en": "This paper presents UNAGI, an operational framework for measuring developer performance in agentic coding. By combining formal methodology with experimental tooling, UNAGI addresses the limitations of existing..."
+        "zh": "本文指出LLM生成的教育反馈中存在隐蔽的性别偏见，这些偏见不仅体现在显性语言上，更体现在深层的教学法框架中（如赋予学生的主体性差异）。通过提出跨度级别的细粒度分析方法，研究成功定位并解释了这些差异，证明了可比性的反馈内容可能蕴含不同的教学机会。该工作为设计更公平的AI辅助反馈系统提供了具体的审计工具和理论依据，建议教育者和系统设计者关注反馈片段层面的教学法 framing 而非仅仅关注整体评分。",
+        "en": "- **Background**: As Large Language Models (LLMs) are increasingly used for educational feedback, gender bias has become a significant concern for educational equity. Evidence shows systematic gender-conditioned..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.16094v1",
-        "pdf": "https://arxiv.org/pdf/2612.16094v1",
+        "abs": "http://arxiv.org/abs/2612.09188v1",
+        "pdf": "https://arxiv.org/pdf/2612.09188v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.16094.md",
-        "summary_en_path": "summary_en/2026-12/2612.16094.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.16094.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.16094.md"
+        "summary_zh_path": "summary/2026-12/2612.09188.md",
+        "summary_en_path": "summary_en/2026-12/2612.09188.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09188.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09188.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -138,33 +98,128 @@
       }
     },
     {
-      "id": "arxiv:2612.15967",
-      "date": "2026-12-10",
-      "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+      "id": "arxiv:2612.08883",
+      "date": "2026-12-05",
+      "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Brian Jalaian",
-        "Venkat R. Dasari"
+        "Jianxin Huang",
+        "Fengyuan Lu",
+        "Weinong Wang",
+        "Haotian Xu",
+        "Jingyi Peng",
+        "Takashi Isobe",
+        "Qi Fan"
       ],
-      "institution": "University of West Florida",
+      "institution": "Nanjing University, Xi’an Jiaotong University, Independent Researcher, Singapore Management University, Tsinghua University",
       "summary": {
-        "zh": "本文揭示了当前自主 AI 研究循环中的核心缺陷：忽视重执行噪声导致的伪优化。通过实证测量，证明了在 LLM 量化等场景中，噪声幅度往往超过优化收益，使得基于单次运行的决策规则失效。文章呼吁建立严格的统计接受规则，建议采用多次重复实验（如5次或更多）并正确使用统计检验，而非依赖有偏的“最佳单次”或无效的序列检验方法，以确保自主科研的严谨性。",
-        "en": "- **Background**: Autonomous research loops are increasingly common, where agents automatically propose code changes, train models, and accept changes if metrics improve compared to an incumbent. Systems like Karpathy's..."
+        "zh": "本文指出了当前基于技能的智能体训练中“提供技能”与“遵循技能”之间的脱节问题。通过引入“Skill Adherence”这一新颖的度量标准，并利用LLM生成量规进行自动化评分，作者成功地将技能遵循程度转化为强化学习中的稠密奖励信号。实验证明，这种方法不仅显著提高了智能体在复杂任务（如ALFWorld, EB-ALFRED）上的成功率，还大幅提升了训练样本效率，为构建更可靠、更可解释的智能体提供了新的思路。",
+        "en": "This paper addresses the gap between \"providing skills\" and \"following skills\" in agent training. By introducing \"Skill Adherence,\" a novel metric scored by LLMs against auto-generated rubrics, the authors successfully..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.15967v1",
-        "pdf": "https://arxiv.org/pdf/2612.15967v1",
+        "abs": "http://arxiv.org/abs/2612.08883v1",
+        "pdf": "https://arxiv.org/pdf/2612.08883v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.15967.md",
-        "summary_en_path": "summary_en/2026-12/2612.15967.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.15967.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.15967.md"
+        "summary_zh_path": "summary/2026-12/2612.08883.md",
+        "summary_en_path": "summary_en/2026-12/2612.08883.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08883.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08883.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.08834",
+      "date": "2026-12-05",
+      "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Deying Song",
+        "Xueying Ding"
+      ],
+      "institution": "Carnegie Mellon University",
+      "summary": {
+        "zh": "本文针对量化金融中实证复现的可靠性问题，提出了 QuantCrew 多智能体系统。通过引入角色分离、严格的金融领域 safeguards 和双向验证机制，该系统有效解决了方法不明确和时间泄露等核心挑战。实验表明，QuantCrew 在 QPaperBench 上不仅能成功复现有效结果，还能准确识别并拒绝无效或不匹配的声明，为数据科学自动化的多智能体系统设计提供了重要参考。",
+        "en": "- **Background**: Empirical claims in data-intensive science, particularly quantitative finance, often fail under replication. False positives carry asymmetric costs by misdirecting downstream decisions."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.08834v1",
+        "pdf": "https://arxiv.org/pdf/2612.08834v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.08834.md",
+        "summary_en_path": "summary_en/2026-12/2612.08834.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08834.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08834.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.09006",
+      "date": "2026-12-05",
+      "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Liguang Liu",
+        "Daoyuan Li",
+        "Jiawen Kang",
+        "Zuyuan Yang",
+        "Xiaohuan Li",
+        "Shengli Xie"
+      ],
+      "institution": "Guangdong University of Technology",
+      "summary": {
+        "zh": "MorphFlow 通过引入测试时拓扑优化和有效性感知图变形机制，成功解决了智能体工作流在查询级自适应中的灵活性与可执行性矛盾。该方法利用轻量级的强化学习策略和可复用拓扑先验，在保证高准确率的同时大幅降低了推理成本，为动态智能体编排提供了一种高效、可靠的解决方案。",
+        "en": "- **Background**: Agentic workflow orchestration is a promising paradigm for enhancing LLM-based multi-agent systems, but adapting workflow topology to individual queries remains challenging. - **Limitations of Existing..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.09006v1",
+        "pdf": "https://arxiv.org/pdf/2612.09006v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.09006.md",
+        "summary_en_path": "summary_en/2026-12/2612.09006.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09006.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09006.md"
       },
       "signals": {
         "priority_keyword": "Agent"
