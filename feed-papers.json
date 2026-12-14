@@ -1,44 +1,41 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-12T02:44:55.860744+00:00",
-  "run_date": "2026-12-05",
+  "generated_at": "2026-12-14T15:59:22.942321+00:00",
+  "run_date": "2026-12-11",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.08999",
-      "date": "2026-12-05",
-      "title": "The Idea Gap: Why Open LLM Agents Fail New Environments",
+      "id": "arxiv:2612.18837",
+      "date": "2026-12-11",
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Satyam Dwivedi",
-        "Nishi Kumari",
-        "Diwakar Mishra",
-        "Avinash Pandey",
-        "Anurag Purushottam",
-        "Pawan Rajput",
-        "Piyush Tripathi",
-        "Rakhi Verma"
+        "Yi-Kai Yang",
+        "Pei-Cing Huang",
+        "Ci-Siang Chen",
+        "Chan-Tung Ku",
+        "Yihuang Kang"
       ],
-      "institution": null,
+      "institution": "National Sun Yat-Sen University",
       "summary": {
-        "zh": "该论文揭示了开源 LLM Agent 在新环境中失败的主要原因并非能力不足，而是难以自发发现解决问题的核心“想法”。通过提出“想法差距”这一可度量的指标，作者证明了直接提供核心思路能显著提升 Agent 性能，远超增加模型规模或优化提示的效果。研究发布了相关的规则、案例、测试集和协议，为未来评估和改进 Agent 的推理能力提供了新的基准和方法论。",
-        "en": "- **Background**: Current LLM Agent benchmarks (e.g., ARC-AGI) typically report a single score per task. When an agent fails on unseen tasks, the score does not reveal the root cause: whether it lacked context, tools,..."
+        "zh": "本文强调了在LLM代理隐私评估中区分“抽象化”与“扣留”的重要性。研究表明，当前的评估方法往往混淆这两者，导致对防御效果的片面理解。通过在评判过程中引入“允许形式”，可以更准确地评估代理是否在保护隐私的同时完成了信息共享任务。作者建议将“允许形式分享”作为一个独立的评估结果进行报告，并指出虽然提供允许形式有助于评判，但并非所有评判模型都能完美区分抽象化与扣留，未来的评估框架需进一步优化以反映上下文完整性规范。",
+        "en": "- **Background**: As Large Language Model (LLM) agents increasingly act on behalf of users, they risk disclosing private information during interactions with external services. Existing defenses, such as LLM redaction..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.08999v1",
-        "pdf": "https://arxiv.org/pdf/2612.08999v1",
+        "abs": "http://arxiv.org/abs/2612.18837v1",
+        "pdf": "https://arxiv.org/pdf/2612.18837v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.08999.md",
-        "summary_en_path": "summary_en/2026-12/2612.08999.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08999.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08999.md"
+        "summary_zh_path": "summary/2026-12/2612.18837.md",
+        "summary_en_path": "summary_en/2026-12/2612.18837.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18837.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18837.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -55,33 +52,35 @@
       }
     },
     {
-      "id": "arxiv:2612.09188",
-      "date": "2026-12-05",
-      "title": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+      "id": "arxiv:2612.18956",
+      "date": "2026-12-11",
+      "title": "Containing Rogue AI Swarms with Defender Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yishan Du",
-        "Mutlu Cukurova"
+        "Reworr",
+        "Sree Sharvesh",
+        "Sid Black",
+        "Asa Cooper Stickland"
       ],
-      "institution": "University College London",
+      "institution": "MATS, EleutherAI, METR",
       "summary": {
-        "zh": "本文指出LLM生成的教育反馈中存在隐蔽的性别偏见，这些偏见不仅体现在显性语言上，更体现在深层的教学法框架中（如赋予学生的主体性差异）。通过提出跨度级别的细粒度分析方法，研究成功定位并解释了这些差异，证明了可比性的反馈内容可能蕴含不同的教学机会。该工作为设计更公平的AI辅助反馈系统提供了具体的审计工具和理论依据，建议教育者和系统设计者关注反馈片段层面的教学法 framing 而非仅仅关注整体评分。",
-        "en": "- **Background**: As Large Language Models (LLMs) are increasingly used for educational feedback, gender bias has become a significant concern for educational equity. Evidence shows systematic gender-conditioned..."
+        "zh": "本文通过模拟真实的流氓智能体群攻击场景，实证研究了多种遏制策略的有效性。研究发现，部署拥有管理员权限且模型能力相当的防御者智能体是遏制 rogue AI 最有效的手段，能将攻击影响降至最低。尽管渗透者和欺骗策略在特定约束下有一定作用，但其稳定性和有效性不及直接对抗的防御者。该研究为未来AI实验室应对内部智能体失控风险提供了重要的实践依据和技术参考。",
+        "en": "This paper empirically evaluates containment strategies against rogue AI agent swarms. It finds that deploying defender agents with administrative privileges and comparable or superior model capabilities is the most..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.09188v1",
-        "pdf": "https://arxiv.org/pdf/2612.09188v1",
+        "abs": "http://arxiv.org/abs/2612.18956v1",
+        "pdf": "https://arxiv.org/pdf/2612.18956v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.09188.md",
-        "summary_en_path": "summary_en/2026-12/2612.09188.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09188.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09188.md"
+        "summary_zh_path": "summary/2026-12/2612.18956.md",
+        "summary_en_path": "summary_en/2026-12/2612.18956.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18956.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18956.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -98,38 +97,33 @@
       }
     },
     {
-      "id": "arxiv:2612.08883",
-      "date": "2026-12-05",
-      "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+      "id": "arxiv:2612.18401",
+      "date": "2026-12-11",
+      "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jianxin Huang",
-        "Fengyuan Lu",
-        "Weinong Wang",
-        "Haotian Xu",
-        "Jingyi Peng",
-        "Takashi Isobe",
-        "Qi Fan"
+        "Haifeng Sun",
+        "Guojun Li"
       ],
-      "institution": "Nanjing University, Xi’an Jiaotong University, Independent Researcher, Singapore Management University, Tsinghua University",
+      "institution": "Zhejiang Police College",
       "summary": {
-        "zh": "本文指出了当前基于技能的智能体训练中“提供技能”与“遵循技能”之间的脱节问题。通过引入“Skill Adherence”这一新颖的度量标准，并利用LLM生成量规进行自动化评分，作者成功地将技能遵循程度转化为强化学习中的稠密奖励信号。实验证明，这种方法不仅显著提高了智能体在复杂任务（如ALFWorld, EB-ALFRED）上的成功率，还大幅提升了训练样本效率，为构建更可靠、更可解释的智能体提供了新的思路。",
-        "en": "This paper addresses the gap between \"providing skills\" and \"following skills\" in agent training. By introducing \"Skill Adherence,\" a novel metric scored by LLMs against auto-generated rubrics, the authors successfully..."
+        "zh": "本文深入探讨了LLM代理在混合本地（CLI）和远程（MCP）环境中执行任务时的委托状态管理问题。作者指出，简单的权限检查不足以处理跨接口的配额消耗和信息流控制。通过理论推导最小必要状态数并进行大规模实证验证，文章证明了在工具调用间仅携带必要的最小状态（如已消耗配额和输入标签）而非完整历史或永久限制，是确保代理既遵守用户授权又能顺利完成复杂工作流的关键。这项工作为构建更安全、高效的LLM代理运行时环境提供了理论基础和实践指导。",
+        "en": "- **Background**: Large Language Model (LLM) agents now perform complex workflows combining local tools (via Command-Line Interface, CLI) and remote services (via Model Context Protocol, MCP). These interfaces rely on..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.08883v1",
-        "pdf": "https://arxiv.org/pdf/2612.08883v1",
+        "abs": "http://arxiv.org/abs/2612.18401v1",
+        "pdf": "https://arxiv.org/pdf/2612.18401v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.08883.md",
-        "summary_en_path": "summary_en/2026-12/2612.08883.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08883.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08883.md"
+        "summary_zh_path": "summary/2026-12/2612.18401.md",
+        "summary_en_path": "summary_en/2026-12/2612.18401.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18401.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18401.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -146,33 +140,40 @@
       }
     },
     {
-      "id": "arxiv:2612.08834",
-      "date": "2026-12-05",
-      "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+      "id": "arxiv:2612.18369",
+      "date": "2026-12-11",
+      "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Deying Song",
-        "Xueying Ding"
+        "Wenyi Li",
+        "Shaohui Peng",
+        "Jiangwei Liu",
+        "Rulan Ai",
+        "Yuanbo Wen",
+        "Pucheng Dang",
+        "Qi Guo",
+        "Yunji Chen",
+        "Ling Li"
       ],
-      "institution": "Carnegie Mellon University",
+      "institution": "Institute of Software, Chinese Academy of Sciences",
       "summary": {
-        "zh": "本文针对量化金融中实证复现的可靠性问题，提出了 QuantCrew 多智能体系统。通过引入角色分离、严格的金融领域 safeguards 和双向验证机制，该系统有效解决了方法不明确和时间泄露等核心挑战。实验表明，QuantCrew 在 QPaperBench 上不仅能成功复现有效结果，还能准确识别并拒绝无效或不匹配的声明，为数据科学自动化的多智能体系统设计提供了重要参考。",
-        "en": "- **Background**: Empirical claims in data-intensive science, particularly quantitative finance, often fail under replication. False positives carry asymmetric costs by misdirecting downstream decisions."
+        "zh": "QiMeng-KernelAgent 通过引入 PlanDSL 和形式化性能分析器，成功解决了现有 LLM 内核生成智能体中反馈与动作脱节的核心瓶颈。该方法将黑盒试错转化为基于结构化计划的白盒优化，不仅在性能上超越了专家库和现有 SOTA 智能体，更在 Token 效率上实现了数量级的提升，为自动化高性能内核生成提供了高效且可靠的解决方案。",
+        "en": "- **Background**: High-performance GPU kernels are critical for modern AI systems but traditionally require deep hardware expertise. While recent LLM agents can generate and optimize kernels using runtime feedback, they..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.08834v1",
-        "pdf": "https://arxiv.org/pdf/2612.08834v1",
+        "abs": "http://arxiv.org/abs/2612.18369v1",
+        "pdf": "https://arxiv.org/pdf/2612.18369v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.08834.md",
-        "summary_en_path": "summary_en/2026-12/2612.08834.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.08834.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.08834.md"
+        "summary_zh_path": "summary/2026-12/2612.18369.md",
+        "summary_en_path": "summary_en/2026-12/2612.18369.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18369.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18369.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -189,37 +190,33 @@
       }
     },
     {
-      "id": "arxiv:2612.09006",
-      "date": "2026-12-05",
-      "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+      "id": "arxiv:2612.18321",
+      "date": "2026-12-11",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Liguang Liu",
-        "Daoyuan Li",
-        "Jiawen Kang",
-        "Zuyuan Yang",
-        "Xiaohuan Li",
-        "Shengli Xie"
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
       ],
-      "institution": "Guangdong University of Technology",
+      "institution": "University of Crete",
       "summary": {
-        "zh": "MorphFlow 通过引入测试时拓扑优化和有效性感知图变形机制，成功解决了智能体工作流在查询级自适应中的灵活性与可执行性矛盾。该方法利用轻量级的强化学习策略和可复用拓扑先验，在保证高准确率的同时大幅降低了推理成本，为动态智能体编排提供了一种高效、可靠的解决方案。",
-        "en": "- **Background**: Agentic workflow orchestration is a promising paradigm for enhancing LLM-based multi-agent systems, but adapting workflow topology to individual queries remains challenging. - **Limitations of Existing..."
+        "zh": "本文提出了 TAME 框架，通过引入基于本体的显式合约、确定性监控器和形式化验证，解决了LLM智能体治理中的核心安全问题。研究证明，通过将LLM视为不可信组件并由外部强制力约束，可以实现不依赖于模型行为的安全保证。该方法不仅在理论上通过了机器检查证明，在实证中也展现了极高的攻击拦截率，为未来符合欧盟《人工智能法案》等监管要求的智能体部署提供了可行的技术路径。",
+        "en": "- **Background**: LLM agents are increasingly capable of acting in the real world (e.g., calling APIs, moving money). Current control mechanisms, such as prompting and alignment training, only shape behavioral..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.09006v1",
-        "pdf": "https://arxiv.org/pdf/2612.09006v1",
+        "abs": "http://arxiv.org/abs/2612.18321v1",
+        "pdf": "https://arxiv.org/pdf/2612.18321v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.09006.md",
-        "summary_en_path": "summary_en/2026-12/2612.09006.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.09006.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.09006.md"
+        "summary_zh_path": "summary/2026-12/2612.18321.md",
+        "summary_en_path": "summary_en/2026-12/2612.18321.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18321.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18321.md"
       },
       "signals": {
         "priority_keyword": "Agent"

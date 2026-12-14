@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.11_02:50-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.14_15:59-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,13 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月11日 02:50</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月14日 15:59</sub></summary>
 <br>
 
-- LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine 
-- Who explains the explanations? Correctness, Memory, Shape and Streams 
-- UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding 
-- Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation 
+- Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation 
+- Containing Rogue AI Swarms with Defender Agents 
+- How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls? 
+- QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation 
+- How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -41,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-11</span> | **Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation**<br><sub>机构: National Sun Yat-Sen University<br>本文强调了在LLM代理隐私评估中区分“抽象化”与“扣留”的重要性。研究表明，当前的评估方法往往混淆这两者，导致对防御效果的片面理解。通过在评判过程中引入“允许形式”，可以更准确地评估代理是否在保护隐私的同时完成了信息共享任务。作者建议将“允许形式分享”作为一个独立的评估结果进行报告，并指出虽然提供允许形式有助于评判，但并非所有评判模型都能完美区分抽象化与扣留，未来的评估框架需进一步优化以反映上下文完整性规范。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18837v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18837.md)  |
+| <span style='display: inline-block; width: 42px;'>12-11</span> | **Containing Rogue AI Swarms with Defender Agents**<br><sub>机构: MATS, EleutherAI, METR<br>本文通过模拟真实的流氓智能体群攻击场景，实证研究了多种遏制策略的有效性。研究发现，部署拥有管理员权限且模型能力相当的防御者智能体是遏制 rogue AI 最有效的手段，能将攻击影响降至最低。尽管渗透者和欺骗策略在特定约束下有一定作用，但其稳定性和有效性不及直接对抗的防御者。该研究为未来AI实验室应对内部智能体失控风险提供了重要的实践依据和技术参考。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18956v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18956.md)  |
+| <span style='display: inline-block; width: 42px;'>12-11</span> | **How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?**<br><sub>机构: Zhejiang Police College<br>本文深入探讨了LLM代理在混合本地（CLI）和远程（MCP）环境中执行任务时的委托状态管理问题。作者指出，简单的权限检查不足以处理跨接口的配额消耗和信息流控制。通过理论推导最小必要状态数并进行大规模实证验证，文章证明了在工具调用间仅携带必要的最小状态（如已消耗配额和输入标签）而非完整历史或永久限制，是确保代理既遵守用户授权又能顺利完成复杂工作流的关键。这项工作为构建更安全、高效的LLM代理运行时环境提供了理论基础和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18401v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18401.md)  |
+| <span style='display: inline-block; width: 42px;'>12-11</span> | **QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation**<br><sub>机构: Institute of Software, Chinese Academy of Sciences<br>QiMeng-KernelAgent 通过引入 PlanDSL 和形式化性能分析器，成功解决了现有 LLM 内核生成智能体中反馈与动作脱节的核心瓶颈。该方法将黑盒试错转化为基于结构化计划的白盒优化，不仅在性能上超越了专家库和现有 SOTA 智能体，更在 Token 效率上实现了数量级的提升，为自动化高性能内核生成提供了高效且可靠的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18369v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18369.md)  |
+| <span style='display: inline-block; width: 42px;'>12-11</span> | **How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents**<br><sub>机构: University of Crete<br>本文提出了 TAME 框架，通过引入基于本体的显式合约、确定性监控器和形式化验证，解决了LLM智能体治理中的核心安全问题。研究证明，通过将LLM视为不可信组件并由外部强制力约束，可以实现不依赖于模型行为的安全保证。该方法不仅在理论上通过了机器检查证明，在实证中也展现了极高的攻击拦截率，为未来符合欧盟《人工智能法案》等监管要求的智能体部署提供了可行的技术路径。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18321v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18321.md)  |
 | <span style='display: inline-block; width: 42px;'>12-10</span> | **LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine**<br><sub>机构: Weekends Lab, TUM, UniPD, UTokyo<br>LoopBit成功解决了极低比特量化下长链推理能力丧失的问题。通过引入带有16-bit低秩修正的循环结构，并利用量化误差初始化，模型能够在不增加位宽的情况下通过多次迭代精炼输出。此外，其独特的架构允许在不改变核心权重和模型大小的情况下进行高效的强化学习微调，显著提升了数学和复杂推理任务的性能，为边缘设备上的高性能LLM部署提供了新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15928v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15928.md)  |
 | <span style='display: inline-block; width: 42px;'>12-10</span> | **Who explains the explanations? Correctness, Memory, Shape and Streams**<br><sub>本文批判了当前依赖第三方、基于基准测试固定参数的解释方法（如TreeSHAP）在实际高风险决策中的不可靠性。作者提出了一种自认证的解释范式，借鉴流式算法思想，通过动态调整计算复杂度（“阶梯”策略）来确保每个解释的正确性。该方法在提供严格正确性保证的同时，通过高效的实现（如GPU加速和低内存优化）甚至在某些指标上超越了现有SOTA，为去中心化和代理式ML系统中的可信解释提供了新方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.15941v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.15941.md)  |
 | <span style='display: inline-block; width: 42px;'>12-10</span> | **UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding**<br><sub>机构: Microsoft, Indiana University<br>本文提出了 UNAGI，一个用于衡量代理编码中开发者性能的操作框架。通过结合正式的方法论和实验工具，UNAGI 解决了现有基准测试无法全面评估开发者在监督代理时的表现的问题。实证研究表明，开发者的主观可持续工作负载限制与实际最佳性能之间存在显著差异，强调了在代理式软件工程中需要更细致、上下文敏感的评估方法。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.16094v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.16094.md)  |
