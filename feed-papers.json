@@ -1,41 +1,42 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-14T15:59:22.942321+00:00",
-  "run_date": "2026-12-11",
+  "generated_at": "2026-12-15T06:57:20.231385+00:00",
+  "run_date": "2026-12-14",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.18837",
-      "date": "2026-12-11",
-      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "id": "arxiv:2612.21786",
+      "date": "2026-12-14",
+      "title": "What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yi-Kai Yang",
-        "Pei-Cing Huang",
-        "Ci-Siang Chen",
-        "Chan-Tung Ku",
-        "Yihuang Kang"
+        "Yinghao Li",
+        "Shaojuan Wu",
+        "Yanyan Wang",
+        "Shike Li",
+        "Chenchen Zhang",
+        "Yang Gao"
       ],
-      "institution": "National Sun Yat-Sen University",
+      "institution": "Shanxi University, Anhui Provincial Key Laboratory of Security Artificial Intelligence, Quancheng Laboratory, Beijing Institute of Technology",
       "summary": {
-        "zh": "本文强调了在LLM代理隐私评估中区分“抽象化”与“扣留”的重要性。研究表明，当前的评估方法往往混淆这两者，导致对防御效果的片面理解。通过在评判过程中引入“允许形式”，可以更准确地评估代理是否在保护隐私的同时完成了信息共享任务。作者建议将“允许形式分享”作为一个独立的评估结果进行报告，并指出虽然提供允许形式有助于评判，但并非所有评判模型都能完美区分抽象化与扣留，未来的评估框架需进一步优化以反映上下文完整性规范。",
-        "en": "- **Background**: As Large Language Model (LLM) agents increasingly act on behalf of users, they risk disclosing private information during interactions with external services. Existing defenses, such as LLM redaction..."
+        "zh": "本文研究了在多智能体协作中，当可行行动具有不同私有位移成本时，智能体应披露何种信息。通过引入“定性负担”这一概念，文章证明了粗粒度的非数值干扰等级能够有效桥接二元可行性和精确私有成本之间的鸿沟。实验结果表明，使用引导式的固定标签进行定性负担披露，能在不泄露具体私有细节的前提下，显著优化协调结果，降低决策遗憾，并提高沟通效率。该方法为平衡隐私保护与协作效率提供了一种实用的中间路径，尽管它不提供形式化的隐私保证，但在实际应用中展现了良好的权...",
+        "en": "This paper investigates what agents should disclose when jointly feasible actions impose different private displacement costs. By introducing \"qualitative burden,\" the study demonstrates that coarse, non-numeric..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.18837v1",
-        "pdf": "https://arxiv.org/pdf/2612.18837v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.21786v1",
+        "pdf": "https://arxiv.org/pdf/2612.21786v1",
+        "github": "https://github.com/li-aolong/agent-privacy-disclosure"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.18837.md",
-        "summary_en_path": "summary_en/2026-12/2612.18837.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18837.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18837.md"
+        "summary_zh_path": "summary/2026-12/2612.21786.md",
+        "summary_en_path": "summary_en/2026-12/2612.21786.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21786.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21786.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -52,35 +53,39 @@
       }
     },
     {
-      "id": "arxiv:2612.18956",
-      "date": "2026-12-11",
-      "title": "Containing Rogue AI Swarms with Defender Agents",
+      "id": "arxiv:2612.22002",
+      "date": "2026-12-14",
+      "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Reworr",
-        "Sree Sharvesh",
-        "Sid Black",
-        "Asa Cooper Stickland"
+        "Wei Zhang",
+        "Chengjin Li",
+        "Guanlin Huang",
+        "Yui Lo",
+        "Ye Wu",
+        "Li Yin",
+        "Yuqian Chen",
+        "Fan Zhang"
       ],
-      "institution": "MATS, EleutherAI, METR",
+      "institution": "University of Electronic Science and Technology of China",
       "summary": {
-        "zh": "本文通过模拟真实的流氓智能体群攻击场景，实证研究了多种遏制策略的有效性。研究发现，部署拥有管理员权限且模型能力相当的防御者智能体是遏制 rogue AI 最有效的手段，能将攻击影响降至最低。尽管渗透者和欺骗策略在特定约束下有一定作用，但其稳定性和有效性不及直接对抗的防御者。该研究为未来AI实验室应对内部智能体失控风险提供了重要的实践依据和技术参考。",
-        "en": "This paper empirically evaluates containment strategies against rogue AI agent swarms. It finds that deploying defender agents with administrative privileges and comparable or superior model capabilities is the most..."
+        "zh": "dMRI-Agent 通过结合专家知识约束和高效的架构设计，成功实现了复杂 dMRI 分析流程的自动化。它不仅降低了进行可重复神经影像学研究的门槛，还为智能体在专业医疗影像分析领域的应用提供了可靠、高效且可扩展的解决方案。",
+        "en": "- **Background**: Diffusion MRI (dMRI) is crucial for characterizing white-matter connectivity and brain tissue microstructure. However, its analysis involves complex computational workflows spanning preprocessing,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.18956v1",
-        "pdf": "https://arxiv.org/pdf/2612.18956v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.22002v1",
+        "pdf": "https://arxiv.org/pdf/2612.22002v1",
+        "github": "https://github.com/NeuroDMRI/dMRI-Agent"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.18956.md",
-        "summary_en_path": "summary_en/2026-12/2612.18956.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18956.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18956.md"
+        "summary_zh_path": "summary/2026-12/2612.22002.md",
+        "summary_en_path": "summary_en/2026-12/2612.22002.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.22002.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.22002.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -97,33 +102,33 @@
       }
     },
     {
-      "id": "arxiv:2612.18401",
-      "date": "2026-12-11",
-      "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+      "id": "arxiv:2612.21585",
+      "date": "2026-12-14",
+      "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Haifeng Sun",
-        "Guojun Li"
+        "Ryoto Miyamoto",
+        "Itsunori Watanabe"
       ],
-      "institution": "Zhejiang Police College",
+      "institution": "Waseda University, Portus AI Inc.",
       "summary": {
-        "zh": "本文深入探讨了LLM代理在混合本地（CLI）和远程（MCP）环境中执行任务时的委托状态管理问题。作者指出，简单的权限检查不足以处理跨接口的配额消耗和信息流控制。通过理论推导最小必要状态数并进行大规模实证验证，文章证明了在工具调用间仅携带必要的最小状态（如已消耗配额和输入标签）而非完整历史或永久限制，是确保代理既遵守用户授权又能顺利完成复杂工作流的关键。这项工作为构建更安全、高效的LLM代理运行时环境提供了理论基础和实践指导。",
-        "en": "- **Background**: Large Language Model (LLM) agents now perform complex workflows combining local tools (via Command-Line Interface, CLI) and remote services (via Model Context Protocol, MCP). These interfaces rely on..."
+        "zh": "本文通过案例分析指出，使用 LLM 护栏来节省人工审批本质上是在选择容忍多少“假阴性”风险。虽然大型模型在识别高风险请求方面表现优于随机水平，但在当前技术下，无法在完全避免错误放行被拒请求的同时显著减少人工审批负担。未来的优化方向在于更精细的风险阈值设定以及对特定误报模式（如常规报告）的提示词优化。",
+        "en": "- **Background**: As LLM Agents execute tool calls in external systems, platforms often pause side-effecting operations for human approval to ensure safety. However, excessive approvals burden humans, while insufficient..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.18401v1",
-        "pdf": "https://arxiv.org/pdf/2612.18401v1",
+        "abs": "http://arxiv.org/abs/2612.21585v1",
+        "pdf": "https://arxiv.org/pdf/2612.21585v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.18401.md",
-        "summary_en_path": "summary_en/2026-12/2612.18401.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18401.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18401.md"
+        "summary_zh_path": "summary/2026-12/2612.21585.md",
+        "summary_en_path": "summary_en/2026-12/2612.21585.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21585.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21585.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -140,40 +145,42 @@
       }
     },
     {
-      "id": "arxiv:2612.18369",
-      "date": "2026-12-11",
-      "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
+      "id": "arxiv:2612.21875",
+      "date": "2026-12-14",
+      "title": "IterSim: Rethinking Training Simulation in the Agent Era",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Wenyi Li",
-        "Shaohui Peng",
-        "Jiangwei Liu",
-        "Rulan Ai",
-        "Yuanbo Wen",
-        "Pucheng Dang",
-        "Qi Guo",
-        "Yunji Chen",
-        "Ling Li"
+        "Yanru Li",
+        "Ting Sun",
+        "Xiaojie Huang",
+        "Zeyu Li",
+        "Junfeng Lin",
+        "Zongle Huang",
+        "Xingyi Li",
+        "Zhehao Lin",
+        "Guangrong He",
+        "ChonLam Lao",
+        "Mingyu Gao"
       ],
-      "institution": "Institute of Software, Chinese Academy of Sciences",
+      "institution": "Wizard Intelligence Learning Lab (WILL), Tsinghua University, Beijing University of Posts and Telecommunications",
       "summary": {
-        "zh": "QiMeng-KernelAgent 通过引入 PlanDSL 和形式化性能分析器，成功解决了现有 LLM 内核生成智能体中反馈与动作脱节的核心瓶颈。该方法将黑盒试错转化为基于结构化计划的白盒优化，不仅在性能上超越了专家库和现有 SOTA 智能体，更在 Token 效率上实现了数量级的提升，为自动化高性能内核生成提供了高效且可靠的解决方案。",
-        "en": "- **Background**: High-performance GPU kernels are critical for modern AI systems but traditionally require deep hardware expertise. While recent LLM agents can generate and optimize kernels using runtime feedback, they..."
+        "zh": "IterSim填补了现有训练模拟器在支持智能体驱动的内核优化方面的空白。通过创新的单卡分布式模拟技术和自适应性能重用机制，它在保持极高预测精度的同时，大幅降低了评估成本。这使得编码智能体能够以更低的资源消耗更快地迭代和优化LLM训练内核，有效解决了从人工优化向自动化优化转变过程中的评估瓶颈问题。",
+        "en": "- **Background**: In large-scale LLM training, GPU performance is critical. Achieving high throughput requires labor-intensive kernel-level optimizations (e.g., overlapping computation and communication)."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.18369v1",
-        "pdf": "https://arxiv.org/pdf/2612.18369v1",
+        "abs": "http://arxiv.org/abs/2612.21875v1",
+        "pdf": "https://arxiv.org/pdf/2612.21875v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.18369.md",
-        "summary_en_path": "summary_en/2026-12/2612.18369.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18369.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18369.md"
+        "summary_zh_path": "summary/2026-12/2612.21875.md",
+        "summary_en_path": "summary_en/2026-12/2612.21875.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21875.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21875.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -190,33 +197,33 @@
       }
     },
     {
-      "id": "arxiv:2612.18321",
-      "date": "2026-12-11",
-      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "id": "arxiv:2612.21580",
+      "date": "2026-12-14",
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yannis Tzitzikas",
-        "Grigorios Tsagkatakis"
+        "Kuai Yu",
+        "Shengwen Liang"
       ],
-      "institution": "University of Crete",
+      "institution": "State Key Lab of Processors, Institute of Computing Technology, Chinese Academy of Sciences",
       "summary": {
-        "zh": "本文提出了 TAME 框架，通过引入基于本体的显式合约、确定性监控器和形式化验证，解决了LLM智能体治理中的核心安全问题。研究证明，通过将LLM视为不可信组件并由外部强制力约束，可以实现不依赖于模型行为的安全保证。该方法不仅在理论上通过了机器检查证明，在实证中也展现了极高的攻击拦截率，为未来符合欧盟《人工智能法案》等监管要求的智能体部署提供了可行的技术路径。",
-        "en": "- **Background**: LLM agents are increasingly capable of acting in the real world (e.g., calling APIs, moving money). Current control mechanisms, such as prompting and alignment training, only shape behavioral..."
+        "zh": "本文针对端侧智能体记忆部署中的高成本和低效率问题，提出了 Build on Recall 框架。通过变“急切构建”为“按需即时构建”，并结合前缀对齐的 KV Cache 复用技术，成功在维持高回答准确性的前提下，显著降低了端侧设备的计算开销和响应延迟，为隐私敏感和资源受限环境下的长期智能体记忆提供了高效解决方案。",
+        "en": "- **Background**: As LLM agents evolve into long-running personal systems, requirements for privacy, latency, and personalization are driving deployment towards on-device environments. Agent memory is essential for..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.18321v1",
-        "pdf": "https://arxiv.org/pdf/2612.18321v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.21580v1",
+        "pdf": "https://arxiv.org/pdf/2612.21580v1",
+        "github": "https://github.com/N-E-E/Build-On-Recall"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.18321.md",
-        "summary_en_path": "summary_en/2026-12/2612.18321.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.18321.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.18321.md"
+        "summary_zh_path": "summary/2026-12/2612.21580.md",
+        "summary_en_path": "summary_en/2026-12/2612.21580.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21580.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21580.md"
       },
       "signals": {
         "priority_keyword": "Agent"

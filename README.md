@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.14_15:59-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.15_06:57-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月14日 15:59</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月15日 06:57</sub></summary>
 <br>
 
-- Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation 
-- Containing Rogue AI Swarms with Defender Agents 
-- How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls? 
-- QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation 
-- How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents 
+- What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination 
+- dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows 
+- How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs 
+- IterSim: Rethinking Training Simulation in the Agent Era 
+- Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-14</span> | **What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination**<br><sub>机构: Shanxi University, Anhui Provincial Key Laboratory of Security Artificial Intelligence, Quancheng Laboratory, Beijing Institute of Technology<br>本文研究了在多智能体协作中，当可行行动具有不同私有位移成本时，智能体应披露何种信息。通过引入“定性负担”这一概念，文章证明了粗粒度的非数值干扰等级能够有效桥接二元可行性和精确私有成本之间的鸿沟。实验结果表明，使用引导式的固定标签进行定性负担披露，能在不泄露具体私有细节的前提下，显著优化协调结果，降低决策遗憾，并提高沟通效率。该方法为平衡隐私保护与协作效率提供了一种实用的中间路径，尽管它不提供形式化的隐私保证，但在实际应用中展现了良好的权衡效果。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21786v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21786.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/li-aolong/agent-privacy-disclosure)</div> |
+| <span style='display: inline-block; width: 42px;'>12-14</span> | **dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows**<br><sub>机构: University of Electronic Science and Technology of China<br>dMRI-Agent 通过结合专家知识约束和高效的架构设计，成功实现了复杂 dMRI 分析流程的自动化。它不仅降低了进行可重复神经影像学研究的门槛，还为智能体在专业医疗影像分析领域的应用提供了可靠、高效且可扩展的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.22002v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.22002.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/NeuroDMRI/dMRI-Agent)</div> |
+| <span style='display: inline-block; width: 42px;'>12-14</span> | **How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs**<br><sub>机构: Waseda University, Portus AI Inc.<br>本文通过案例分析指出，使用 LLM 护栏来节省人工审批本质上是在选择容忍多少“假阴性”风险。虽然大型模型在识别高风险请求方面表现优于随机水平，但在当前技术下，无法在完全避免错误放行被拒请求的同时显著减少人工审批负担。未来的优化方向在于更精细的风险阈值设定以及对特定误报模式（如常规报告）的提示词优化。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21585v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21585.md)  |
+| <span style='display: inline-block; width: 42px;'>12-14</span> | **IterSim: Rethinking Training Simulation in the Agent Era**<br><sub>机构: Wizard Intelligence Learning Lab (WILL), Tsinghua University, Beijing University of Posts and Telecommunications<br>IterSim填补了现有训练模拟器在支持智能体驱动的内核优化方面的空白。通过创新的单卡分布式模拟技术和自适应性能重用机制，它在保持极高预测精度的同时，大幅降低了评估成本。这使得编码智能体能够以更低的资源消耗更快地迭代和优化LLM训练内核，有效解决了从人工优化向自动化优化转变过程中的评估瓶颈问题。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21875v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21875.md)  |
+| <span style='display: inline-block; width: 42px;'>12-14</span> | **Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**<br><sub>机构: State Key Lab of Processors, Institute of Computing Technology, Chinese Academy of Sciences<br>本文针对端侧智能体记忆部署中的高成本和低效率问题，提出了 Build on Recall 框架。通过变“急切构建”为“按需即时构建”，并结合前缀对齐的 KV Cache 复用技术，成功在维持高回答准确性的前提下，显著降低了端侧设备的计算开销和响应延迟，为隐私敏感和资源受限环境下的长期智能体记忆提供了高效解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21580v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21580.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/N-E-E/Build-On-Recall)</div> |
 | <span style='display: inline-block; width: 42px;'>12-11</span> | **Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation**<br><sub>机构: National Sun Yat-Sen University<br>本文强调了在LLM代理隐私评估中区分“抽象化”与“扣留”的重要性。研究表明，当前的评估方法往往混淆这两者，导致对防御效果的片面理解。通过在评判过程中引入“允许形式”，可以更准确地评估代理是否在保护隐私的同时完成了信息共享任务。作者建议将“允许形式分享”作为一个独立的评估结果进行报告，并指出虽然提供允许形式有助于评判，但并非所有评判模型都能完美区分抽象化与扣留，未来的评估框架需进一步优化以反映上下文完整性规范。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18837v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18837.md)  |
 | <span style='display: inline-block; width: 42px;'>12-11</span> | **Containing Rogue AI Swarms with Defender Agents**<br><sub>机构: MATS, EleutherAI, METR<br>本文通过模拟真实的流氓智能体群攻击场景，实证研究了多种遏制策略的有效性。研究发现，部署拥有管理员权限且模型能力相当的防御者智能体是遏制 rogue AI 最有效的手段，能将攻击影响降至最低。尽管渗透者和欺骗策略在特定约束下有一定作用，但其稳定性和有效性不及直接对抗的防御者。该研究为未来AI实验室应对内部智能体失控风险提供了重要的实践依据和技术参考。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18956v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18956.md)  |
 | <span style='display: inline-block; width: 42px;'>12-11</span> | **How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?**<br><sub>机构: Zhejiang Police College<br>本文深入探讨了LLM代理在混合本地（CLI）和远程（MCP）环境中执行任务时的委托状态管理问题。作者指出，简单的权限检查不足以处理跨接口的配额消耗和信息流控制。通过理论推导最小必要状态数并进行大规模实证验证，文章证明了在工具调用间仅携带必要的最小状态（如已消耗配额和输入标签）而非完整历史或永久限制，是确保代理既遵守用户授权又能顺利完成复杂工作流的关键。这项工作为构建更安全、高效的LLM代理运行时环境提供了理论基础和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.18401v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.18401.md)  |
