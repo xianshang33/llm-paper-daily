@@ -1,42 +1,40 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-16T01:29:02.832043+00:00",
-  "run_date": "2026-12-13",
+  "generated_at": "2026-12-16T04:31:03.440854+00:00",
+  "run_date": "2026-12-15",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.20946",
-      "date": "2026-12-13",
-      "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+      "id": "arxiv:2612.24182",
+      "date": "2026-12-15",
+      "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ziyu Cheng",
-        "Chang Han",
-        "Mingyan Li",
-        "Songtao Guo",
-        "Wenhan Yu",
-        "Ying Zhou"
+        "Erik Johannes Husom",
+        "Arda Goknil",
+        "Merve Astekin",
+        "Hui Song"
       ],
-      "institution": "Chongqing University",
+      "institution": "SINTEF, Østfold University of Applied Sciences",
       "summary": {
-        "zh": "本文针对 LLM 智能体在顺序决策中的高延迟问题，提出了 RH-Spec 框架。通过打破传统推测规划的轮次限制，引入时间滚动窗口以实现持续的草稿生成与验证重叠，并结合空间分支列表救援机制以高效处理推测错误。实验表明，该方法能显著降低智能体的执行延迟，提升了整体推理效率，为加速 AI 智能体提供了一种高效的系统级优化方案。",
-        "en": "This paper addresses the high latency in sequential decision-making for LLM agents by proposing the RH-Spec framework. By breaking the round-based limitations of traditional speculative planning, it introduces a..."
+        "zh": "本文揭示了在构建代理式软件工程系统时，“代理 harness”中分析工作分配的重要性。研究发现，对于大多数本地模型，提供结构化分析工具比让模型自行编写代码分析原始数据更有效；而对于顶尖托管模型，代码执行沙箱能发挥其强大推理能力。因此，在基准测试和系统构建中，必须将 harness 设计作为核心变量进行评估，而非仅关注模型本身。",
+        "en": "- **Background**: Language Model (LM) agents are increasingly used for software engineering tasks like Root Cause Analysis (RCA) in microservices. Their effectiveness depends on both the underlying model and the \"agent..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.20946v1",
-        "pdf": "https://arxiv.org/pdf/2612.20946v1",
+        "abs": "http://arxiv.org/abs/2612.24182v1",
+        "pdf": "https://arxiv.org/pdf/2612.24182v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.20946.md",
-        "summary_en_path": "summary_en/2026-12/2612.20946.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20946.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20946.md"
+        "summary_zh_path": "summary/2026-12/2612.24182.md",
+        "summary_en_path": "summary_en/2026-12/2612.24182.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.24182.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.24182.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -53,36 +51,32 @@
       }
     },
     {
-      "id": "arxiv:2612.20811",
-      "date": "2026-12-13",
-      "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
+      "id": "arxiv:2612.24761",
+      "date": "2026-12-15",
+      "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Artem Pshenitsyn",
-        "Anton Andreychuk",
-        "Konstantin Yakovlev",
-        "Aleksandr Panov",
-        "Alexey Skrynnik"
+        "Keita Nishimoto"
       ],
-      "institution": "CogAI Lab, Saint Petersburg State University, MIRAI",
+      "institution": "Meiji University",
       "summary": {
-        "zh": "本文提出了 Evo-MAPF，一种结合 LLM 与进化算法的创新框架，旨在通过优化训练场景生成来解决 MAPF 中的泛化瓶颈。通过自动生成能暴露策略弱点的复杂场景并据此微调策略，该方法在无需修改模型架构的情况下，显著提升了现有 SOTA 模型在未知环境中的成功率和路径效率。这项工作强调了“在哪里学习”（即训练数据的质量与分布）对于提升多智能体协同系统鲁棒性的关键作用。",
-        "en": "This paper introduces Evo-MAPF, a novel framework combining LLMs and evolutionary algorithms to address generalization bottlenecks in MAPF by optimizing training scenario generation. By automatically generating complex..."
+        "zh": "本文强调了在研究自主LLM智能体合作时，必须整合基础设施资源约束（特别是通信延迟差异）与合作机制两个原本分离的研究方向。研究发现通信资源的 disparities 会阻碍协调，低延迟优势可能转化为剥削工具。这为未来设计鲁棒的多智能体系统提供了新视角，即需在算法设计中考虑物理世界的资源不平等。",
+        "en": "- **Background**: Large Language Models (LLMs) are increasingly used as decision-making mechanisms in multi-agent systems (MAS) where agents communicate to cooperate. However, most prior work assumes abundant and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.20811v1",
-        "pdf": "https://arxiv.org/pdf/2612.20811v1",
-        "github": "https://github.com/Square596/Evo-MAPF"
+        "abs": "http://arxiv.org/abs/2612.24761v1",
+        "pdf": "https://arxiv.org/pdf/2612.24761v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.20811.md",
-        "summary_en_path": "summary_en/2026-12/2612.20811.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20811.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20811.md"
+        "summary_zh_path": "summary/2026-12/2612.24761.md",
+        "summary_en_path": "summary_en/2026-12/2612.24761.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.24761.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.24761.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -99,36 +93,35 @@
       }
     },
     {
-      "id": "arxiv:2612.20695",
-      "date": "2026-12-13",
-      "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+      "id": "arxiv:2612.24427",
+      "date": "2026-12-15",
+      "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Wenzhe Zhang",
-        "Jiaxin Qi",
-        "Jiaying Li",
-        "Baisheng Lai",
-        "Jianqiang Huang"
+        "Carlota de la Vega-Soriano",
+        "Irene Gosálvez-White",
+        "Roberto Magán-Carrión",
+        "Pedro García-Teodoro"
       ],
-      "institution": "Chinese Academy of Sciences (CAS)",
+      "institution": "University of Granada",
       "summary": {
-        "zh": "本文针对技能演化过程中存在的样本和过程冗余问题，提出了 Skill-SEC 框架。通过自适应的经验选择和基于经验稳定性的收敛机制，Skill-SEC 在保持与现有最先进方法相当性能的前提下，大幅降低了 Token 消耗（最高达 35.7 倍），为大规模基础模型智能体的高效持续学习提供了可行的解决方案。",
-        "en": "This paper addresses sample and process redundancies in skill evolution by proposing Skill-SEC. By leveraging adaptive experience selection and empirical convergence criteria, Skill-SEC significantly reduces token..."
+        "zh": "本文提出了一种用于网络数据包分析的代理式 LLM 系统，旨在解决 SOC 中人工分析效率低下及现有 AI 工具缺乏可审计性的问题。通过引入模型上下文协议（MCP）和静态过滤器机制，系统实现了自然语言查询到可验证数据包证据的转化。实验表明，该方法能准确选择相关视图，尽管推理能力仍有提升空间，但其架构设计为网络安全领域的可信 AI 辅助分析提供了重要参考，特别是在确保操作可追溯和数据安全方面具有显著优势。",
+        "en": "- **Background**: Interpreting packet captures is critical for network security and incident investigation but involves manual selection of protocol views and field inspection. This process is impractical to scale with..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.20695v1",
-        "pdf": "https://arxiv.org/pdf/2612.20695v1",
+        "abs": "http://arxiv.org/abs/2612.24427v1",
+        "pdf": "https://arxiv.org/pdf/2612.24427v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.20695.md",
-        "summary_en_path": "summary_en/2026-12/2612.20695.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20695.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20695.md"
+        "summary_zh_path": "summary/2026-12/2612.24427.md",
+        "summary_en_path": "summary_en/2026-12/2612.24427.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.24427.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.24427.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -145,36 +138,36 @@
       }
     },
     {
-      "id": "arxiv:2612.21234",
-      "date": "2026-12-13",
-      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "id": "arxiv:2612.24687",
+      "date": "2026-12-15",
+      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Shrey Pandit",
-        "Yang Li",
-        "Yiran Zhao",
-        "Jiayu Wang",
-        "Shafiq Joty"
+        "Zijing Zhang",
+        "Xufang Luo",
+        "Zhiyuan He",
+        "Dongsheng Li",
+        "Yuqing Yang"
       ],
-      "institution": "Salesforce AI Research",
+      "institution": "Peking University, Microsoft Research Asia",
       "summary": {
-        "zh": "本文揭示了LLM法官在提高自主实验效率方面的潜力与局限。虽然LLM法官在拥有实施计划时能进行优于随机的点对点预测，并优于仅基于想法的内部审查，但在成对比较和存在近似平局时表现较差。此外，法官存在偏向后续更改的系统性偏差，且增加推理成本并不能显著提升性能。实际应用中，仅当替代想法生成成本低廉时，点对点过滤才有助于提高效率。",
-        "en": "- **Background**: Autonomous coding and research agents typically improve programs through iterative experimentation, yet most proposed code changes fail to improve target metrics. Each attempt (planning,..."
+        "zh": "本文指出了 LLM 智能体训练中“编排单一文化”的问题，提出了 MORL 框架，通过多编排联合训练打破单一策略局限。针对训练过程中编排价值动态变化的挑战，进一步提出了基于 D-UCB 的 D-MORL 算法，实现了高效的动态资源分配。实验表明，该方法在多个复杂推理和交互任务基准上均显著优于现有的单一编排基线，提升了智能体的泛化能力和鲁棒性。",
+        "en": "- **Background**: Reinforcement Learning (RL) has become the dominant paradigm for training LLM-based agents for tool-use tasks. However, most existing works fix a single orchestration structure (e.g., ReAct) throughout..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.21234v1",
-        "pdf": "https://arxiv.org/pdf/2612.21234v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.24687v1",
+        "pdf": "https://arxiv.org/pdf/2612.24687v1",
+        "github": "https://github.com/zzjweb/AgentMORL"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21234.md",
-        "summary_en_path": "summary_en/2026-12/2612.21234.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21234.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21234.md"
+        "summary_zh_path": "summary/2026-12/2612.24687.md",
+        "summary_en_path": "summary_en/2026-12/2612.24687.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.24687.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.24687.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -191,35 +184,38 @@
       }
     },
     {
-      "id": "arxiv:2612.21036",
-      "date": "2026-12-13",
-      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "id": "arxiv:2612.24280",
+      "date": "2026-12-15",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Mingzhe Du",
-        "Anh Tuan Luu",
-        "Dong Huang",
-        "See-Kiong Ng"
+        "Enhao Huang",
+        "Nanjun Zhou",
+        "Yiming Li",
+        "Mengze Hong",
+        "Benying Tan",
+        "Zhan Qin",
+        "Kui Ren"
       ],
-      "institution": "National University of Singapore, Nanyang Technological University, VinUniversity",
+      "institution": "The State Key Laboratory of Blockchain and Data Security, Zhejiang University",
       "summary": {
-        "zh": "Dragstrip填补了代码生成智能体在GPU优化能力评估上的空白。它指出在高通过率时代，单纯的正确性指标已不足以指导模型选择。通过端到端的性能基准测试，Dragstrip证明了不同智能体在生成高效GPU代码方面存在显著差异，为开发者和研究人员提供了更全面的评估视角，强调了在代码生成中兼顾正确性与性能优化的重要性。",
-        "en": "- **Background**: As pass rates for coding agents approach saturation, correctness alone is insufficient to distinguish model performance, especially in GPU programming where efficient code varies significantly. - **Why..."
+        "zh": "本文揭示了LLM多智能体系统中因“回声”效应导致的隐藏剖面陷阱，即共享事实的重复放大掩盖了关键的分散知识。通过引入基于指纹广播的反向通道机制，作者成功解决了这一依赖性问题，显著提升了多智能体系统的决策准确性和效率，为构建更可靠的多智能体协作系统提供了简单有效的解决方案。",
+        "en": "This paper reveals the hidden-profile trap in LLM multi-agent systems caused by the \"echo\" effect, where the repetition of shared facts masks critical distributed knowledge. By introducing a back-channel mechanism based..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.21036v1",
-        "pdf": "https://arxiv.org/pdf/2612.21036v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.24280v1",
+        "pdf": "https://arxiv.org/pdf/2612.24280v1",
+        "github": "https://github.com/EonHao/AgentEcho"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21036.md",
-        "summary_en_path": "summary_en/2026-12/2612.21036.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21036.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21036.md"
+        "summary_zh_path": "summary/2026-12/2612.24280.md",
+        "summary_en_path": "summary_en/2026-12/2612.24280.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.24280.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.24280.md"
       },
       "signals": {
         "priority_keyword": "Agent"

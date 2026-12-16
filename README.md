@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.15_06:57-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.16_04:31-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月15日 06:57</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月16日 04:31</sub></summary>
 <br>
 
-- What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination 
-- dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows 
-- How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs 
-- IterSim: Rethinking Training Simulation in the Agent Era 
-- Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory 
+- Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis 
+- How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents 
+- From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM 
+- Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL 
+- More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-15</span> | **Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis**<br><sub>机构: SINTEF, Østfold University of Applied Sciences<br>本文揭示了在构建代理式软件工程系统时，“代理 harness”中分析工作分配的重要性。研究发现，对于大多数本地模型，提供结构化分析工具比让模型自行编写代码分析原始数据更有效；而对于顶尖托管模型，代码执行沙箱能发挥其强大推理能力。因此，在基准测试和系统构建中，必须将 harness 设计作为核心变量进行评估，而非仅关注模型本身。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24182v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24182.md)  |
+| <span style='display: inline-block; width: 42px;'>12-15</span> | **How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents**<br><sub>机构: Meiji University<br>本文强调了在研究自主LLM智能体合作时，必须整合基础设施资源约束（特别是通信延迟差异）与合作机制两个原本分离的研究方向。研究发现通信资源的 disparities 会阻碍协调，低延迟优势可能转化为剥削工具。这为未来设计鲁棒的多智能体系统提供了新视角，即需在算法设计中考虑物理世界的资源不平等。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24761v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24761.md)  |
+| <span style='display: inline-block; width: 42px;'>12-15</span> | **From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM**<br><sub>机构: University of Granada<br>本文提出了一种用于网络数据包分析的代理式 LLM 系统，旨在解决 SOC 中人工分析效率低下及现有 AI 工具缺乏可审计性的问题。通过引入模型上下文协议（MCP）和静态过滤器机制，系统实现了自然语言查询到可验证数据包证据的转化。实验表明，该方法能准确选择相关视图，尽管推理能力仍有提升空间，但其架构设计为网络安全领域的可信 AI 辅助分析提供了重要参考，特别是在确保操作可追溯和数据安全方面具有显著优势。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24427v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24427.md)  |
+| <span style='display: inline-block; width: 42px;'>12-15</span> | **Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL**<br><sub>机构: Peking University, Microsoft Research Asia<br>本文指出了 LLM 智能体训练中“编排单一文化”的问题，提出了 MORL 框架，通过多编排联合训练打破单一策略局限。针对训练过程中编排价值动态变化的挑战，进一步提出了基于 D-UCB 的 D-MORL 算法，实现了高效的动态资源分配。实验表明，该方法在多个复杂推理和交互任务基准上均显著优于现有的单一编排基线，提升了智能体的泛化能力和鲁棒性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24687v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24687.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/zzjweb/AgentMORL)</div> |
+| <span style='display: inline-block; width: 42px;'>12-15</span> | **More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows**<br><sub>机构: The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>本文揭示了LLM多智能体系统中因“回声”效应导致的隐藏剖面陷阱，即共享事实的重复放大掩盖了关键的分散知识。通过引入基于指纹广播的反向通道机制，作者成功解决了这一依赖性问题，显著提升了多智能体系统的决策准确性和效率，为构建更可靠的多智能体协作系统提供了简单有效的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24280v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24280.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/EonHao/AgentEcho)</div> |
 | <span style='display: inline-block; width: 42px;'>12-14</span> | **What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination**<br><sub>机构: Shanxi University, Anhui Provincial Key Laboratory of Security Artificial Intelligence, Quancheng Laboratory, Beijing Institute of Technology<br>本文研究了在多智能体协作中，当可行行动具有不同私有位移成本时，智能体应披露何种信息。通过引入“定性负担”这一概念，文章证明了粗粒度的非数值干扰等级能够有效桥接二元可行性和精确私有成本之间的鸿沟。实验结果表明，使用引导式的固定标签进行定性负担披露，能在不泄露具体私有细节的前提下，显著优化协调结果，降低决策遗憾，并提高沟通效率。该方法为平衡隐私保护与协作效率提供了一种实用的中间路径，尽管它不提供形式化的隐私保证，但在实际应用中展现了良好的权衡效果。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21786v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21786.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/li-aolong/agent-privacy-disclosure)</div> |
 | <span style='display: inline-block; width: 42px;'>12-14</span> | **dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows**<br><sub>机构: University of Electronic Science and Technology of China<br>dMRI-Agent 通过结合专家知识约束和高效的架构设计，成功实现了复杂 dMRI 分析流程的自动化。它不仅降低了进行可重复神经影像学研究的门槛，还为智能体在专业医疗影像分析领域的应用提供了可靠、高效且可扩展的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.22002v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.22002.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/NeuroDMRI/dMRI-Agent)</div> |
 | <span style='display: inline-block; width: 42px;'>12-14</span> | **How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs**<br><sub>机构: Waseda University, Portus AI Inc.<br>本文通过案例分析指出，使用 LLM 护栏来节省人工审批本质上是在选择容忍多少“假阴性”风险。虽然大型模型在识别高风险请求方面表现优于随机水平，但在当前技术下，无法在完全避免错误放行被拒请求的同时显著减少人工审批负担。未来的优化方向在于更精细的风险阈值设定以及对特定误报模式（如常规报告）的提示词优化。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.21585v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.21585.md)  |
