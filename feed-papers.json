@@ -1,134 +1,42 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-15T06:57:20.231385+00:00",
-  "run_date": "2026-12-14",
+  "generated_at": "2026-12-16T01:29:02.832043+00:00",
+  "run_date": "2026-12-13",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.21786",
-      "date": "2026-12-14",
-      "title": "What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination",
+      "id": "arxiv:2612.20946",
+      "date": "2026-12-13",
+      "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yinghao Li",
-        "Shaojuan Wu",
-        "Yanyan Wang",
-        "Shike Li",
-        "Chenchen Zhang",
-        "Yang Gao"
+        "Ziyu Cheng",
+        "Chang Han",
+        "Mingyan Li",
+        "Songtao Guo",
+        "Wenhan Yu",
+        "Ying Zhou"
       ],
-      "institution": "Shanxi University, Anhui Provincial Key Laboratory of Security Artificial Intelligence, Quancheng Laboratory, Beijing Institute of Technology",
+      "institution": "Chongqing University",
       "summary": {
-        "zh": "本文研究了在多智能体协作中，当可行行动具有不同私有位移成本时，智能体应披露何种信息。通过引入“定性负担”这一概念，文章证明了粗粒度的非数值干扰等级能够有效桥接二元可行性和精确私有成本之间的鸿沟。实验结果表明，使用引导式的固定标签进行定性负担披露，能在不泄露具体私有细节的前提下，显著优化协调结果，降低决策遗憾，并提高沟通效率。该方法为平衡隐私保护与协作效率提供了一种实用的中间路径，尽管它不提供形式化的隐私保证，但在实际应用中展现了良好的权...",
-        "en": "This paper investigates what agents should disclose when jointly feasible actions impose different private displacement costs. By introducing \"qualitative burden,\" the study demonstrates that coarse, non-numeric..."
+        "zh": "本文针对 LLM 智能体在顺序决策中的高延迟问题，提出了 RH-Spec 框架。通过打破传统推测规划的轮次限制，引入时间滚动窗口以实现持续的草稿生成与验证重叠，并结合空间分支列表救援机制以高效处理推测错误。实验表明，该方法能显著降低智能体的执行延迟，提升了整体推理效率，为加速 AI 智能体提供了一种高效的系统级优化方案。",
+        "en": "This paper addresses the high latency in sequential decision-making for LLM agents by proposing the RH-Spec framework. By breaking the round-based limitations of traditional speculative planning, it introduces a..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.21786v1",
-        "pdf": "https://arxiv.org/pdf/2612.21786v1",
-        "github": "https://github.com/li-aolong/agent-privacy-disclosure"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21786.md",
-        "summary_en_path": "summary_en/2026-12/2612.21786.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21786.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21786.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.22002",
-      "date": "2026-12-14",
-      "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Wei Zhang",
-        "Chengjin Li",
-        "Guanlin Huang",
-        "Yui Lo",
-        "Ye Wu",
-        "Li Yin",
-        "Yuqian Chen",
-        "Fan Zhang"
-      ],
-      "institution": "University of Electronic Science and Technology of China",
-      "summary": {
-        "zh": "dMRI-Agent 通过结合专家知识约束和高效的架构设计，成功实现了复杂 dMRI 分析流程的自动化。它不仅降低了进行可重复神经影像学研究的门槛，还为智能体在专业医疗影像分析领域的应用提供了可靠、高效且可扩展的解决方案。",
-        "en": "- **Background**: Diffusion MRI (dMRI) is crucial for characterizing white-matter connectivity and brain tissue microstructure. However, its analysis involves complex computational workflows spanning preprocessing,..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.22002v1",
-        "pdf": "https://arxiv.org/pdf/2612.22002v1",
-        "github": "https://github.com/NeuroDMRI/dMRI-Agent"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.22002.md",
-        "summary_en_path": "summary_en/2026-12/2612.22002.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.22002.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.22002.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.21585",
-      "date": "2026-12-14",
-      "title": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Ryoto Miyamoto",
-        "Itsunori Watanabe"
-      ],
-      "institution": "Waseda University, Portus AI Inc.",
-      "summary": {
-        "zh": "本文通过案例分析指出，使用 LLM 护栏来节省人工审批本质上是在选择容忍多少“假阴性”风险。虽然大型模型在识别高风险请求方面表现优于随机水平，但在当前技术下，无法在完全避免错误放行被拒请求的同时显著减少人工审批负担。未来的优化方向在于更精细的风险阈值设定以及对特定误报模式（如常规报告）的提示词优化。",
-        "en": "- **Background**: As LLM Agents execute tool calls in external systems, platforms often pause side-effecting operations for human approval to ensure safety. However, excessive approvals burden humans, while insufficient..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.21585v1",
-        "pdf": "https://arxiv.org/pdf/2612.21585v1",
+        "abs": "http://arxiv.org/abs/2612.20946v1",
+        "pdf": "https://arxiv.org/pdf/2612.20946v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21585.md",
-        "summary_en_path": "summary_en/2026-12/2612.21585.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21585.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21585.md"
+        "summary_zh_path": "summary/2026-12/2612.20946.md",
+        "summary_en_path": "summary_en/2026-12/2612.20946.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20946.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20946.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -145,42 +53,82 @@
       }
     },
     {
-      "id": "arxiv:2612.21875",
-      "date": "2026-12-14",
-      "title": "IterSim: Rethinking Training Simulation in the Agent Era",
+      "id": "arxiv:2612.20811",
+      "date": "2026-12-13",
+      "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yanru Li",
-        "Ting Sun",
-        "Xiaojie Huang",
-        "Zeyu Li",
-        "Junfeng Lin",
-        "Zongle Huang",
-        "Xingyi Li",
-        "Zhehao Lin",
-        "Guangrong He",
-        "ChonLam Lao",
-        "Mingyu Gao"
+        "Artem Pshenitsyn",
+        "Anton Andreychuk",
+        "Konstantin Yakovlev",
+        "Aleksandr Panov",
+        "Alexey Skrynnik"
       ],
-      "institution": "Wizard Intelligence Learning Lab (WILL), Tsinghua University, Beijing University of Posts and Telecommunications",
+      "institution": "CogAI Lab, Saint Petersburg State University, MIRAI",
       "summary": {
-        "zh": "IterSim填补了现有训练模拟器在支持智能体驱动的内核优化方面的空白。通过创新的单卡分布式模拟技术和自适应性能重用机制，它在保持极高预测精度的同时，大幅降低了评估成本。这使得编码智能体能够以更低的资源消耗更快地迭代和优化LLM训练内核，有效解决了从人工优化向自动化优化转变过程中的评估瓶颈问题。",
-        "en": "- **Background**: In large-scale LLM training, GPU performance is critical. Achieving high throughput requires labor-intensive kernel-level optimizations (e.g., overlapping computation and communication)."
+        "zh": "本文提出了 Evo-MAPF，一种结合 LLM 与进化算法的创新框架，旨在通过优化训练场景生成来解决 MAPF 中的泛化瓶颈。通过自动生成能暴露策略弱点的复杂场景并据此微调策略，该方法在无需修改模型架构的情况下，显著提升了现有 SOTA 模型在未知环境中的成功率和路径效率。这项工作强调了“在哪里学习”（即训练数据的质量与分布）对于提升多智能体协同系统鲁棒性的关键作用。",
+        "en": "This paper introduces Evo-MAPF, a novel framework combining LLMs and evolutionary algorithms to address generalization bottlenecks in MAPF by optimizing training scenario generation. By automatically generating complex..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.21875v1",
-        "pdf": "https://arxiv.org/pdf/2612.21875v1",
+        "abs": "http://arxiv.org/abs/2612.20811v1",
+        "pdf": "https://arxiv.org/pdf/2612.20811v1",
+        "github": "https://github.com/Square596/Evo-MAPF"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.20811.md",
+        "summary_en_path": "summary_en/2026-12/2612.20811.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20811.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20811.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.20695",
+      "date": "2026-12-13",
+      "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Wenzhe Zhang",
+        "Jiaxin Qi",
+        "Jiaying Li",
+        "Baisheng Lai",
+        "Jianqiang Huang"
+      ],
+      "institution": "Chinese Academy of Sciences (CAS)",
+      "summary": {
+        "zh": "本文针对技能演化过程中存在的样本和过程冗余问题，提出了 Skill-SEC 框架。通过自适应的经验选择和基于经验稳定性的收敛机制，Skill-SEC 在保持与现有最先进方法相当性能的前提下，大幅降低了 Token 消耗（最高达 35.7 倍），为大规模基础模型智能体的高效持续学习提供了可行的解决方案。",
+        "en": "This paper addresses sample and process redundancies in skill evolution by proposing Skill-SEC. By leveraging adaptive experience selection and empirical convergence criteria, Skill-SEC significantly reduces token..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.20695v1",
+        "pdf": "https://arxiv.org/pdf/2612.20695v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21875.md",
-        "summary_en_path": "summary_en/2026-12/2612.21875.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21875.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21875.md"
+        "summary_zh_path": "summary/2026-12/2612.20695.md",
+        "summary_en_path": "summary_en/2026-12/2612.20695.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20695.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20695.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -197,33 +145,81 @@
       }
     },
     {
-      "id": "arxiv:2612.21580",
-      "date": "2026-12-14",
-      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "id": "arxiv:2612.21234",
+      "date": "2026-12-13",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Kuai Yu",
-        "Shengwen Liang"
+        "Shrey Pandit",
+        "Yang Li",
+        "Yiran Zhao",
+        "Jiayu Wang",
+        "Shafiq Joty"
       ],
-      "institution": "State Key Lab of Processors, Institute of Computing Technology, Chinese Academy of Sciences",
+      "institution": "Salesforce AI Research",
       "summary": {
-        "zh": "本文针对端侧智能体记忆部署中的高成本和低效率问题，提出了 Build on Recall 框架。通过变“急切构建”为“按需即时构建”，并结合前缀对齐的 KV Cache 复用技术，成功在维持高回答准确性的前提下，显著降低了端侧设备的计算开销和响应延迟，为隐私敏感和资源受限环境下的长期智能体记忆提供了高效解决方案。",
-        "en": "- **Background**: As LLM agents evolve into long-running personal systems, requirements for privacy, latency, and personalization are driving deployment towards on-device environments. Agent memory is essential for..."
+        "zh": "本文揭示了LLM法官在提高自主实验效率方面的潜力与局限。虽然LLM法官在拥有实施计划时能进行优于随机的点对点预测，并优于仅基于想法的内部审查，但在成对比较和存在近似平局时表现较差。此外，法官存在偏向后续更改的系统性偏差，且增加推理成本并不能显著提升性能。实际应用中，仅当替代想法生成成本低廉时，点对点过滤才有助于提高效率。",
+        "en": "- **Background**: Autonomous coding and research agents typically improve programs through iterative experimentation, yet most proposed code changes fail to improve target metrics. Each attempt (planning,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.21580v1",
-        "pdf": "https://arxiv.org/pdf/2612.21580v1",
-        "github": "https://github.com/N-E-E/Build-On-Recall"
+        "abs": "http://arxiv.org/abs/2612.21234v1",
+        "pdf": "https://arxiv.org/pdf/2612.21234v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.21580.md",
-        "summary_en_path": "summary_en/2026-12/2612.21580.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21580.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21580.md"
+        "summary_zh_path": "summary/2026-12/2612.21234.md",
+        "summary_en_path": "summary_en/2026-12/2612.21234.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21234.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21234.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.21036",
+      "date": "2026-12-13",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Mingzhe Du",
+        "Anh Tuan Luu",
+        "Dong Huang",
+        "See-Kiong Ng"
+      ],
+      "institution": "National University of Singapore, Nanyang Technological University, VinUniversity",
+      "summary": {
+        "zh": "Dragstrip填补了代码生成智能体在GPU优化能力评估上的空白。它指出在高通过率时代，单纯的正确性指标已不足以指导模型选择。通过端到端的性能基准测试，Dragstrip证明了不同智能体在生成高效GPU代码方面存在显著差异，为开发者和研究人员提供了更全面的评估视角，强调了在代码生成中兼顾正确性与性能优化的重要性。",
+        "en": "- **Background**: As pass rates for coding agents approach saturation, correctness alone is insufficient to distinguish model performance, especially in GPU programming where efficient code varies significantly. - **Why..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.21036v1",
+        "pdf": "https://arxiv.org/pdf/2612.21036v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.21036.md",
+        "summary_en_path": "summary_en/2026-12/2612.21036.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.21036.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.21036.md"
       },
       "signals": {
         "priority_keyword": "Agent"
