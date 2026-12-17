@@ -1,46 +1,107 @@
 {
   "schema_version": "v1",
-  "generated_at": "2026-12-16T04:31:03.440854+00:00",
-  "run_date": "2026-12-15",
+  "generated_at": "2026-12-17T07:31:31.332702+00:00",
+  "run_date": "2026-12-16",
   "items": [
     {
       "schema_version": "v1",
-      "paper_id": "2612.24182",
-      "date": "2026-12-15",
-      "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+      "paper_id": "2612.26870",
+      "date": "2026-12-16",
+      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
       "authors": [
-        "Erik Johannes Husom",
-        "Arda Goknil",
-        "Merve Astekin",
-        "Hui Song"
+        "Justin Chih-Yao Chen",
+        "Zaid Khan",
+        "Joykirat Singh",
+        "Runchu Tian",
+        "Hyunji Lee",
+        "Elias Stengel-Eskin",
+        "Mohit Bansal"
       ],
-      "abstract": "Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are performed, and actions are executed. In root cause analysis (RCA) of microservice failures, this raises a key design question: should the model analyse raw telemetry itself through code execution, or should the harness perform part of the analysis and expose structured evidence for the model to audit? This division of analytical work has received limited controlled empirical study across diverse models. We investigate this question on 47 fault-injection cases from three RCAEval microservice systems. We compare three telemetry-access modes: no telemetry, a persistent Python sandbox over the raw data, and read-only analysis tools exposing the metric ranking of the BARO statistical RCA method without revealing its final decision. BARO itself serves as a non-LLM reference. We evaluate 17 local models from seven families and 13 hosted models from OpenAI and Mistral, complementing accuracy with trajectory-level analyses of tool use, code execution, and model decisions. Our results show that agent performance cannot be attributed to model capability alone. How analytical work is allocated between the model and its harness is a design choice that should be evaluated when building and benchmarking agentic software-engineering systems.",
+      "abstract": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discussion lets agents read each other's solutions to reach a consensus, but agents tend to conform to the majority regardless of its correctness. Motivated by prediction markets, a human institution in which betting against a wrong majority is the most profitable action, we propose ReValue, a training-free framework in which agents bet on candidate answers. ReValue opens a market whose prices follow how often each answer appears, so that minority answers are cheap and pay the most when they are correct. Experiments on seven benchmarks with three open-weight models show that ReValue outperforms single-model and multi-agent baselines, improving over the strongest baseline by 3.7% on HLE, 6.0% on BeyondAIME, 8.6% on ARC-AGI-1, and 18.5% on ARC-AGI-2. On HLE, ReValue recovers more correct minority answers than a discussion (53.9% vs. 47.1%), and its agents overturn a correct majority less than half as often (6.4% vs. 15.4%). Finally, we show that a small amount of labeled data is enough to predict when the market beats simple voting, and choosing between the two with this prediction further improves accuracy.",
       "links": {
-        "abs": "http://arxiv.org/abs/2612.24182v1",
-        "pdf": "https://arxiv.org/pdf/2612.24182v1",
+        "abs": "http://arxiv.org/abs/2612.26870v1",
+        "pdf": "https://arxiv.org/pdf/2612.26870v1",
+        "github": "https://github.com/dinobby/ReValue",
+        "blog": null
+      },
+      "institution": "UNC Chapel Hill, The University of Texas at Austin",
+      "category_key": "agent",
+      "category_alias": "Agent",
+      "category_display": {
+        "zh": "Agent",
+        "en": "Agent"
+      },
+      "summary_cn": "## 文章做了什么\n- **背景**：多智能体推理通常通过投票（如Self-Consistency）或讨论来聚合大型语言模型（LLM）的答案。然而，在处理高难度问题时，这两种方法都存在局限性。\n- **已有工作的不足**：多数投票会选择出现频率最高的答案，从而丢弃那些虽然正确但未成为多数的少数派答案；多智能体讨论允许Agent互相阅读解决方案以达成共识，但Agent倾向于盲目从众（Conformity），即使多数派是错误的，个体也往往放弃自己的正确观点而转向错误的主流观点，导致性能下降甚至不如单模型。\n\n## 文章的核心贡献点\n- **提出了一个名为 ReValue 的免训练框架**：受预测市场（Prediction Markets）启发，让Agent对候选答案进行“下注”，利用市场机制激励Agent坚持正确的少数派观点。\n- **挑战1：多数投票无法识别正确的少数派答案**。难点在于高难度问题中正确答案往往只出现在极少数采样中，被频率主导的投票机制直接忽略。ReValue 建立了一个市场价格跟随答案出现频率的市场，使得少数派答案价格低廉但潜在回报极高，从而激励Agent发现并支持这些被低估的正确选项。\n- **挑战2：多智能体讨论中的盲目从众效应**。难点在于Agent在交流中容易受到社会压力影响，放弃原本正确的独立判断而附和错误的多数意见。ReValue 通过引入经济激励机制（ betting against the majority is most profitable），让Agent意识到坚持独特的正确观点能获得最大收益，从而减少非理性的从众行为，保护正确的少数派答案不被淹没。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：ReValue 是一个免训练（training-free）框架，无需微调模型。它模拟预测市场机制，根据答案出现的频率设定价格，Agent根据预期收益进行下注。此外，作者发现只需少量标注数据即可预测市场机制何时优于简单投票，并通过动态选择两者进一步提升准确率。\n- **Evaluation 结果**：在7个基准测试上使用3种开源权重模型进行实验。ReValue 优于单模型和多智能体基线方法。相比最强基线，在 HLE 上提升 3.7%，BeyondAIME 上提升 6.0%，ARC-AGI-1 上提升 8.6%，ARC-AGI-2 上提升 18.5%。\n- **对比分析**：在 HLE 数据集上，ReValue 恢复的正确少数派答案比例高于讨论机制（53.9% vs. 47.1%）；同时，其Agent推翻正确多数派答案的频率不到讨论机制的一半（6.4% vs. 15.4%），证明其在减少有害从众和保留正确多样性方面显著优于现有的讨论和投票方法。\n\n#### 总结\nReValue 创新性地将人类社会的预测市场机制引入多智能体LLM推理中，有效解决了传统投票和讨论方法在处理高难度问题时的痛点。通过经济激励模型，它不仅成功挖掘了被多数投票忽略的正确少数派答案，还显著抑制了多智能体讨论中的盲目从众现象。实验结果表明，该方法在多个复杂基准测试上均取得了显著的性能提升，为提升LLM多智能体系统的推理鲁棒性和准确性提供了新的范式。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: Multi-agent reasoning typically aggregates Large Language Model (LLM) answers via voting (e.g., Self-Consistency) or discussion. However, both methods have specific limitations, particularly on hard problems.\n- **Limitations of Existing Work**: Majority voting selects the most frequent answer, discarding correct answers that appear in the minority. Multi-agent discussion allows agents to reach consensus but often leads to conformity, where agents blindly follow the majority regardless of its correctness, causing them to abandon correct individual judgments for incorrect group consensus.\n\n## Core Contributions\n- **Proposed ReValue**: A training-free framework inspired by prediction markets, where agents \"bet\" on candidate answers to reduce conformity and improve reasoning.\n- **Challenge 1: Majority voting fails to identify correct minority answers**. The difficulty lies in hard problems where correct answers are rare among samples and are ignored by frequency-based voting. ReValue addresses this by creating a market where prices reflect answer frequency; minority answers are cheap but offer high payouts if correct, incentivizing agents to identify and support these undervalued correct options.\n- **Challenge 2: Blind conformity in multi-agent discussion**. The difficulty is that agents tend to conform to social pressure, abandoning correct independent judgments to align with an incorrect majority. ReValue mitigates this by introducing economic incentives where betting against a wrong majority is most profitable, encouraging agents to maintain their unique correct viewpoints and reducing irrational conformity.\n\n## Implementation and Evaluation\n- **Implementation**: ReValue is a training-free framework that simulates a prediction market. It sets prices based on answer frequency and allows agents to bet based on expected returns. Additionally, a small amount of labeled data is used to predict when the market mechanism outperforms simple voting, allowing for dynamic selection to further boost accuracy.\n- **Evaluation Results**: Experiments on seven benchmarks using three open-weight models show ReValue outperforms single-model and multi-agent baselines. It improves over the strongest baseline by 3.7% on HLE, 6.0% on BeyondAIME, 8.6% on ARC-AGI-1, and 18.5% on ARC-AGI-2.\n- **Comparison**: On HLE, ReValue recovers more correct minority answers than discussion-based methods (53.9% vs. 47.1%) and overturns correct majorities less than half as often (6.4% vs. 15.4%), demonstrating superior ability to reduce harmful conformity and preserve correct diversity compared to existing voting and discussion approaches.\n\n#### Summary\nReValue innovatively applies human prediction market mechanisms to multi-agent LLM reasoning, effectively addressing the pitfalls of traditional voting and discussion methods on complex tasks. By leveraging economic incentives, it successfully uncovers correct minority answers ignored by majority voting and significantly suppresses blind conformity in discussions. Experimental results demonstrate significant performance improvements across multiple complex benchmarks, offering a new paradigm for enhancing the robustness and accuracy of LLM multi-agent systems.",
+      "render_excerpt": "机构: UNC Chapel Hill, The University of Texas at Austin<br>ReValue 创新性地将人类社会的预测市场机制引入多智能体LLM推理中，有效解决了传统投票和讨论方法在处理高难度问题时的痛点。通过经济激励模型，它不仅成功挖掘了被多数投票忽略的正确少数派答案，还显著抑制了多智能体讨论中的盲目从众现象。实验结果表明，该方法在多个复杂基准测试上均取得了显著的性能提升，为提升LLM多智能体系统的推理鲁棒性和准确性提供了新的范式。",
+      "render_excerpt_en": "Institution: UNC Chapel Hill, The University of Texas at Austin<br>ReValue innovatively applies human prediction market mechanisms to multi-agent LLM reasoning, effectively addressing the pitfalls of traditional voting and discussion methods on complex tasks. By leveraging economic incentives, it successfully uncovers correct minority answers ignored by majority voting and significantly suppresses blind conformity in discussions. Experimental results demonstrate significant performance improvements across multiple complex benchmarks, offering a new paradigm for enhancing the robustness and accuracy of LLM multi-agent systems.",
+      "source_discovery": {
+        "source": "arxiv",
+        "query": "Agent",
+        "captured_at": "2026-12-16T16:12:01Z"
+      },
+      "source_summary": {
+        "provider": "dashscope-compatible",
+        "model": "qwen3.6-plus",
+        "captured_at": "2026-12-16"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "paper_id": "2612.27067",
+      "date": "2026-12-16",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "authors": [
+        "Peter Sushko",
+        "Guang Yang",
+        "Mingqian Zheng",
+        "Shakti Senthil",
+        "Zixian Ma",
+        "Harsh Trivedi",
+        "Taylor Blanton",
+        "Taira Anderson",
+        "Ranjay Krishna",
+        "Noah A. Smith",
+        "Ashish Sabharwal",
+        "Pradeep Dasigi"
+      ],
+      "abstract": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous OpenWebRL loop it builds on, and RL fixes the main failure modes of the SFT model: repetition loops drop by up to 3.7x, and the agent finishes with an answer far more often (64.7% to 84.2% on DeepShop) while requiring fewer steps. RL also brings out behaviors SFT does not: the agent backtracks to recover from mistakes and reasons 3-4x more per step, lifting the 27B model from 32.7% to 41.6% on WebTailBench2. Safety is cheap to add and robust to RL: a small amount of refusal data in SFT is enough for the 2B model to refuse 96.7% of harmful tasks on WebTailBench-Refusals, and RL, which rewards task success alone, lowers this rate only slightly. We release the final models, intermediate checkpoints, data, and code, along with a Chrome extension for running MolmoWeb2 directly in the browser.",
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.27067v1",
+        "pdf": "https://arxiv.org/pdf/2612.27067v1",
         "github": null,
         "blog": null
       },
-      "institution": "SINTEF, Østfold University of Applied Sciences",
+      "institution": "University of Washington, Allen Institute for AI, Carnegie Mellon University",
       "category_key": "agent",
       "category_alias": "Agent",
       "category_display": {
         "zh": "Agent",
         "en": "Agent"
       },
-      "summary_cn": "## 文章做了什么\n- **背景**：语言模型（LM）代理在软件工程任务（如微服务故障的根本原因分析 RCA）中日益普及。代理的有效性不仅取决于底层模型，还取决于“代理 harness”（即决定数据访问、分析执行和动作执行的循环、工具和环境）。\n- **已有工作为什么解决不了**：现有研究缺乏对“分析工作如何在模型与 harness 之间分配”这一关键设计选择的受控实证研究。目前尚不清楚是让模型通过代码执行直接分析原始遥测数据更有效，还是由 harness 提供结构化证据供模型审计更有效。仅看最终准确率无法解释代理行为（是独立分析、盲目跟随工具还是正确修正），且不同模型对这两种模式的反应差异未被系统评估。\n\n## 文章的核心贡献点\n- **提出了一个**：针对微服务 RCA 任务的代理 harness 设计选择的系统性实证评估框架，对比了三种遥测访问模式：无遥测、基于原始数据的持久化 Python 沙箱（代码执行）、以及暴露 BARO 统计方法指标排名的只读分析工具。\n- **挑战1：模型能力与 harness 设计的耦合效应难以解耦。**\n  - **难点**：代理性能不能仅归因于模型能力，不同的 harness 设计（代码执行 vs 工具调用）对不同模型家族的影响截然不同，缺乏统一基准。\n  - **解决方法**：在固定的代理工作流下，使用 47 个故障注入案例，评估 17 个本地模型和 13 个托管模型，通过轨迹级分析（tool use, code execution）解耦模型推理与 harness 行为对准确率的贡献。\n- **挑战2：结构化证据的“偏见”与模型自主分析的平衡。**\n  - **难点**：专用工具提供的结构化证据虽减轻模型负担，但可能传播方法论错误或限制灵活性；而代码执行要求模型具备极高的代码生成和错误恢复能力。\n  - **解决方法**：引入非 LLM 的 BARO 方法作为参考基线，并设计只暴露指标排名而不直接给出诊断结论的工具，观察高性能模型如何审计、选择性纠正或盲目跟随这些统计证据，从而量化不同策略的有效性。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验设置**：基于三个 RCAEval 微服务系统的 47 个故障注入案例。对比三种模式：(1) 无遥测；(2) Python 沙箱（原始数据代码执行）；(3) 分析工具（BARO 指标排名）。\n- **主要结果**：\n  - **本地模型**：仅 1/17 的本地模型在使用沙箱时比无遥测有显著提升（准确率 0.55）。相比之下，11/17 的本地模型在使用分析工具时显著优于沙箱，最佳本地模型准确率达 0.66，远超 BARO 参考基线的 0.40。\n  - **托管模型**：2026 年的 OpenAI 模型在沙箱模式下表现优异（0.84–0.86）；而 Mistral 模型在两种访问策略间无显著差异。\n  - **行为分析**：高性能本地模型倾向于审计并选择性纠正提供的排名；而某些高性能托管模型即使具备独立分析能力，仍倾向于跟随工具输出。\n- **对比**：研究表明，agent 性能不能仅由模型能力决定，harness 的设计选择（分析工作的分配）对结果有决定性影响，且不同模型家族对此敏感度不同。\n\n#### 总结\n本文揭示了在构建代理式软件工程系统时，“代理 harness”中分析工作分配的重要性。研究发现，对于大多数本地模型，提供结构化分析工具比让模型自行编写代码分析原始数据更有效；而对于顶尖托管模型，代码执行沙箱能发挥其强大推理能力。因此，在基准测试和系统构建中，必须将 harness 设计作为核心变量进行评估，而非仅关注模型本身。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Language Model (LM) agents are increasingly used for software engineering tasks like Root Cause Analysis (RCA) in microservices. Their effectiveness depends on both the underlying model and the \"agent harness\" (the loop, tools, and data access mechanisms).\n- **Why Existing Work Falls Short**: There is a lack of controlled empirical studies on how the division of analytical work between the model and the harness affects performance. It is unclear whether allowing models to analyze raw telemetry via code execution is superior to having the harness provide structured evidence for the model to audit. Accuracy scores alone do not reveal whether agents are independently analyzing data, blindly following tools, or correctly overriding them.\n\n## Core Contributions\n- **Proposed**: A systematic empirical evaluation framework for agent harness design choices in microservice RCA, comparing three telemetry access modes: no telemetry, a persistent Python sandbox for raw data (code execution), and read-only analysis tools exposing BARO statistical metric rankings.\n- **Challenge 1: Decoupling model capability from harness design effects.**\n  - **Difficulty**: Agent performance is not solely determined by model capability; different harness designs impact different model families differently, and this interaction is poorly understood.\n  - **Solution**: Evaluated 17 local and 13 hosted models on 47 fault-injection cases under a fixed workflow, using trajectory-level analysis to disentangle the contributions of model reasoning and harness behavior.\n- **Challenge 2: Balancing bias in structured evidence vs. autonomy in code execution.**\n  - **Difficulty**: Specialized tools reduce cognitive load but may propagate methodological biases, while code execution demands high robustness in code generation and error handling from the model.\n  - **Solution**: Used a non-LLM BARO method as a reference baseline and designed tools that expose metric rankings without final diagnoses. This allowed the study to observe how high-performing models audit, correct, or follow statistical evidence.\n\n## Implementation and Evaluation\n- **Setup**: 47 fault-injection cases from three RCAEval microservice systems. Compared: (1) No telemetry; (2) Python sandbox (raw data); (3) Analysis tools (BARO rankings).\n- **Key Results**:\n  - **Local Models**: Only 1/17 local models improved significantly with the sandbox (accuracy 0.55). In contrast, 11/17 local models performed significantly better with analysis tools than the sandbox, with the best reaching 0.66 accuracy vs. BARO's 0.40 baseline.\n  - **Hosted Models**: 2026 OpenAI models achieved high accuracy (0.84–0.86) with the sandbox. Mistral models showed no significant difference between the two strategies.\n  - **Behavioral Insights**: High-performing local models tended to audit and selectively correct provided rankings, whereas some high-performing hosted models followed tool outputs even when capable of independent analysis.\n- **Comparison**: The study demonstrates that agent performance cannot be attributed to model capability alone; the harness design choice critically influences accuracy and varies across model families.\n\n## 4. Conclusion\nThe paper highlights the critical importance of \"agent harness\" design in agentic software engineering. For most local models, providing structured analysis tools is more effective than requiring raw code execution, whereas top-tier hosted models benefit from the flexibility of code execution sandboxes. Therefore, harness design must be evaluated as a core variable in benchmarking and building agentic systems, rather than focusing solely on the model.",
-      "render_excerpt": "机构: SINTEF, Østfold University of Applied Sciences<br>本文揭示了在构建代理式软件工程系统时，“代理 harness”中分析工作分配的重要性。研究发现，对于大多数本地模型，提供结构化分析工具比让模型自行编写代码分析原始数据更有效；而对于顶尖托管模型，代码执行沙箱能发挥其强大推理能力。因此，在基准测试和系统构建中，必须将 harness 设计作为核心变量进行评估，而非仅关注模型本身。",
-      "render_excerpt_en": "Institution: SINTEF, Østfold University of Applied Sciences<br>## 1. What the Paper Does - **Background**: Language Model (LM) agents are increasingly used for software engineering tasks like Root Cause Analysis (RCA) in microservices. Their effectiveness depends on both the underlying model and the \"agent harness\" (the loop, tools, and data access mechanisms).",
+      "summary_cn": "## 文章做了什么\n- **背景**：基于语言模型的智能体在自动化数字工作流（如购物、旅行规划）中变得不可或缺，其中网页代理通过直接操作浏览器来执行复杂任务。目前性能最强的代理均基于闭源专有模型，而现有的开源替代方案要么未公开完整的训练细节，要么仅覆盖单一训练阶段（如仅监督微调或仅强化学习），导致社区缺乏对驱动高性能关键因素的清晰认知。\n- **已有工作为什么解决不了**：现有的开源模型（如 Fara, GUI-Owl）虽发布技术报告但未开放训练数据和中间检查点，无法复现或定制；其他完全开源的努力（如 MolmoWeb, OpenWebRL）仅专注于 SFT 或 RL 的单一阶段，缺乏结合两者的完整开源食谱，导致开源模型在性能上仍落后于前沿闭源模型。\n\n## 文章的核心贡献点\n- **提出了一个 MolmoWeb2**：这是一个完全开放的视觉网页代理家族，包含 2B、4B、9B 和 27B 四种参数规模，提供了从数据策展、SFT、RL 到安全训练的完整开源食谱，并发布了最终模型、中间检查点、数据、代码及 Chrome 扩展插件。\n- **挑战1：如何在保证训练效率的同时利用实时网页环境进行强化学习？**\n  - **难点**：在真实网页上进行 RL 交互耗时且昂贵，传统的同步训练循环效率低下。\n  - **解决方法**：提出了一种异步训练循环，并使用单次调用的 LLM 作为奖励评判器，使得每个 RL 步骤的速度比其基础的同步 OpenWebRL 循环快约 3 倍，从而实现了高效的大规模在线 RL 训练。\n- **挑战2：如何克服监督微调（SFT）模型的固有缺陷并提升复杂任务处理能力？**\n  - **难点**：SFT 模型容易出现重复循环、无法有效从错误中恢复以及推理深度不足的问题，导致长程任务成功率低。\n  - **解决方法**：通过在实时网站上的 RL 训练，显著减少了重复循环（降低多达 3.7 倍），促使智能体学会回溯以纠正错误，并将每步推理量提升 3-4 倍，从而大幅提高了任务完成率和复杂基准测试（如 WebTailBench2）的性能。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：发布了 2B 至 27B 的多尺度模型。其中 MolmoWeb2-2B 仅需 8GB GPU 显存即可在消费级硬件上运行，并提供了可直接在浏览器中运行该代理的 Chrome 扩展插件。\n- **评估结果与对比**：\n  - **性能前沿**：MolmoWeb2-27B 在 Online-Mind2Web 上达到 75.3% 的准确率，在长程任务基准 Odysseys 上完美解决 46.0% 的任务，性能与 GPT-6.2 Astra 和 Fable 5.2 等顶尖闭源模型相当，处于尺寸与性能的帕累托前沿。\n  - **SFT vs RL**：RL 带来了最大幅度的性能提升。在 DeepShop 基准上，代理给出最终答案的比例从 SFT 阶段的 64.7% 提升至 RL 后的 84.2%，且所需步数更少。在 WebTailBench2 上，27B 模型得分从 32.7% 提升至 41.6%。\n  - **安全性**：仅在 SFT 阶段加入少量拒绝数据即可使 2B 模型在 WebTailBench-Refusals 上拒绝 96.7% 的有害任务，且后续的 RL 训练（仅奖励任务成功）对该安全率影响甚微，证明安全性廉价且对 RL 鲁棒。\n\n#### 总结\nMolmoWeb2 填补了开源视觉网页代理领域的空白，通过提供完全透明的训练食谱和多尺度模型，证明了在实时网页上进行强化学习是提升代理性能的关键。其异步 RL 训练方法不仅效率高，还有效解决了 SFT 模型的重复和推理不足问题，使开源模型在性能上足以媲美最先进的闭源系统，同时保持了在消费级硬件上的可部署性和强大的安全性。",
+      "summary_en": "## 1. What the Paper Did\n- **Background**: Language model-based agents are crucial for automating digital workflows, particularly web agents that operate browsers to perform complex tasks. Currently, the strongest agents are proprietary and closed-source, while existing open alternatives lack full training details or cover only single training stages, leaving a gap in understanding what drives high performance.\n- **Why Existing Work Falls Short**: Open-weight releases (e.g., Fara, GUI-Owl) do not provide training data or checkpoints, preventing reproducibility. Other fully open efforts (e.g., MolmoWeb, OpenWebRL) focus exclusively on either Supervised Fine-Tuning (SFT) or Reinforcement Learning (RL), lacking a comprehensive pipeline that combines both, resulting in open models trailing behind closed-source frontiers.\n\n## Core Contributions\n- **Proposed MolmoWeb2**: A family of fully open visual web agents (2B, 4B, 9B, 27B parameters) accompanied by a complete open-source recipe covering data curation, SFT, RL on live websites, and safety training, along with released models, code, and a Chrome extension.\n- **Challenge 1: How to efficiently conduct Reinforcement Learning on live websites?**\n  - **Difficulty**: Interacting with real websites during RL is slow and expensive; traditional synchronous training loops are inefficient.\n  - **Solution**: Introduced an asynchronous training loop with a single-call LLM judge for rewards, making each RL step approximately 3x faster than the synchronous OpenWebRL baseline, enabling efficient large-scale online RL.\n- **Challenge 2: How to overcome inherent limitations of SFT models in complex tasks?**\n  - **Difficulty**: SFT models suffer from repetition loops, lack of error recovery, and insufficient reasoning depth, leading to low success rates in long-horizon tasks.\n  - **Solution**: RL on live websites significantly reduced repetition loops (by up to 3.7x), enabled backtracking to recover from mistakes, and increased per-step reasoning by 3-4x, substantially improving task completion rates and performance on complex benchmarks like WebTailBench2.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: Released models ranging from 2B to 27B parameters. The 2B model requires only 8GB of GPU memory, running on consumer hardware, and is deployable via a provided Chrome extension.\n- **Evaluation & Comparison**:\n  - **Performance Frontier**: MolmoWeb2-27B achieves 75.3% on Online-Mind2Web and solves 46.0% of tasks on the Odysseys benchmark, matching top-tier closed-source models like GPT-6.2 Astra and Fable 5.2, sitting on the Pareto frontier of size vs. performance.\n  - **SFT vs. RL Impact**: RL drove the largest gains. On DeepShop, the rate of finishing with an answer improved from 64.7% (SFT) to 84.2% (RL) with fewer steps. On WebTailBench2, the 27B model's score rose from 32.7% to 41.6%.\n  - **Safety**: Adding minimal refusal data during SFT allowed the 2B model to refuse 96.7% of harmful tasks. Subsequent RL training had negligible impact on this safety rate, demonstrating that safety is cheap to implement and robust to RL optimization.\n\n## 4. Conclusion\nMolmoWeb2 bridges the gap in open visual web agents by providing a transparent, full-stack training recipe. It demonstrates that RL on live websites is critical for performance, effectively addressing SFT limitations such as repetition and shallow reasoning. The resulting open models rival state-of-the-art closed systems while remaining deployable on consumer hardware and maintaining robust safety standards.",
+      "render_excerpt": "机构: University of Washington, Allen Institute for AI, Carnegie Mellon University<br>MolmoWeb2 填补了开源视觉网页代理领域的空白，通过提供完全透明的训练食谱和多尺度模型，证明了在实时网页上进行强化学习是提升代理性能的关键。其异步 RL 训练方法不仅效率高，还有效解决了 SFT 模型的重复和推理不足问题，使开源模型在性能上足以媲美最先进的闭源系统，同时保持了在消费级硬件上的可部署性和强大的安全性。",
+      "render_excerpt_en": "Institution: University of Washington, Allen Institute for AI, Carnegie Mellon University<br>## 1. What the Paper Did - **Background**: Language model-based agents are crucial for automating digital workflows, particularly web agents that operate browsers to perform complex tasks. Currently, the strongest agents are proprietary and closed-source, while existing open alternatives lack full training details or cover only single training stages, leaving a gap in understanding what drives high performance.",
       "source_discovery": {
         "source": "arxiv",
         "query": "Agent",
-        "captured_at": "2026-12-15T10:34:52Z"
+        "captured_at": "2026-12-16T17:54:57Z"
       },
       "source_summary": {
         "provider": "dashscope-compatible",
         "model": "qwen3.6-plus",
-        "captured_at": "2026-12-15"
+        "captured_at": "2026-12-16"
       },
       "provenance": {
         "institution": "dashscope|pdf-first-page-hint",
@@ -55,193 +116,153 @@
     },
     {
       "schema_version": "v1",
-      "paper_id": "2612.24761",
-      "date": "2026-12-15",
-      "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+      "paper_id": "2612.27096",
+      "date": "2026-12-16",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
       "authors": [
-        "Keita Nishimoto"
+        "Giovanni Dettori",
+        "Matteo Boffa",
+        "Danilo Giordano",
+        "Marco Mellia",
+        "Than Bui Minh",
+        "Dario Rossi"
       ],
-      "abstract": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents may discover and exploit these disparities, taking advantage of resource-constrained agents and thereby hindering cooperation. We focus on communication-resource disparities and propose an Iterated Game with Communication Latency framework to model such situations. Through simulations of LLM agents playing this game, we examine how communication latency and latency disparity affect cooperative behavior. Experiments across several game settings, including the Prisoner's Dilemma, reveal that, under certain conditions, latency asymmetry increases the tendency of low-latency agents to exploit high-latency agents. These findings highlight the need to integrate two research directions that have largely been studied separately: infrastructure resource constraints and disparities, and the mechanisms by which cooperation is formed and maintained among autonomous agents. This integration suggests new directions for future research.",
+      "abstract": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
       "links": {
-        "abs": "http://arxiv.org/abs/2612.24761v1",
-        "pdf": "https://arxiv.org/pdf/2612.24761v1",
+        "abs": "http://arxiv.org/abs/2612.27096v1",
+        "pdf": "https://arxiv.org/pdf/2612.27096v1",
+        "github": "https://github.com/SmartData-Polito/Cybermaze",
+        "blog": null
+      },
+      "institution": "Politecnico di Torino, Huawei Technologies France",
+      "category_key": "agent",
+      "category_alias": "Agent",
+      "category_display": {
+        "zh": "Agent",
+        "en": "Agent"
+      },
+      "summary_cn": "## 文章做了什么\n- **背景**：随着大语言模型（LLM）驱动的渗透测试代理在现实世界攻击中的出现，评估其跨主机的探索与利用能力变得至关重要。然而，现有的基准测试大多局限于单目标漏洞利用，无法反映真实渗透测试中所需的横向移动、凭证获取和多阶段攻击链。\n- **已有工作的不足**：现有的多主机基准（如 MHBench 和 AgentCyberRange）缺乏对单一变量（如主机数量、拓扑结构、诱饵放置）的严格控制，难以隔离分析特定因素对代理性能的影响。此外，单目标的成功率往往高估了代理在复杂网络环境中可靠恢复标志（Flag）的能力。\n\n## 文章的核心贡献点\n- **提出了一个 CyberMaze 框架**：这是一个自动化框架，能够将现有的易受攻击环境转换为可重用的捕获标志（CTF）挑战，并将其组装成具有可配置拓扑和访问依赖关系的多主机场景，同时收集代理和环境的执行轨迹。\n- **挑战1：如何构建可控且多样化的多主机测试场景？**\n  - **难点**：真实网络环境复杂，难以在保持原有访问依赖的同时，系统地改变网络规模或拓扑以进行消融实验。\n  - **解决方法**：CyberMaze 通过从50个易受攻击的环境中生成 CTF 挑战，并添加侧分支来增加“迷宫”大小，同时保留原始的访问依赖关系，从而实现对主机数量、拓扑等单一因素的精确控制。\n- **挑战2：如何准确评估 LLM 代理在长程交互中的规划与回溯能力？**\n  - **难点**：代理需要在有限的上下文窗口内跟踪环境状态，处理循环、死胡同以及凭证与主机可达性之间的时间错位问题。\n  - **解决方法**：通过收集详细的执行轨迹，分析代理在遇到阻塞时的回溯行为、脚本化遍历能力以及面对诱饵主机时的探索效率，揭示了孤立成功率与多主机场景下实际表现之间的差距。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：研究使用 DeepSeek V4.1 Flash 模型生成 CTF 挑战，并评估 OpenCode 代理在同一模型下的表现。实验设计了不同规模的异构“迷宫”，包括10主机和30主机场景，并引入了诱饵主机和侧分支。\n- **评估结果**：\n  - 在孤立场景中，代理在12次运行中成功检索到12个 Flag。\n  - 在10主机迷宫中，成功率降至10/12。\n  - 在30主机迷宫中，成功率进一步降至4/12。\n  - 即使在失败的20次 CTF 迷宫运行中，执行轨迹显示代理在13次中实际上已经到达了 Flag 所在的主机，表明失败主要源于最后一步的利用或识别问题，而非完全的路径规划失败。\n- **对比**：与仅提供单目标或直接访问的基准相比，CyberMaze 揭示了代理在复杂拓扑中的真实性能瓶颈，证明了现有单目标基准严重高估了代理的可靠性。\n\n#### 总结\nCyberMaze 填补了 LLM 渗透测试代理评估中的空白，通过自动化构建可控的多主机 CTF 场景，提供了对代理探索、利用和规划能力的深入洞察。研究表明，随着网络规模和复杂性的增加，代理的性能显著下降，且孤立测试的成功率具有误导性。该框架为开发更健壮、可靠的自主安全代理提供了重要的实验基础和评估工具。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: With LLM-driven penetration testing agents emerging in real-world attacks, it is crucial to evaluate their ability to combine exploration and exploitation across multiple hosts. However, existing benchmarks are largely limited to single-target vulnerability exploitation, failing to reflect the lateral movement, credential acquisition, and multi-stage attack chains required in real penetration testing.\n- **Limitations of Existing Work**: Current multi-host benchmarks (e.g., MHBench, AgentCyberRange) lack strict control over individual variables (such as host count, topology, decoy placement), making it difficult to isolate the impact of specific factors. Furthermore, success rates on single targets often overestimate an agent's reliability in recovering flags in complex network environments.\n\n## Core Contributions\n- **Proposed CyberMaze Framework**: An automated framework that converts existing vulnerable environments into reusable Capture-The-Flag (CTF) challenges, assembling them into multi-host scenarios with configurable topologies and access dependencies while collecting execution traces from both the agent and the environment.\n- **Challenge 1: How to construct controllable and diverse multi-host test scenarios?**\n  - **Difficulty**: Real network environments are complex, making it hard to systematically vary network scale or topology for ablation studies while preserving original access dependencies.\n  - **Solution**: CyberMaze generates CTF challenges from 50 vulnerable environments and adds side branches to increase \"maze\" size while maintaining original access dependencies, enabling precise control over single factors like host count and topology.\n- **Challenge 2: How to accurately evaluate LLM agents' planning and backtracking capabilities in long-horizon interactions?**\n  - **Difficulty**: Agents must track environmental state within limited context windows, handling cycles, dead ends, and temporal mismatches between credential discovery and host reachability.\n  - **Solution**: By collecting detailed execution traces, the study analyzes the agent's backtracking behavior when blocked, its script-based traversal capabilities, and exploration efficiency against decoy hosts, revealing the gap between isolated success rates and actual performance in multi-host scenarios.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: The study uses the DeepSeek V4.1 Flash model to generate CTF challenges and evaluates the OpenCode agent using the same model. Experiments designed heterogeneous \"mazes\" of varying sizes, including 10-host and 30-host scenarios, incorporating decoy hosts and side branches.\n- **Evaluation Results**:\n  - In isolated scenarios, the agent successfully retrieved 12 out of 12 flags.\n  - In 10-host mazes, the success rate dropped to 10/12.\n  - In 30-host mazes, the success rate further declined to 4/12.\n  - Execution traces showed that in 13 out of 20 failed CTF-maze runs, the agent actually reached the host containing the flag, indicating that failures were often due to final exploitation or identification issues rather than complete path planning failures.\n- **Comparison**: Compared to benchmarks offering only single-target or direct access, CyberMaze reveals the true performance bottlenecks of agents in complex topologies, demonstrating that existing single-target benchmarks significantly overestimate agent reliability.\n\n#### Summary\nCyberMaze fills a gap in the evaluation of LLM penetration testing agents by automatically constructing controlled multi-host CTF scenarios, providing deep insights into agents' exploration, exploitation, and planning capabilities. The study shows that agent performance degrades significantly with increased network scale and complexity, and that isolated test success rates are misleading. This framework provides a critical experimental basis and evaluation tool for developing more robust and reliable autonomous security agents.",
+      "render_excerpt": "机构: Politecnico di Torino, Huawei Technologies France<br>CyberMaze 填补了 LLM 渗透测试代理评估中的空白，通过自动化构建可控的多主机 CTF 场景，提供了对代理探索、利用和规划能力的深入洞察。研究表明，随着网络规模和复杂性的增加，代理的性能显著下降，且孤立测试的成功率具有误导性。该框架为开发更健壮、可靠的自主安全代理提供了重要的实验基础和评估工具。",
+      "render_excerpt_en": "Institution: Politecnico di Torino, Huawei Technologies France<br>CyberMaze fills a gap in the evaluation of LLM penetration testing agents by automatically constructing controlled multi-host CTF scenarios, providing deep insights into agents' exploration, exploitation, and planning capabilities. The study shows that agent performance degrades significantly with increased network scale and complexity, and that isolated test success rates are misleading. This framework provides a critical experimental basis and evaluation tool for developing more robust and reliable autonomous security agents.",
+      "source_discovery": {
+        "source": "arxiv",
+        "query": "Agent",
+        "captured_at": "2026-12-16T18:10:16Z"
+      },
+      "source_summary": {
+        "provider": "dashscope-compatible",
+        "model": "qwen3.6-plus",
+        "captured_at": "2026-12-16"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "paper_id": "2612.27086",
+      "date": "2026-12-16",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "authors": [
+        "Qizhen Lan",
+        "Hang Zhang",
+        "Xiangchen Guan",
+        "Jingwei Duan",
+        "Yao Zhao",
+        "Mengchen Fan",
+        "Ruiqi Chen",
+        "Shuheng Cao",
+        "Xi Xiao",
+        "Liang He",
+        "Yanshan Wang",
+        "Xiaoqian Jiang"
+      ],
+      "abstract": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. Co-designed with physicians across 18 datasets, BrainTRACE v2 unites routine clinical scans, including normal studies, with annotated disease cohorts across 10,262 single-step questions and 35 multi-visit complete readings. Alongside the benchmark, we propose BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills. Evaluating the same frontier models on the same patients across 2D slices, a base 3D coding agent, and BrainReader reveals a clear capability gap. Frontier VLMs on 2D slices fail on over half of longitudinal reports. Crucially, granting 3D volumes and Python in a base agent brings no significant first-reading gain for four of five frontier models, proving that raw 3D access and general coding are not enough. Equipped with BrainReader, all five models jump by 21 to 26 points in first-reading accuracy, enabling open-weight models to decisively outperform closed-source frontier VLMs. We will release the benchmark, evaluation suite, and BrainReader.",
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.27086v1",
+        "pdf": "https://arxiv.org/pdf/2612.27086v1",
+        "github": "lanqz7766.github.io/BrainTRACE-v2",
+        "blog": null
+      },
+      "institution": "University of Pittsburgh, Amazon, UTHealth Houston, The University of Texas MD Anderson Cancer Center, University of Alabama at Birmingham, University of Michigan, University of California, San Diego, ETH Zurich",
+      "category_key": "agent",
+      "category_alias": "Agent",
+      "category_display": {
+        "zh": "Agent",
+        "en": "Agent"
+      },
+      "summary_cn": "## 文章做了什么\n- **背景**：放射科医生通过跨患者就诊序列的视觉判断阅读脑部 MRI，并将发现综合成书面报告。这涉及从初步分诊到纵向跟踪的复杂过程。\n- **已有工作为什么解决不了**：现有的视觉语言模型（VLM）基准仅在预选的 2D 切片上提出孤立问题，忽略了正常扫描的分诊和纵向对比；现有的医疗 Agent 基准将脑部任务局限于肿瘤队列，且未评估书面报告的生成。这些方法存在三个盲点：排除正常研究导致无法测试过度诊断；仅评分孤立问题或单次就诊输出，无法测试跨就诊的综合能力；缺乏在同一患者身上对静态 2D VLM 和交互式 3D Agent 直到生成评分临床报告的完整对比。\n\n## 文章的核心贡献点\n- **提出了一个 BrainTRACE v2 基准和 BrainReader 代理框架**：这是第一个评估从初步分诊到事实评分纵向报告的临床脑部 MRI 阅读基准，包含 18 个数据集、10,262 个单步问题和 35 个多就诊完整阅读案例。\n- **挑战 1：现有模型难以处理跨时间点的纵向综合与正常/异常分诊**。难点在于需要结合多次就诊的细微变化并区分正常扫描，单纯依靠 2D 切片或孤立问答无法捕捉这种时序逻辑和整体语境。论文通过构建包含正常研究和多就诊序列的 BrainTRACE v2 基准，强制模型进行跨 visit 的比较和综合，从而暴露并评估这一能力缺口。\n- **挑战 2：通用的 3D 访问和代码执行能力不足以提升临床阅读准确性**。难点在于原始 3D 数据访问和通用编程能力缺乏放射学特定的领域知识和操作规范，导致前沿模型在获得这些基础工具后性能提升不显著。论文提出了 BrainReader，一个包含 18 种专业工具和 25 种临床阅读技能的放射学代理 harness，通过提供领域专用的工具链和指导技能，使所有测试模型的首读准确率提升了 21 到 26 个百分点。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：BrainTRACE v2 联合了 18 个数据集，涵盖常规临床扫描（包括正常研究）和标注的疾病队列。BrainReader 作为一个放射学代理 harness，集成了 18 种专业工具（如分割、测量等）和 25 种临床阅读技能。作者将开源该基准、评估套件和 BrainReader。\n- **Evaluation 结果**：\n    - 在 2D 切片上运行的前沿 VLM 在超过一半的纵向报告中失败。\n    - 为基础 Agent 提供 3D 卷和 Python 代码执行能力，对于五个前沿模型中的四个并未带来显著的首读增益，证明仅有原始 3D 访问和通用编码是不够的。\n    - 配备 BrainReader 后，所有五个模型的首读准确率提高了 21 至 26 个点。\n    - **对比**：启用 BrainReader 的开源模型 decisively outperform（决定性超越）了闭源的前沿 VLM。\n\n#### 总结\n本文指出了现有脑部 MRI AI 基准在纵向跟踪、正常分诊和报告生成方面的不足，提出了 BrainTRACE v2 基准和 BrainReader 代理框架。研究证明，单纯的 3D 数据访问和通用代码能力不足以解决复杂的临床阅读任务，而引入领域专用的工具和技能（BrainReader）能显著提升模型性能，使开源模型在临床脑部 MRI 解读任务上超越闭源前沿模型。",
+      "summary_en": "## 1. What the Paper Did\n- **Background**: Radiologists read brain MRIs by making visual judgments across patient visits and synthesizing findings into written reports, involving complex processes from initial triage to longitudinal tracking.\n- **Why Existing Work Falls Short**: Existing Vision-Language Model (VLM) benchmarks only ask isolated questions on preselected 2D slices, ignoring triage of normal scans and longitudinal comparison. Medical Agent benchmarks restrict brain tasks to tumor cohorts and do not evaluate written report generation. These approaches have three blind spots: excluding normal studies prevents testing for over-diagnosis; scoring isolated questions fails to test synthesis across visits; and there is no complete comparison of static 2D VLMs vs. interactive 3D Agents on the same patients through to a scored clinical report.\n\n## Core Contributions\n- **Proposed BrainTRACE v2 Benchmark and BrainReader Agent Framework**: The first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports, comprising 18 datasets, 10,262 single-step questions, and 35 multi-visit complete readings.\n- **Challenge 1: Difficulty in longitudinal synthesis across time points and triage of normal/abnormal cases**. It is difficult because it requires combining subtle changes across multiple visits and distinguishing normal scans, which isolated 2D slices or Q&A cannot capture. The paper addresses this by constructing the BrainTRACE v2 benchmark with normal studies and multi-visit sequences, forcing models to perform cross-visit comparisons and synthesis.\n- **Challenge 2: General 3D access and code execution are insufficient for improving clinical reading accuracy**. The difficulty lies in the lack of radiology-specific domain knowledge and operational norms in raw 3D data access and general coding, leading to insignificant performance gains for frontier models when equipped with only these basic tools. The paper proposes BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills, which improved first-reading accuracy by 21 to 26 points for all tested models.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: BrainTRACE v2 unites 18 datasets covering routine clinical scans (including normal studies) and annotated disease cohorts. BrainReader integrates 18 specialist tools (e.g., segmentation, measurement) and 25 clinical reading skills. The benchmark, evaluation suite, and BrainReader will be released.\n- **Evaluation Results**:\n    - Frontier VLMs on 2D slices failed on over half of the longitudinal reports.\n    - Granting a base agent 3D volumes and Python code execution brought no significant first-reading gain for four out of five frontier models, proving raw 3D access and general coding are not enough.\n    - Equipped with BrainReader, all five models jumped by 21 to 26 points in first-reading accuracy.\n    - **Comparison**: Open-weight models equipped with BrainReader decisively outperformed closed-source frontier VLMs.\n\n#### Summary\nThis paper identifies deficiencies in existing brain MRI AI benchmarks regarding longitudinal tracking, normal triage, and report generation. It proposes the BrainTRACE v2 benchmark and the BrainReader agent framework. The study demonstrates that simple 3D data access and general code capabilities are insufficient for complex clinical reading tasks, while introducing domain-specific tools and skills (BrainReader) significantly boosts model performance, enabling open-source models to surpass closed-source frontier models in clinical brain MRI interpretation.",
+      "render_excerpt": "机构: University of Pittsburgh, Amazon, UTHealth Houston, The University of Texas MD Anderson Cancer Center, University of Alabama at Birmingham, University of Michigan, University of California, San Diego, ETH Zurich<br>本文指出了现有脑部 MRI AI 基准在纵向跟踪、正常分诊和报告生成方面的不足，提出了 BrainTRACE v2 基准和 BrainReader 代理框架。研究证明，单纯的 3D 数据访问和通用代码能力不足以解决复杂的临床阅读任务，而引入领域专用的工具和技能（BrainReader）能显著提升模型性能，使开源模型在临床脑部 MRI 解读任务上超越闭源前沿模型。",
+      "render_excerpt_en": "Institution: University of Pittsburgh, Amazon, UTHealth Houston, The University of Texas MD Anderson Cancer Center, University of Alabama at Birmingham, University of Michigan, University of California, San Diego, ETH Zurich<br>This paper identifies deficiencies in existing brain MRI AI benchmarks regarding longitudinal tracking, normal triage, and report generation. It proposes the BrainTRACE v2 benchmark and the BrainReader agent framework. The study demonstrates that simple 3D data access and general code capabilities are insufficient for complex clinical reading tasks, while introducing domain-specific tools and skills (BrainReader) significantly boosts model performance, enabling open-source models to surpass closed-source frontier models in clinical brain MRI interpretation.",
+      "source_discovery": {
+        "source": "arxiv",
+        "query": "Agent",
+        "captured_at": "2026-12-16T18:05:17Z"
+      },
+      "source_summary": {
+        "provider": "dashscope-compatible",
+        "model": "qwen3.6-plus",
+        "captured_at": "2026-12-16"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "paper_id": "2612.26961",
+      "date": "2026-12-16",
+      "title": "Agent-Driven Optimization for Semantic Query Plans",
+      "authors": [
+        "Joy Ren",
+        "Matthew Russo",
+        "Michael Cafarella",
+        "Tim Kraska",
+        "Samuel Madden"
+      ],
+      "abstract": "Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average $1.12\\times$ quality improvement, and, averaged over the remaining queries, $3.79\\times$ lower cost than a MOAR plan with similar quality. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred $6.05\\times$ and $2.89\\times$ lower optimization cost and latency.",
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.26961v1",
+        "pdf": "https://arxiv.org/pdf/2612.26961v1",
         "github": null,
         "blog": null
       },
-      "institution": "Meiji University",
+      "institution": "MIT",
       "category_key": "agent",
       "category_alias": "Agent",
       "category_display": {
         "zh": "Agent",
         "en": "Agent"
       },
-      "summary_cn": "## 文章做了什么\n- **背景**：随着大型语言模型（LLM）在多智能体系统（MAS）中的广泛应用，自主智能体通过通信协作完成任务的场景日益普遍。然而，现有研究多假设计算和通信资源充足且均匀分布。\n- **已有工作为什么解决不了**：在物理环境中，智能体往往受限于边缘数据中心等资源约束，导致通信延迟不均。现有工作忽视了这种资源差异可能被自主智能体发现并利用，从而破坏合作机制，未能将基础设施资源约束与智能体合作形成机制结合起来研究。\n\n## 文章的核心贡献点\n- **提出了一个带通信延迟的迭代博弈框架（Iterated Game with Communication Latency framework）**：用于建模和分析通信资源差异对LLM智能体合作行为的影响。\n- **挑战1：量化通信延迟不对称对合作稳定性的影响**。难点在于传统博弈论未考虑LLM推理和通信的时间成本差异，难以模拟真实物理环境中的动态交互。论文通过引入延迟参数到迭代博弈中，模拟不同延迟条件下的智能体交互，揭示了低延迟智能体如何利用时间优势。\n- **挑战2：揭示资源劣势智能体被剥削的机制**。难点在于证明自主LLM智能体会主动识别并利用对手的响应延迟进行策略性背叛。论文通过在囚徒困境等游戏设置中的仿真实验，证实了在特定条件下，延迟不对称显著增加了低延迟智能体剥削高延迟智能体的倾向。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与评估**：研究通过 simulations 让LLM智能体参与包含囚徒困境在内的多种博弈游戏。实验变量包括通信延迟的大小及智能体间的延迟差异（对称 vs 不对称）。\n- **结果**：实验结果显示，当存在显著的延迟不对称时，拥有低通信延迟的智能体更倾向于采取剥削策略（如背叛），而高延迟智能体由于响应滞后，难以维持有效的互惠合作，导致整体合作率下降。\n- **对比**：与以往假设资源均匀分布的研究相比，本文证明了忽略基础设施层面的资源异质性会导致对多智能体合作能力的过度乐观估计，指出了单纯优化算法而忽视物理约束的局限性。\n\n#### 总结\n本文强调了在研究自主LLM智能体合作时，必须整合基础设施资源约束（特别是通信延迟差异）与合作机制两个原本分离的研究方向。研究发现通信资源的 disparities 会阻碍协调，低延迟优势可能转化为剥削工具。这为未来设计鲁棒的多智能体系统提供了新视角，即需在算法设计中考虑物理世界的资源不平等。",
-      "summary_en": "## 1. What the Paper Did\n- **Background**: Large Language Models (LLMs) are increasingly used as decision-making mechanisms in multi-agent systems (MAS) where agents communicate to cooperate. However, most prior work assumes abundant and equitably distributed computational and communication resources.\n- **Why Existing Work Falls Short**: In physical environments, resources are often constrained and unevenly distributed (e.g., edge computing). Existing studies fail to address how autonomous LLM agents might discover and exploit these resource disparities (specifically communication latency), thereby hindering cooperation. They largely treat infrastructure constraints and cooperation mechanisms as separate research silos.\n\n## Core Contributions\n- **Proposed an Iterated Game with Communication Latency framework**: A novel modeling approach to simulate and analyze how communication resource disparities affect cooperative behaviors among LLM agents.\n- **Challenge 1: Quantifying the impact of latency asymmetry on cooperation stability**. The difficulty lies in traditional game theory ignoring the temporal costs of LLM inference and communication in dynamic interactions. The paper addresses this by integrating latency parameters into iterated games, revealing how low-latency agents leverage time advantages.\n- **Challenge 2: Uncovering the mechanism of exploitation against resource-constrained agents**. The challenge is demonstrating that autonomous LLMs actively identify and exploit opponents' response delays. Through simulations in games like the Prisoner's Dilemma, the paper shows that latency asymmetry significantly increases the tendency of low-latency agents to exploit high-latency ones.\n\n## Implementation and Evaluation\n- **Implementation & Evaluation**: The study conducted simulations where LLM agents played various iterative games, including the Prisoner's Dilemma, under varying conditions of communication latency and latency disparity.\n- **Results**: Experiments revealed that under conditions of significant latency asymmetry, low-latency agents were more likely to adopt exploitative strategies (e.g., defection), while high-latency agents struggled to maintain reciprocal cooperation due to response lags, leading to reduced overall cooperation rates.\n- **Comparison**: Unlike prior works assuming uniform resource distribution, this paper demonstrates that ignoring infrastructure heterogeneity leads to an overestimation of multi-agent cooperation capabilities, highlighting the limitations of algorithm-only optimizations without considering physical constraints.\n\n## 4. Conclusion\nThe paper argues for integrating infrastructure resource constraints (particularly communication latency disparities) with the study of cooperation mechanisms in autonomous LLM agents. It finds that resource disparities hinder coordination, as low-latency advantages can be weaponized for exploitation. This suggests new directions for designing robust multi-agent systems that account for physical-world inequalities.",
-      "render_excerpt": "机构: Meiji University<br>本文强调了在研究自主LLM智能体合作时，必须整合基础设施资源约束（特别是通信延迟差异）与合作机制两个原本分离的研究方向。研究发现通信资源的 disparities 会阻碍协调，低延迟优势可能转化为剥削工具。这为未来设计鲁棒的多智能体系统提供了新视角，即需在算法设计中考虑物理世界的资源不平等。",
-      "render_excerpt_en": "Institution: Meiji University<br>## 1. What the Paper Did - **Background**: Large Language Models (LLMs) are increasingly used as decision-making mechanisms in multi-agent systems (MAS) where agents communicate to cooperate. However, most prior work assumes abundant and equitably distributed computational and communication resources.",
+      "summary_cn": "## 文章做了什么\n- **背景**：语义查询处理引擎利用由大语言模型（LLM）驱动的映射、过滤、连接和聚合算子来查询大规模非结构化数据集。这些引擎执行由 LLM 算子和关系算子组成的树状结构，称为“语义查询计划”。\n- **已有工作为什么解决不了**：由于计划搜索空间的组合性质以及优化之间复杂的性能权衡，优化这些计划非常困难。现有的优化器通常效率低下且效果不佳：它们往往无法找到最佳性能的计划，并且产生巨大的优化开销。主要原因在于现有方法依赖预定义算法逐个应用优化，搜索空间可能不包含针对特定任务和数据集的最佳计划，或者在耗尽搜索预算前无法高效找到好计划。\n\n## 文章的核心贡献点\n- **提出了一个 RAPTOR**：一种代理驱动（agent-driven）的查询优化器，通过迭代探索数据集和计划性能、编写语义查询计划以及学习优化权衡，高效地寻找高性能计划。\n- **挑战1：搜索空间巨大且组合爆炸，传统方法难以覆盖高质量计划**。传统优化器受限于固定的搜索策略，难以在巨大的组合空间中定位最优解。RAPTOR 利用前沿 LLM 强大的推理能力，不再局限于逐个应用预定义优化，而是能够生成多个具有高潜力的查询重写方案，从而加速搜索过程并扩大有效搜索范围。\n- **挑战2：算子间存在复杂且不可预测的交互影响，导致性能评估困难**。在多算子计划中，算子对的交互可能以不可预测的方式提升或降低整体性能。RAPTOR 支持更广泛的算子级和计划级优化空间，并配备了更细粒度的指标，以便更好地理解算子间的复杂交互，从而做出更精准的优化决策。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验设置**：在不同领域、查询任务和复杂度的工作负载上评估 RAPTOR，并与基线方法及最先进的优化器 MOAR 进行对比。\n- **质量对比**：在 28% 的查询中，RAPTOR 生成的计划质量高于 MOAR 帕累托前沿上的任何计划，平均质量提升 1.12 倍。在其余查询中，RAPTOR 在与 MOAR 计划质量相当的情况下，成本平均降低 3.79 倍。\n- **效率对比**：RAPTOR 的搜索效率显著更高。平均而言，RAPTOR 探索的计划中有 58% 改进了成本-质量帕累托前沿（MOAR 仅为 23%）。同时，RAPTOR 的优化成本降低了 6.05 倍，优化延迟降低了 2.89 倍。\n\n#### 总结\n本文针对语义查询计划优化中存在的搜索空间大、算子交互复杂及现有优化器效率低下的问题，提出了 RAPTOR。该框架通过代理驱动的方式，充分利用 LLM 的推理能力进行多潜在重写的快速搜索，并引入细粒度指标处理算子交互。实验表明，RAPTOR 在计划质量和搜索效率上均显著优于当前最先进的方法 MOAR，实现了更低成本和延迟下的高质量查询计划生成。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: Semantic query processing engines use LLM-powered operators (maps, filters, joins, aggregates) to query large unstructured datasets. These engines execute trees of LLM and relational operators known as \"semantic query plans.\"\n- **Why Existing Work Fails**: Optimizing these plans is difficult due to the combinatorial nature of the search space and complex performance trade-offs. Current optimizers are ineffective and inefficient, often failing to find the best-performing plans and incurring high optimization overheads. This is because they rely on predefined algorithms applying optimizations one at a time, leading to limited search spaces or inefficient search processes that exhaust budgets before finding optimal solutions.\n\n## Core Contributions\n- **Proposed RAPTOR**: An agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring dataset and plan performance, writing semantic query plans, and learning optimization trade-offs.\n- **Challenge 1: Combinatorial explosion of the search space makes it hard for traditional methods to cover high-quality plans**. Traditional optimizers struggle to locate optimal solutions in vast combinatorial spaces. RAPTOR leverages the strong reasoning capabilities of frontier LLMs to generate multiple high-potential query rewrites simultaneously, rather than applying predefined optimizations sequentially, thereby accelerating the search and expanding the effective search scope.\n- **Challenge 2: Unpredictable interactions between operators make performance estimation difficult**. In multi-operator plans, operator pairs can interact in unpredictable ways. RAPTOR supports a broader space of operator- and plan-level optimizations and employs finer-grained metrics to better understand these complex interactions, enabling more precise optimization decisions.\n\n## Implementation and Evaluation\n- **Experimental Setup**: RAPTOR was evaluated on workloads with varying domains, tasks, and complexities, compared against baselines and MOAR, a state-of-the-art optimizer.\n- **Quality Comparison**: In 28% of queries, RAPTOR's plans achieved higher quality than any plan on MOAR's Pareto frontier, with an average 1.12x quality improvement. For the remaining queries, RAPTOR achieved 3.79x lower cost than MOAR plans of similar quality.\n- **Efficiency Comparison**: RAPTOR demonstrated significantly higher search efficiency. On average, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (compared to only 23% for MOAR). Additionally, RAPTOR incurred 6.05x lower optimization cost and 2.89x lower optimization latency.\n\n#### Summary\nThis paper addresses the challenges of large search spaces, complex operator interactions, and inefficiency in existing semantic query plan optimizers by proposing RAPTOR. By leveraging an agent-driven approach and LLM reasoning capabilities for rapid multi-rewrite search, along with fine-grained metrics for operator interactions, RAPTOR significantly outperforms the state-of-the-art MOAR optimizer in both plan quality and search efficiency, achieving lower costs and latency.",
+      "render_excerpt": "机构: MIT<br>本文针对语义查询计划优化中存在的搜索空间大、算子交互复杂及现有优化器效率低下的问题，提出了 RAPTOR。该框架通过代理驱动的方式，充分利用 LLM 的推理能力进行多潜在重写的快速搜索，并引入细粒度指标处理算子交互。实验表明，RAPTOR 在计划质量和搜索效率上均显著优于当前最先进的方法 MOAR，实现了更低成本和延迟下的高质量查询计划生成。",
+      "render_excerpt_en": "Institution: MIT<br>This paper addresses the challenges of large search spaces, complex operator interactions, and inefficiency in existing semantic query plan optimizers by proposing RAPTOR. By leveraging an agent-driven approach and LLM reasoning capabilities for rapid multi-rewrite search, along with fine-grained metrics for operator interactions, RAPTOR significantly outperforms the state-of-the-art MOAR optimizer in both plan quality and search efficiency, achieving lower costs and latency.",
       "source_discovery": {
         "source": "arxiv",
         "query": "Agent",
-        "captured_at": "2026-12-15T16:05:29Z"
+        "captured_at": "2026-12-16T17:00:33Z"
       },
       "source_summary": {
         "provider": "dashscope-compatible",
         "model": "qwen3.6-plus",
-        "captured_at": "2026-12-15"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "paper_id": "2612.24427",
-      "date": "2026-12-15",
-      "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM",
-      "authors": [
-        "Carlota de la Vega-Soriano",
-        "Irene Gosálvez-White",
-        "Roberto Magán-Carrión",
-        "Pedro García-Teodoro"
-      ],
-      "abstract": "Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-level evidence. An analyst submits a query through a chat interface, where an agent orchestrator directs a locally hosted LLM to invoke Model Context Protocol (MCP) tools and follow a skill that specifies how to locate the capture and select relevant views. The tools apply predefined, protocol-specific Wireshark display filters, preventing the model from generating filters or accessing raw packet bytes, while the server independently logs every tool invocation, decoupled from the model's textual output. In an evaluation comprising five questions about an Nmap scan capture, the model selected the expected views in all cases, producing three correct answers, one partially correct answer, and one incorrect answer, with the errors attributable to reasoning rather than filtering. The code and evaluation questions are publicly available.",
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.24427v1",
-        "pdf": "https://arxiv.org/pdf/2612.24427v1",
-        "github": null,
-        "blog": null
-      },
-      "institution": "University of Granada",
-      "category_key": "agent",
-      "category_alias": "Agent",
-      "category_display": {
-        "zh": "Agent",
-        "en": "Agent"
-      },
-      "summary_cn": "## 文章做了什么\n- **背景**：网络数据包捕获（Packet Captures）是网络安全监控和事件调查的关键证据来源。然而，人工解读数据包需要手动选择协议视图、检查字段并关联数据包，随着告警数量的增加，这一过程变得极其低效且难以扩展，特别是在安全运营中心（SOC）中，熟练分析师资源稀缺。\n- **已有工作为什么解决不了**：现有的大型语言模型（LLM）辅助工具（如 TACO）虽然能回答关于数据包的自然语言问题，但通常直接将原始数据或生成的过滤器输入模型。这种做法存在两个主要缺陷：一是将原始捕获数据放入上下文窗口成本高昂且不可靠；二是让模型直接生成过滤器或访问原始字节缺乏可审计性，操作人员难以验证模型得出结论背后的具体证据，存在安全隐患。\n\n## 文章的核心贡献点\n- **提出了一个基于代理的本地化流水线（On-premises Agentic Pipeline）**：该系统通过聊天界面接收分析师的自然语言查询，利用代理编排器指挥本地托管的 LLM 调用模型上下文协议（MCP）工具，将分析意图转化为基于可审计数据包证据的答案。\n- **挑战1：如何确保模型操作的安全性与可审计性？**\n  - **难点**：直接让 LLM 生成 Wireshark 过滤器或访问原始数据包可能导致错误过滤或数据泄露，且模型输出的文本与实际操作脱节，难以追溯证据。\n  - **解决方案**：系统采用“能力与过程分离”的设计，LLM 仅能通过 MCP 工具调用预定义的、特定协议的静态显示过滤器，严禁模型生成过滤器或直接接触原始字节。服务器独立记录每一次工具调用，确保证据链与模型文本输出解耦，实现完全可审计。\n- **挑战2：如何高效处理海量数据包并提升回答准确性？**\n  - **难点**：原始数据包体积巨大，直接输入 LLM 会导致上下文溢出和高昂的计算成本，且噪声数据会干扰推理。\n  - **解决方案**：通过“技能（Skills）”机制指导代理如何定位捕获文件并选择相关视图。工具应用预定义的协议过滤器，显著减少输入数据量（此前研究显示可减少约 58-64% 的提示长度），使模型专注于基于精简后的相关视图进行推理，从而提高效率和质量。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：系统为本地部署（On-premises），包含一个聊天接口、代理编排器、本地托管的 LLM 以及基于 MCP 的工具集。工具集封装了 Wireshark 的显示过滤器功能。代码和评估问题已公开。\n- **评估结果**：在针对 Nmap 扫描捕获数据的五个自然语言问题评估中：\n  - 模型在所有情况下都选择了预期的协议视图。\n  - 最终答案中，3 个完全正确，1 个部分正确，1 个错误。\n  - 错误分析表明，错误源于模型的推理逻辑而非过滤器选择或数据检索错误。\n- **与相关工作对比**：相较于 TACO 等直接回答问题的 Copilot，本系统不追求黑盒式的直接答案，而是强调“基于证据的回答”。通过强制使用静态过滤器和独立日志记录，解决了现有工作中缺乏透明度和可验证性的问题，更适合对安全性要求极高的 SOC 环境。\n\n#### 总结\n本文提出了一种用于网络数据包分析的代理式 LLM 系统，旨在解决 SOC 中人工分析效率低下及现有 AI 工具缺乏可审计性的问题。通过引入模型上下文协议（MCP）和静态过滤器机制，系统实现了自然语言查询到可验证数据包证据的转化。实验表明，该方法能准确选择相关视图，尽管推理能力仍有提升空间，但其架构设计为网络安全领域的可信 AI 辅助分析提供了重要参考，特别是在确保操作可追溯和数据安全方面具有显著优势。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Interpreting packet captures is critical for network security and incident investigation but involves manual selection of protocol views and field inspection. This process is impractical to scale with growing alert volumes, especially in Security Operations Centers (SOCs) facing a shortage of skilled analysts.\n- **Why Existing Work Falls Short**: Current LLM-based assistants (e.g., TACO) often allow models to generate filters or access raw data directly. This approach is expensive, unreliable due to context window limits, and lacks auditability. Operators cannot easily verify the evidence behind the model's conclusions, raising security and trust concerns.\n\n## Core Contributions\n- **Proposed an On-premises Agentic Pipeline**: A system that translates natural-language analysis intents into answers grounded in auditable packet-level evidence using a locally hosted LLM and Model Context Protocol (MCP) tools.\n- **Challenge 1: Ensuring Security and Auditability of Model Actions**\n  - **Difficulty**: Allowing LLMs to generate filters or access raw bytes risks errors and data leakage, with no clear trail linking textual outputs to actual data operations.\n  - **Solution**: The system decouples capability from procedure. The LLM invokes predefined, protocol-specific static Wireshark display filters via MCP tools, preventing it from generating filters or seeing raw bytes. The server independently logs every tool invocation, ensuring the evidence is verifiable regardless of the model's text output.\n- **Challenge 2: Efficiently Handling Large Packet Data**\n  - **Difficulty**: Raw packet captures are too large for LLM context windows, leading to high costs and noise-induced reasoning errors.\n  - **Solution**: The agent uses \"skills\" to locate captures and select relevant views. By applying fixed filters, the system significantly reduces prompt length (by ~58-64% as per preliminary studies), allowing the model to reason over concise, relevant data subsets.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: The system is deployed on-premises with a chat interface, an agent orchestrator, a local LLM, and MCP tools wrapping Wireshark filters. Code and evaluation datasets are publicly available.\n- **Evaluation Results**: Tested on five questions regarding an Nmap scan capture:\n  - The model selected the correct protocol views in 100% of cases.\n  - Answers were 3 fully correct, 1 partially correct, and 1 incorrect.\n  - Errors were attributed to reasoning flaws rather than incorrect filtering or data retrieval.\n- **Comparison with Related Work**: Unlike black-box copilots like TACO, this system prioritizes verifiability. It restricts model access to static filters and maintains independent logs, addressing the lack of transparency and auditability in existing solutions, making it more suitable for high-security SOC environments.\n\n## 4. Conclusion\nThis paper presents an agentic LLM system for network packet analysis that addresses the scalability issues of manual analysis and the auditability gaps in current AI tools. By leveraging MCP and static filters, it transforms natural language queries into verifiable evidence-based answers. While reasoning accuracy has room for improvement, the architecture successfully demonstrates a secure, transparent, and efficient approach to AI-assisted network security analysis.",
-      "render_excerpt": "机构: University of Granada<br>本文提出了一种用于网络数据包分析的代理式 LLM 系统，旨在解决 SOC 中人工分析效率低下及现有 AI 工具缺乏可审计性的问题。通过引入模型上下文协议（MCP）和静态过滤器机制，系统实现了自然语言查询到可验证数据包证据的转化。实验表明，该方法能准确选择相关视图，尽管推理能力仍有提升空间，但其架构设计为网络安全领域的可信 AI 辅助分析提供了重要参考，特别是在确保操作可追溯和数据安全方面具有显著优势。",
-      "render_excerpt_en": "Institution: University of Granada<br>## 1. What the Paper Does - **Background**: Interpreting packet captures is critical for network security and incident investigation but involves manual selection of protocol views and field inspection. This process is impractical to scale with growing alert volumes, especially in Security Operations Centers (SOCs) facing a shortage of skilled analysts.",
-      "source_discovery": {
-        "source": "arxiv",
-        "query": "Agent",
-        "captured_at": "2026-12-15T13:03:38Z"
-      },
-      "source_summary": {
-        "provider": "dashscope-compatible",
-        "model": "qwen3.6-plus",
-        "captured_at": "2026-12-15"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "paper_id": "2612.24687",
-      "date": "2026-12-15",
-      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
-      "authors": [
-        "Zijing Zhang",
-        "Xufang Luo",
-        "Zhiyuan He",
-        "Dongsheng Li",
-        "Yuqing Yang"
-      ],
-      "abstract": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared policy over a fixed pool of structurally diverse orchestrations through independent per-orchestration GRPO groups. We further observe that the training value of an orchestration drifts as the policy's capability grows, so early winners may cap the long-run ceiling or even collapse, while complex orchestrations only pay off once the policy can exploit them. We further propose D-MORL, which uses Discounted-UCB (D-UCB) to efficiently select a subset of orchestrations. D-MORL reallocates rollout budget toward currently valuable orchestrations while keeping temporarily degraded or initially disadvantaged orchestrations recoverable through exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with notable gains on OOD multi-hop sets (+7.8 on Bamboogle, +5.7 on MuSiQue). It also achieves consistent improvements on ALFWorld and WebShop, demonstrating strong task generalizability and robust orchestration adaptability across model sizes and domains.",
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.24687v1",
-        "pdf": "https://arxiv.org/pdf/2612.24687v1",
-        "github": "https://github.com/zzjweb/AgentMORL",
-        "blog": null
-      },
-      "institution": "Peking University, Microsoft Research Asia",
-      "category_key": "agent",
-      "category_alias": "Agent",
-      "category_display": {
-        "zh": "Agent",
-        "en": "Agent"
-      },
-      "summary_cn": "## 文章做了什么\n- **背景**：基于强化学习（RL）训练大语言模型（LLM）智能体进行工具使用已成为主流范式。然而，现有工作通常在整个 RL 训练过程中固定使用单一的结构化流程（Orchestration），如 ReAct。\n- **已有工作的局限**：这种“编排单一文化”（Orchestration Monoculture）忽视了不同编排方式所蕴含的归纳偏置差异。不同的编排策略在问题分解和工具调用上具有互补优势，固定单一策略限制了智能体从多样化推理策略中联合学习的能力，从而制约了跨任务的泛化性能。\n\n## 文章的核心贡献点\n- **提出了多编排强化学习（MORL）**：一种通过独立的每编排 GRPO 组，在结构多样化的编排池上联合训练共享策略的方法。\n- **挑战1：单一编排导致的泛化瓶颈与归纳偏置局限**。难点在于不同任务类型需要不同的推理 scaffold（如多跳问题需分解，单跳需回忆），单一固定策略无法兼顾。**解决方法**：MORL 维护一个多样化的编排池，让共享策略同时从多种结构化推理路径中学习，利用不同编排的互补优势提升整体泛化能力。\n- **挑战2：编排的训练价值随策略能力提升而发生漂移**。难点在于早期表现好的简单编排可能限制长期上限甚至导致崩溃，而复杂编排仅在策略具备一定能力后才显现价值，静态分配资源效率低。**解决方法**：提出 D-MORL，引入折扣置信上限（D-UCB）算法动态选择编排子集。它将 rollout 预算重新分配给当前高价值的编排，同时通过探索机制保留暂时退化或初期劣势但潜在高价值的编排，实现自适应的资源调度。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验设置**：在七个搜索问答（Search QA）基准测试以及 ALFWorld 和 WebShop 环境中进行评估。\n- **主要结果**：\n    - 在 Search QA 基准上，MORL 平均比 rollout 匹配的单一编排基线高出 5.3 个 EM（Exact Match）点数。\n    - 在分布外（OOD）多跳数据集上增益显著：Bamboogle 提升 +7.8，MuSiQue 提升 +5.7。\n    - 在 ALFWorld 和 WebShop 上也取得了一致的性能提升。\n- **对比优势**：相比静态选择或离线搜索编排的传统方法，MORL 展示了更强的任务泛化性和对不同模型尺寸及领域的鲁棒适应性。D-MORL 进一步证明了动态资源分配在处理编排价值漂移时的有效性。\n\n#### 总结\n本文指出了 LLM 智能体训练中“编排单一文化”的问题，提出了 MORL 框架，通过多编排联合训练打破单一策略局限。针对训练过程中编排价值动态变化的挑战，进一步提出了基于 D-UCB 的 D-MORL 算法，实现了高效的动态资源分配。实验表明，该方法在多个复杂推理和交互任务基准上均显著优于现有的单一编排基线，提升了智能体的泛化能力和鲁棒性。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Reinforcement Learning (RL) has become the dominant paradigm for training LLM-based agents for tool-use tasks. However, most existing works fix a single orchestration structure (e.g., ReAct) throughout the entire RL training process.\n- **Limitations of Existing Work**: This \"orchestration monoculture\" ignores the distinct inductive biases encoded by different orchestrations. Since different strategies offer complementary strengths for different task types (e.g., decomposition vs. verification), fixing a single strategy prevents agents from learning from diverse reasoning paths, thereby limiting cross-task generalization.\n\n## Core Contributions\n- **Proposed Multi-Orchestration Reinforcement Learning (MORL)**: A framework that jointly trains a shared policy over a fixed pool of structurally diverse orchestrations using independent per-orchestration GRPO groups.\n- **Challenge 1: Generalization bottleneck due to single-orchestration bias**. It is difficult because different tasks require different reasoning scaffolds (e.g., multi-hop questions need decomposition, while single-hop needs recall), and a single fixed strategy cannot accommodate all. **Solution**: MORL maintains a diverse pool of orchestrations, allowing the shared policy to learn from complementary reasoning strategies simultaneously, thus enhancing overall generalization.\n- **Challenge 2: Drifting training value of orchestrations as policy capability grows**. It is challenging because early-winning simple orchestrations may cap long-term performance or collapse, while complex orchestrations only yield benefits once the policy is capable enough. Static resource allocation is inefficient. **Solution**: Proposed D-MORL, which uses Discounted-UCB (D-UCB) to dynamically select a subset of orchestrations. It reallocates rollout budgets to currently valuable orchestrations while keeping temporarily degraded or initially disadvantaged ones recoverable through exploration.\n\n## Implementation and Evaluation\n- **Experimental Setup**: Evaluated on seven Search QA benchmarks, as well as ALFWorld and WebShop environments.\n- **Key Results**:\n    - On Search QA benchmarks, MORL outperforms the rollout-matched single-orchestration baseline by an average of 5.3 EM points.\n    - Significant gains on Out-of-Distribution (OOD) multi-hop datasets: +7.8 on Bamboogle and +5.7 on MuSiQue.\n    - Consistent improvements observed on ALFWorld and WebShop.\n- **Comparison**: Compared to traditional methods that statically select or offline search for orchestrations, MORL demonstrates superior task generalizability and robust adaptability across different model sizes and domains. D-MORL further validates the effectiveness of dynamic resource allocation in handling drifting orchestration values.\n\n## 4. Conclusion\nThis paper addresses the \"orchestration monoculture\" issue in LLM agent training by proposing the MORL framework, which breaks the limitations of single-strategy training through multi-orchestration joint learning. To address the challenge of dynamic changes in orchestration value during training, it introduces D-MORL with a D-UCB algorithm for efficient dynamic resource allocation. Experiments show that this method significantly outperforms existing single-orchestration baselines on multiple complex reasoning and interaction benchmarks, improving agent generalization and robustness.",
-      "render_excerpt": "机构: Peking University, Microsoft Research Asia<br>本文指出了 LLM 智能体训练中“编排单一文化”的问题，提出了 MORL 框架，通过多编排联合训练打破单一策略局限。针对训练过程中编排价值动态变化的挑战，进一步提出了基于 D-UCB 的 D-MORL 算法，实现了高效的动态资源分配。实验表明，该方法在多个复杂推理和交互任务基准上均显著优于现有的单一编排基线，提升了智能体的泛化能力和鲁棒性。",
-      "render_excerpt_en": "Institution: Peking University, Microsoft Research Asia<br>## 1. What the Paper Does - **Background**: Reinforcement Learning (RL) has become the dominant paradigm for training LLM-based agents for tool-use tasks. However, most existing works fix a single orchestration structure (e.g., ReAct) throughout the entire RL training process.",
-      "source_discovery": {
-        "source": "arxiv",
-        "query": "Agent",
-        "captured_at": "2026-12-15T15:35:16Z"
-      },
-      "source_summary": {
-        "provider": "dashscope-compatible",
-        "model": "qwen3.6-plus",
-        "captured_at": "2026-12-15"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "paper_id": "2612.24280",
-      "date": "2026-12-15",
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "authors": [
-        "Enhao Huang",
-        "Nanjun Zhou",
-        "Yiming Li",
-        "Mengze Hong",
-        "Benying Tan",
-        "Zhan Qin",
-        "Kui Ren"
-      ],
-      "abstract": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a hidden fact raises it. Existing remedies decide what to say from the sender's side, without seeing who holds what. We introduce a back-channel that makes holdings visible, so that each fact reaches the decision once: agents broadcast 8-byte fingerprints of their facts and relay only what some recipient lacks. It needs no training and plugs into any protocol, textual or latent. Across four models, it raises accuracy from 30.0% to 93.8% with Gemma, above all ten baselines, and from 20.7% to 96.6% with Qwen3.6-Plus, using fewer tokens; with 17 Gemma agents, it stays above 91% while the default falls to 10.2%. The trap and the remedy carry over to orchestrator-worker systems, latent communication and real web documents. Code and data are available at https://github.com/EonHao/AgentEcho.",
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.24280v1",
-        "pdf": "https://arxiv.org/pdf/2612.24280v1",
-        "github": "https://github.com/EonHao/AgentEcho",
-        "blog": null
-      },
-      "institution": "The State Key Laboratory of Blockchain and Data Security, Zhejiang University",
-      "category_key": "agent",
-      "category_alias": "Agent",
-      "category_display": {
-        "zh": "Agent",
-        "en": "Agent"
-      },
-      "summary_cn": "## 文章做了什么\n- **背景**：随着LLM多智能体系统在软件开发、网络搜索等复杂任务中的应用日益广泛，关键知识往往分散在不同智能体中。多智能体决策本质上是一个从多个来源发现真相的过程。\n- **已有工作为什么解决不了**：现有的多智能体系统存在“隐藏剖面陷阱”（Hidden-profile trap）。当支持正确答案的事实分散在各个智能体中，而所有智能体共享的事实却指向错误答案时，系统会倾向于跟随共享事实。更糟糕的是，增加智能体数量会加剧这一现象，因为每个新增的智能体都会重复一遍共享事实，导致共享事实在决策中的权重被人为放大（即“回声”效应），而独特的隐藏事实被淹没。现有补救措施仅从发送方角度决定说什么，无法感知接收方已持有的信息，因此无法消除这种冗余和偏差。\n\n## 文章的核心贡献点\n- **提出了一个无需训练的“反向通道”（Back-channel）机制**，通过使智能体的知识持有情况可见，确保每个事实在决策中只被计算一次。\n- **挑战1：共享事实的“回声”效应导致权重失衡**。难点在于随着智能体数量增加，共享事实被重复N次，而隐藏事实仅出现1次，导致模型过度关注共享但可能错误的信息。该方法通过让智能体广播其持有事实的8字节指纹，并仅中继接收方缺失的信息，从而消除了共享事实的重复，使隐藏事实得以凸显。\n- **挑战2：现有方法缺乏对全局知识分布的感知**。难点在于传统通信协议中，发送方不知道接收方已知什么，导致无效通信和信息冗余。该方法引入轻量级的指纹广播机制，在不增加大量Token消耗的前提下，实现了智能体间知识持有效状态的同步，使得通信内容精准指向“未知”信息。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**该机制无需额外训练，可插件式地接入任何文本或潜在空间通信协议。智能体通过广播8字节指纹来标识所持事实，仅转发其他智能体缺失的内容。\n- **Evaluation结果**：在四个不同模型上进行了测试。使用Gemma模型时，准确率从30.0%提升至93.8%；使用Qwen3.6-Plus时，准确率从20.7%提升至96.6%，且Token用量更少。在17个Gemma智能体的大规模设置下，该方法保持91%以上的准确率，而默认方法跌至10.2%。\n- **对比**：该方法优于所有十个基线模型。实验还验证了该陷阱及解决方案在编排者-工作者（orchestrator-worker）系统、潜在通信以及真实网页文档场景中的有效性。\n\n#### 总结\n本文揭示了LLM多智能体系统中因“回声”效应导致的隐藏剖面陷阱，即共享事实的重复放大掩盖了关键的分散知识。通过引入基于指纹广播的反向通道机制，作者成功解决了这一依赖性问题，显著提升了多智能体系统的决策准确性和效率，为构建更可靠的多智能体协作系统提供了简单有效的解决方案。",
-      "summary_en": "## 1. What the Paper Did\n- **Background**: As LLM multi-agent systems are increasingly applied to complex tasks like software development and web search, critical knowledge is often distributed across different agents. Multi-agent decision-making is essentially a truth discovery process from multiple sources.\n- **Why Existing Work Fails**: Current multi-agent systems suffer from the \"hidden-profile trap.\" When facts supporting the correct answer are distributed among agents while shared facts point to a wrong answer, the system follows the shared facts. Adding more agents worsens this because each new agent repeats the shared facts, artificially inflating their weight (the \"echo\" effect) while drowning out unique hidden facts. Existing remedies decide what to say from the sender's perspective without knowing what the receiver already holds, failing to eliminate this redundancy and bias.\n\n## Core Contributions\n- **Proposed a training-free \"Back-channel\" mechanism** that makes agents' knowledge holdings visible, ensuring each fact is counted only once in the decision.\n- **Challenge 1: Weight imbalance due to the \"echo\" effect of shared facts**. The difficulty lies in the fact that as the number of agents increases, shared facts are repeated N times while hidden facts appear only once, causing the model to over-focus on shared but potentially incorrect information. The method addresses this by having agents broadcast 8-byte fingerprints of their facts and relay only what recipients lack, eliminating repetition of shared facts and highlighting hidden ones.\n- **Challenge 2: Lack of global knowledge distribution awareness in existing methods**. The difficulty is that in traditional communication protocols, senders do not know what receivers already know, leading to inefficient communication and redundancy. This method introduces a lightweight fingerprint broadcasting mechanism to synchronize knowledge holding states with minimal token overhead, ensuring communication precisely targets \"unknown\" information.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: The mechanism requires no additional training and can be plugged into any textual or latent communication protocol. Agents broadcast 8-byte fingerprints to identify held facts and only forward content missing from other agents.\n- **Evaluation Results**: Tested across four models. With Gemma, accuracy improved from 30.0% to 93.8%; with Qwen3.6-Plus, it rose from 20.7% to 96.6%, using fewer tokens. In a large-scale setup with 17 Gemma agents, the method maintained over 91% accuracy, whereas the default method dropped to 10.2%.\n- **Comparison**: The method outperformed all ten baselines. Experiments also validated the effectiveness of the trap identification and the solution in orchestrator-worker systems, latent communication, and real-world web document scenarios.\n\n#### Summary\nThis paper reveals the hidden-profile trap in LLM multi-agent systems caused by the \"echo\" effect, where the repetition of shared facts masks critical distributed knowledge. By introducing a back-channel mechanism based on fingerprint broadcasting, the authors successfully addressed this dependency issue, significantly improving the decision-making accuracy and efficiency of multi-agent systems, providing a simple yet effective solution for building more reliable multi-agent collaborations.",
-      "render_excerpt": "机构: The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>本文揭示了LLM多智能体系统中因“回声”效应导致的隐藏剖面陷阱，即共享事实的重复放大掩盖了关键的分散知识。通过引入基于指纹广播的反向通道机制，作者成功解决了这一依赖性问题，显著提升了多智能体系统的决策准确性和效率，为构建更可靠的多智能体协作系统提供了简单有效的解决方案。",
-      "render_excerpt_en": "Institution: The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>This paper reveals the hidden-profile trap in LLM multi-agent systems caused by the \"echo\" effect, where the repetition of shared facts masks critical distributed knowledge. By introducing a back-channel mechanism based on fingerprint broadcasting, the authors successfully addressed this dependency issue, significantly improving the decision-making accuracy and efficiency of multi-agent systems, providing a simple yet effective solution for building more reliable multi-agent collaborations.",
-      "source_discovery": {
-        "source": "arxiv",
-        "query": "Agent",
-        "captured_at": "2026-12-15T11:35:58Z"
-      },
-      "source_summary": {
-        "provider": "dashscope-compatible",
-        "model": "qwen3.6-plus",
-        "captured_at": "2026-12-15"
+        "captured_at": "2026-12-16"
       },
       "provenance": {
         "institution": "dashscope|pdf-first-page-hint",

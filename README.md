@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.16_04:31-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.17_07:31-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月16日 04:31</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月17日 07:31</sub></summary>
 <br>
 
-- Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis 
-- How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents 
-- From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM 
-- Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL 
-- More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows 
+- ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning 
+- MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning 
+- CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents 
+- BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI 
+- Agent-Driven Optimization for Semantic Query Plans 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-16</span> | **ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning**<br><sub>机构: UNC Chapel Hill, The University of Texas at Austin<br>ReValue 创新性地将人类社会的预测市场机制引入多智能体LLM推理中，有效解决了传统投票和讨论方法在处理高难度问题时的痛点。通过经济激励模型，它不仅成功挖掘了被多数投票忽略的正确少数派答案，还显著抑制了多智能体讨论中的盲目从众现象。实验结果表明，该方法在多个复杂基准测试上均取得了显著的性能提升，为提升LLM多智能体系统的推理鲁棒性和准确性提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.26870v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.26870.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/dinobby/ReValue)</div> |
+| <span style='display: inline-block; width: 42px;'>12-16</span> | **MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**<br><sub>机构: University of Washington, Allen Institute for AI, Carnegie Mellon University<br>MolmoWeb2 填补了开源视觉网页代理领域的空白，通过提供完全透明的训练食谱和多尺度模型，证明了在实时网页上进行强化学习是提升代理性能的关键。其异步 RL 训练方法不仅效率高，还有效解决了 SFT 模型的重复和推理不足问题，使开源模型在性能上足以媲美最先进的闭源系统，同时保持了在消费级硬件上的可部署性和强大的安全性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.27067v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.27067.md)  |
+| <span style='display: inline-block; width: 42px;'>12-16</span> | **CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents**<br><sub>机构: Politecnico di Torino, Huawei Technologies France<br>CyberMaze 填补了 LLM 渗透测试代理评估中的空白，通过自动化构建可控的多主机 CTF 场景，提供了对代理探索、利用和规划能力的深入洞察。研究表明，随着网络规模和复杂性的增加，代理的性能显著下降，且孤立测试的成功率具有误导性。该框架为开发更健壮、可靠的自主安全代理提供了重要的实验基础和评估工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.27096v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.27096.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/SmartData-Polito/Cybermaze)</div> |
+| <span style='display: inline-block; width: 42px;'>12-16</span> | **BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI**<br><sub>机构: University of Pittsburgh, Amazon, UTHealth Houston, The University of Texas MD Anderson Cancer Center, University of Alabama at Birmingham, University of Michigan, University of California, San Diego, ETH Zurich<br>本文指出了现有脑部 MRI AI 基准在纵向跟踪、正常分诊和报告生成方面的不足，提出了 BrainTRACE v2 基准和 BrainReader 代理框架。研究证明，单纯的 3D 数据访问和通用代码能力不足以解决复杂的临床阅读任务，而引入领域专用的工具和技能（BrainReader）能显著提升模型性能，使开源模型在临床脑部 MRI 解读任务上超越闭源前沿模型。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.27086v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.27086.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](lanqz7766.github.io/BrainTRACE-v2)</div> |
+| <span style='display: inline-block; width: 42px;'>12-16</span> | **Agent-Driven Optimization for Semantic Query Plans**<br><sub>机构: MIT<br>本文针对语义查询计划优化中存在的搜索空间大、算子交互复杂及现有优化器效率低下的问题，提出了 RAPTOR。该框架通过代理驱动的方式，充分利用 LLM 的推理能力进行多潜在重写的快速搜索，并引入细粒度指标处理算子交互。实验表明，RAPTOR 在计划质量和搜索效率上均显著优于当前最先进的方法 MOAR，实现了更低成本和延迟下的高质量查询计划生成。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.26961v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.26961.md)  |
 | <span style='display: inline-block; width: 42px;'>12-15</span> | **Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis**<br><sub>机构: SINTEF, Østfold University of Applied Sciences<br>本文揭示了在构建代理式软件工程系统时，“代理 harness”中分析工作分配的重要性。研究发现，对于大多数本地模型，提供结构化分析工具比让模型自行编写代码分析原始数据更有效；而对于顶尖托管模型，代码执行沙箱能发挥其强大推理能力。因此，在基准测试和系统构建中，必须将 harness 设计作为核心变量进行评估，而非仅关注模型本身。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24182v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24182.md)  |
 | <span style='display: inline-block; width: 42px;'>12-15</span> | **How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents**<br><sub>机构: Meiji University<br>本文强调了在研究自主LLM智能体合作时，必须整合基础设施资源约束（特别是通信延迟差异）与合作机制两个原本分离的研究方向。研究发现通信资源的 disparities 会阻碍协调，低延迟优势可能转化为剥削工具。这为未来设计鲁棒的多智能体系统提供了新视角，即需在算法设计中考虑物理世界的资源不平等。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24761v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24761.md)  |
 | <span style='display: inline-block; width: 42px;'>12-15</span> | **From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM**<br><sub>机构: University of Granada<br>本文提出了一种用于网络数据包分析的代理式 LLM 系统，旨在解决 SOC 中人工分析效率低下及现有 AI 工具缺乏可审计性的问题。通过引入模型上下文协议（MCP）和静态过滤器机制，系统实现了自然语言查询到可验证数据包证据的转化。实验表明，该方法能准确选择相关视图，尽管推理能力仍有提升空间，但其架构设计为网络安全领域的可信 AI 辅助分析提供了重要参考，特别是在确保操作可追溯和数据安全方面具有显著优势。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.24427v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.24427.md)  |
