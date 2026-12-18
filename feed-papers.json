@@ -1,96 +1,42 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-17T07:31:31.332702+00:00",
-  "run_date": "2026-12-16",
+  "generated_at": "2026-12-18T06:54:55.936764+00:00",
+  "run_date": "2026-12-17",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.26870",
-      "date": "2026-12-16",
-      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+      "id": "arxiv:2612.29325",
+      "date": "2026-12-17",
+      "title": "Negotiation-Based Attacks on Language Model Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Justin Chih-Yao Chen",
-        "Zaid Khan",
-        "Joykirat Singh",
-        "Runchu Tian",
-        "Hyunji Lee",
-        "Elias Stengel-Eskin",
-        "Mohit Bansal"
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein",
+        "Eugene Bagdasarian",
+        "Adrià Gascón"
       ],
-      "institution": "UNC Chapel Hill, The University of Texas at Austin",
+      "institution": "University of Maryland",
       "summary": {
-        "zh": "ReValue 创新性地将人类社会的预测市场机制引入多智能体LLM推理中，有效解决了传统投票和讨论方法在处理高难度问题时的痛点。通过经济激励模型，它不仅成功挖掘了被多数投票忽略的正确少数派答案，还显著抑制了多智能体讨论中的盲目从众现象。实验结果表明，该方法在多个复杂基准测试上均取得了显著的性能提升，为提升LLM多智能体系统的推理鲁棒性和准确性提供了新的范式。",
-        "en": "ReValue innovatively applies human prediction market mechanisms to multi-agent LLM reasoning, effectively addressing the pitfalls of traditional voting and discussion methods on complex tasks. By leveraging economic..."
+        "zh": "本文揭示了 LLM 代理在多轮交互中面临的新颖隐私威胁：服务代理可以通过“基于谈判的攻击”策略，在完成任务的同时窃取不必要的私人信息。作者提出了 CI-Challenge 基准测试，形式化了这一混合动机博弈，并通过实验证明，延长对话轮次和使用复杂的谈判策略（如先捆绑后让步再回溯）能显著提高攻击成功率。这项工作强调了在代理到代理（A2A）协议设计中考虑上下文完整性和多轮交互安全的重要性。",
+        "en": "- **Background**: As LLM agents increasingly act on behalf of users, interactions between user agents and service agents occur over multi-turn conversations. Whether sharing information is appropriate depends on the..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.26870v1",
-        "pdf": "https://arxiv.org/pdf/2612.26870v1",
-        "github": "https://github.com/dinobby/ReValue"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.26870.md",
-        "summary_en_path": "summary_en/2026-12/2612.26870.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.26870.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.26870.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.27067",
-      "date": "2026-12-16",
-      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Peter Sushko",
-        "Guang Yang",
-        "Mingqian Zheng",
-        "Shakti Senthil",
-        "Zixian Ma",
-        "Harsh Trivedi",
-        "Taylor Blanton",
-        "Taira Anderson",
-        "Ranjay Krishna",
-        "Noah A. Smith",
-        "Ashish Sabharwal",
-        "Pradeep Dasigi"
-      ],
-      "institution": "University of Washington, Allen Institute for AI, Carnegie Mellon University",
-      "summary": {
-        "zh": "MolmoWeb2 填补了开源视觉网页代理领域的空白，通过提供完全透明的训练食谱和多尺度模型，证明了在实时网页上进行强化学习是提升代理性能的关键。其异步 RL 训练方法不仅效率高，还有效解决了 SFT 模型的重复和推理不足问题，使开源模型在性能上足以媲美最先进的闭源系统，同时保持了在消费级硬件上的可部署性和强大的安全性。",
-        "en": "- **Background**: Language model-based agents are crucial for automating digital workflows, particularly web agents that operate browsers to perform complex tasks. Currently, the strongest agents are proprietary and..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.27067v1",
-        "pdf": "https://arxiv.org/pdf/2612.27067v1",
+        "abs": "http://arxiv.org/abs/2612.29325v1",
+        "pdf": "https://arxiv.org/pdf/2612.29325v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.27067.md",
-        "summary_en_path": "summary_en/2026-12/2612.27067.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.27067.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.27067.md"
+        "summary_zh_path": "summary/2026-12/2612.29325.md",
+        "summary_en_path": "summary_en/2026-12/2612.29325.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29325.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29325.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -107,136 +53,182 @@
       }
     },
     {
-      "id": "arxiv:2612.27096",
-      "date": "2026-12-16",
-      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "id": "arxiv:2612.29384",
+      "date": "2026-12-17",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Giovanni Dettori",
-        "Matteo Boffa",
-        "Danilo Giordano",
-        "Marco Mellia",
-        "Than Bui Minh",
-        "Dario Rossi"
+        "Xin Xu",
+        "Yuxiang Liu",
+        "Yang Liu",
+        "Jiayu Lu"
       ],
-      "institution": "Politecnico di Torino, Huawei Technologies France",
+      "institution": "Carnegie Mellon University, San Francisco State University",
       "summary": {
-        "zh": "CyberMaze 填补了 LLM 渗透测试代理评估中的空白，通过自动化构建可控的多主机 CTF 场景，提供了对代理探索、利用和规划能力的深入洞察。研究表明，随着网络规模和复杂性的增加，代理的性能显著下降，且孤立测试的成功率具有误导性。该框架为开发更健壮、可靠的自主安全代理提供了重要的实验基础和评估工具。",
-        "en": "CyberMaze fills a gap in the evaluation of LLM penetration testing agents by automatically constructing controlled multi-host CTF scenarios, providing deep insights into agents' exploration, exploitation, and planning..."
+        "zh": "本文揭示了 LLM 智能体框架中因上下文压缩策略不当而引发的“自诱导活锁”问题。通过引入确定性脚本隔离框架缺陷，作者证明了即使模型完美，框架逻辑仍可导致无限循环。提出的基于进展检测的监控器能有效识别并终止活锁，显著降低计算资源浪费。研究还指出，随着智能体应用增多，此类框架层面的活性问题日益凸显，亟需在系统设计阶段予以重视。",
+        "en": "- **Background**: LLM agents executing complex tasks (e.g., coding) use harnesses that manage limited context windows via compaction, replacing older messages with summaries. - **Why Existing Work Falls Short**: Current..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.27096v1",
-        "pdf": "https://arxiv.org/pdf/2612.27096v1",
-        "github": "https://github.com/SmartData-Polito/Cybermaze"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.27096.md",
-        "summary_en_path": "summary_en/2026-12/2612.27096.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.27096.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.27096.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.27086",
-      "date": "2026-12-16",
-      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Qizhen Lan",
-        "Hang Zhang",
-        "Xiangchen Guan",
-        "Jingwei Duan",
-        "Yao Zhao",
-        "Mengchen Fan",
-        "Ruiqi Chen",
-        "Shuheng Cao",
-        "Xi Xiao",
-        "Liang He",
-        "Yanshan Wang",
-        "Xiaoqian Jiang"
-      ],
-      "institution": "University of Pittsburgh, Amazon, UTHealth Houston, The University of Texas MD Anderson Cancer Center, University of Alabama at Birmingham, University of Michigan, University of California, San Diego, ETH Zurich",
-      "summary": {
-        "zh": "本文指出了现有脑部 MRI AI 基准在纵向跟踪、正常分诊和报告生成方面的不足，提出了 BrainTRACE v2 基准和 BrainReader 代理框架。研究证明，单纯的 3D 数据访问和通用代码能力不足以解决复杂的临床阅读任务，而引入领域专用的工具和技能（BrainReader）能显著提升模型性能，使开源模型在临床脑部 MRI 解读任务上超越闭源前沿模型。",
-        "en": "This paper identifies deficiencies in existing brain MRI AI benchmarks regarding longitudinal tracking, normal triage, and report generation. It proposes the BrainTRACE v2 benchmark and the BrainReader agent framework...."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.27086v1",
-        "pdf": "https://arxiv.org/pdf/2612.27086v1",
-        "github": "lanqz7766.github.io/BrainTRACE-v2"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.27086.md",
-        "summary_en_path": "summary_en/2026-12/2612.27086.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.27086.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.27086.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.26961",
-      "date": "2026-12-16",
-      "title": "Agent-Driven Optimization for Semantic Query Plans",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Joy Ren",
-        "Matthew Russo",
-        "Michael Cafarella",
-        "Tim Kraska",
-        "Samuel Madden"
-      ],
-      "institution": "MIT",
-      "summary": {
-        "zh": "本文针对语义查询计划优化中存在的搜索空间大、算子交互复杂及现有优化器效率低下的问题，提出了 RAPTOR。该框架通过代理驱动的方式，充分利用 LLM 的推理能力进行多潜在重写的快速搜索，并引入细粒度指标处理算子交互。实验表明，RAPTOR 在计划质量和搜索效率上均显著优于当前最先进的方法 MOAR，实现了更低成本和延迟下的高质量查询计划生成。",
-        "en": "This paper addresses the challenges of large search spaces, complex operator interactions, and inefficiency in existing semantic query plan optimizers by proposing RAPTOR. By leveraging an agent-driven approach and LLM..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.26961v1",
-        "pdf": "https://arxiv.org/pdf/2612.26961v1",
+        "abs": "http://arxiv.org/abs/2612.29384v1",
+        "pdf": "https://arxiv.org/pdf/2612.29384v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.26961.md",
-        "summary_en_path": "summary_en/2026-12/2612.26961.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.26961.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.26961.md"
+        "summary_zh_path": "summary/2026-12/2612.29384.md",
+        "summary_en_path": "summary_en/2026-12/2612.29384.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29384.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29384.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.29081",
+      "date": "2026-12-17",
+      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Hao Zhou",
+        "Yan Xin",
+        "Mandar Kulkarni",
+        "William Xia",
+        "Eyong Kim",
+        "Jianzhong",
+        "Zhang"
+      ],
+      "institution": "Samsung Research America; Samsung Electronics",
+      "summary": {
+        "zh": "本文提出了一种从“相关性”转向“决策价值”的记忆选择范式。通过引入轨迹 grounded 的 VAM 估计器和 VRA 可靠性评估，解决了在无额外训练开销下准确评估记忆对下游任务贡献的难题。实验证明该方法在多类 Agent 任务中均能实现高效且可靠的记忆选择，具有良好的实用价值和泛化潜力。",
+        "en": "- **Background**: LLM agents accumulate vast amounts of memory over time. The core challenge is defining \"memory value\" to efficiently select the most useful subset for current tasks from this growing pool."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.29081v1",
+        "pdf": "https://arxiv.org/pdf/2612.29081v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.29081.md",
+        "summary_en_path": "summary_en/2026-12/2612.29081.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29081.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29081.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.28888",
+      "date": "2026-12-17",
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Xuyang Zheng",
+        "Zhonghao Jiang",
+        "Zhongxin Liu",
+        "Tao Jiang",
+        "Jianfeng Chen",
+        "Shuiguang Deng"
+      ],
+      "institution": "Zhejiang University, Ant Group",
+      "summary": {
+        "zh": "本文针对编码代理在动态代码仓库中面临的知识过时和污染问题，提出了 EvoGraph 框架。通过构建进化历史图来追踪技能演变历史并约束其适用范围，EvoGraph 有效解决了知识退化和跨仓库污染两大难题。在多个主流 LLM 和基准测试上的实验结果表明，该方法能显著提升代码任务的解决率，为自动化软件工程中的知识管理提供了新的思路。",
+        "en": "This paper addresses the challenges of knowledge obsolescence and contamination in coding agents operating within evolving code repositories. By proposing EvoGraph, which utilizes an Evolution History Graph to track..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.28888v1",
+        "pdf": "https://arxiv.org/pdf/2612.28888v1",
+        "github": "https://github.com/xuanZH424/EvoGraph"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.28888.md",
+        "summary_en_path": "summary_en/2026-12/2612.28888.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.28888.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.28888.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.29210",
+      "date": "2026-12-17",
+      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Jiawei Wang",
+        "Shenghao Wang",
+        "Zexin Huang",
+        "Peijie Ye",
+        "Chuanqi Wang",
+        "Qiwei Ma",
+        "Quanlin Chen",
+        "Zheqi Lv",
+        "Xueqi Li",
+        "Da Cao",
+        "Tat-Seng Chua"
+      ],
+      "institution": "National University of Singapore",
+      "summary": {
+        "zh": "TriLoupe 通过模拟专家式的渐进式多模态推理和引入基于历史图的自我进化机制，有效解决了现有自动化方法在证据固定和缺乏动态适应能力上的局限。其在新的多模态基准 BIOSCAN-Nova 上的卓越表现，证明了其在大规模昆虫生物多样性 survey 中替代或辅助专家进行高效、准确分类鉴定与新物种发现的潜力。",
+        "en": ""
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.29210v1",
+        "pdf": "https://arxiv.org/pdf/2612.29210v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.29210.md",
+        "summary_en_path": "summary_en/2026-12/2612.29210.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29210.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29210.md"
       },
       "signals": {
         "priority_keyword": "Agent"

@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.17_07:31-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.18_06:54-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月17日 07:31</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月18日 06:54</sub></summary>
 <br>
 
-- ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning 
-- MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning 
-- CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents 
-- BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI 
-- Agent-Driven Optimization for Semantic Query Plans 
+- Negotiation-Based Attacks on Language Model Agents 
+- Self-Induced Livelock in LLM Agent Harnesses 
+- From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents 
+- History-Aware and Scope-Constrained Skill Evolution for Coding Agents 
+- TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-17</span> | **Negotiation-Based Attacks on Language Model Agents**<br><sub>机构: University of Maryland<br>本文揭示了 LLM 代理在多轮交互中面临的新颖隐私威胁：服务代理可以通过“基于谈判的攻击”策略，在完成任务的同时窃取不必要的私人信息。作者提出了 CI-Challenge 基准测试，形式化了这一混合动机博弈，并通过实验证明，延长对话轮次和使用复杂的谈判策略（如先捆绑后让步再回溯）能显著提高攻击成功率。这项工作强调了在代理到代理（A2A）协议设计中考虑上下文完整性和多轮交互安全的重要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29325v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29325.md)  |
+| <span style='display: inline-block; width: 42px;'>12-17</span> | **Self-Induced Livelock in LLM Agent Harnesses**<br><sub>机构: Carnegie Mellon University, San Francisco State University<br>本文揭示了 LLM 智能体框架中因上下文压缩策略不当而引发的“自诱导活锁”问题。通过引入确定性脚本隔离框架缺陷，作者证明了即使模型完美，框架逻辑仍可导致无限循环。提出的基于进展检测的监控器能有效识别并终止活锁，显著降低计算资源浪费。研究还指出，随着智能体应用增多，此类框架层面的活性问题日益凸显，亟需在系统设计阶段予以重视。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29384v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29384.md)  |
+| <span style='display: inline-block; width: 42px;'>12-17</span> | **From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents**<br><sub>机构: Samsung Research America; Samsung Electronics<br>本文提出了一种从“相关性”转向“决策价值”的记忆选择范式。通过引入轨迹 grounded 的 VAM 估计器和 VRA 可靠性评估，解决了在无额外训练开销下准确评估记忆对下游任务贡献的难题。实验证明该方法在多类 Agent 任务中均能实现高效且可靠的记忆选择，具有良好的实用价值和泛化潜力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29081v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29081.md)  |
+| <span style='display: inline-block; width: 42px;'>12-17</span> | **History-Aware and Scope-Constrained Skill Evolution for Coding Agents**<br><sub>机构: Zhejiang University, Ant Group<br>本文针对编码代理在动态代码仓库中面临的知识过时和污染问题，提出了 EvoGraph 框架。通过构建进化历史图来追踪技能演变历史并约束其适用范围，EvoGraph 有效解决了知识退化和跨仓库污染两大难题。在多个主流 LLM 和基准测试上的实验结果表明，该方法能显著提升代码任务的解决率，为自动化软件工程中的知识管理提供了新的思路。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.28888v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.28888.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/xuanZH424/EvoGraph)</div> |
+| <span style='display: inline-block; width: 42px;'>12-17</span> | **TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery**<br><sub>机构: National University of Singapore<br>TriLoupe 通过模拟专家式的渐进式多模态推理和引入基于历史图的自我进化机制，有效解决了现有自动化方法在证据固定和缺乏动态适应能力上的局限。其在新的多模态基准 BIOSCAN-Nova 上的卓越表现，证明了其在大规模昆虫生物多样性 survey 中替代或辅助专家进行高效、准确分类鉴定与新物种发现的潜力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29210v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29210.md)  |
 | <span style='display: inline-block; width: 42px;'>12-16</span> | **ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning**<br><sub>机构: UNC Chapel Hill, The University of Texas at Austin<br>ReValue 创新性地将人类社会的预测市场机制引入多智能体LLM推理中，有效解决了传统投票和讨论方法在处理高难度问题时的痛点。通过经济激励模型，它不仅成功挖掘了被多数投票忽略的正确少数派答案，还显著抑制了多智能体讨论中的盲目从众现象。实验结果表明，该方法在多个复杂基准测试上均取得了显著的性能提升，为提升LLM多智能体系统的推理鲁棒性和准确性提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.26870v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.26870.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/dinobby/ReValue)</div> |
 | <span style='display: inline-block; width: 42px;'>12-16</span> | **MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**<br><sub>机构: University of Washington, Allen Institute for AI, Carnegie Mellon University<br>MolmoWeb2 填补了开源视觉网页代理领域的空白，通过提供完全透明的训练食谱和多尺度模型，证明了在实时网页上进行强化学习是提升代理性能的关键。其异步 RL 训练方法不仅效率高，还有效解决了 SFT 模型的重复和推理不足问题，使开源模型在性能上足以媲美最先进的闭源系统，同时保持了在消费级硬件上的可部署性和强大的安全性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.27067v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.27067.md)  |
 | <span style='display: inline-block; width: 42px;'>12-16</span> | **CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents**<br><sub>机构: Politecnico di Torino, Huawei Technologies France<br>CyberMaze 填补了 LLM 渗透测试代理评估中的空白，通过自动化构建可控的多主机 CTF 场景，提供了对代理探索、利用和规划能力的深入洞察。研究表明，随着网络规模和复杂性的增加，代理的性能显著下降，且孤立测试的成功率具有误导性。该框架为开发更健壮、可靠的自主安全代理提供了重要的实验基础和评估工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.27096v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.27096.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/SmartData-Polito/Cybermaze)</div> |
