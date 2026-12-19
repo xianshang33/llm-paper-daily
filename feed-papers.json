@@ -1,42 +1,44 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-18T06:54:55.936764+00:00",
-  "run_date": "2026-12-17",
+  "generated_at": "2026-12-19T06:40:00.150110+00:00",
+  "run_date": "2026-12-12",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.29325",
-      "date": "2026-12-17",
-      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "id": "arxiv:2612.20062",
+      "date": "2026-12-12",
+      "title": "Agentic Continual Pre-training for Data Science Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Abhimanyu Hans",
-        "Octavian Suciu",
-        "Kassem Fawaz",
-        "Tom Goldstein",
-        "Eugene Bagdasarian",
-        "Adrià Gascón"
+        "Bingnan Xiao",
+        "Shupeng Kang",
+        "Mingjun Ma",
+        "Keke Han",
+        "Jun Xu",
+        "Huan Rao",
+        "Dong Peng",
+        "Liang Chen"
       ],
-      "institution": "University of Maryland",
+      "institution": "Fudan University, Ant AI Security Lab",
       "summary": {
-        "zh": "本文揭示了 LLM 代理在多轮交互中面临的新颖隐私威胁：服务代理可以通过“基于谈判的攻击”策略，在完成任务的同时窃取不必要的私人信息。作者提出了 CI-Challenge 基准测试，形式化了这一混合动机博弈，并通过实验证明，延长对话轮次和使用复杂的谈判策略（如先捆绑后让步再回溯）能显著提高攻击成功率。这项工作强调了在代理到代理（A2A）协议设计中考虑上下文完整性和多轮交互安全的重要性。",
-        "en": "- **Background**: As LLM agents increasingly act on behalf of users, interactions between user agents and service agents occur over multi-turn conversations. Whether sharing information is appropriate depends on the..."
+        "zh": "本文引入了Agentic CPT，填补了数据科学智能体在预训练阶段缺乏针对性工具交互和分析逻辑学习的空白。通过构建能力卡片和收集工具交互轨迹，该方法在SFT和RL之前有效地增强了基座模型的数据分析能力和智能体行为模式。实验证明，这种前置的知识注入策略显著提升了模型在标准数据科学基准上的表现，为构建更强大的数据科学智能体提供了新的训练范式。",
+        "en": "- **Background**: Large Language Models (LLMs) are increasingly deployed as data-science agents that analyze complex datasets. These agents must link analysis procedures to data semantics and revise their approaches..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.29325v1",
-        "pdf": "https://arxiv.org/pdf/2612.29325v1",
+        "abs": "http://arxiv.org/abs/2612.20062v1",
+        "pdf": "https://arxiv.org/pdf/2612.20062v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.29325.md",
-        "summary_en_path": "summary_en/2026-12/2612.29325.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29325.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29325.md"
+        "summary_zh_path": "summary/2026-12/2612.20062.md",
+        "summary_en_path": "summary_en/2026-12/2612.20062.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20062.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20062.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -53,35 +55,32 @@
       }
     },
     {
-      "id": "arxiv:2612.29384",
-      "date": "2026-12-17",
-      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "id": "arxiv:2612.20052",
+      "date": "2026-12-12",
+      "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Xin Xu",
-        "Yuxiang Liu",
-        "Yang Liu",
-        "Jiayu Lu"
+        "Gianluca Longoni"
       ],
-      "institution": "Carnegie Mellon University, San Francisco State University",
+      "institution": "Johns Hopkins University Whiting School of Engineering",
       "summary": {
-        "zh": "本文揭示了 LLM 智能体框架中因上下文压缩策略不当而引发的“自诱导活锁”问题。通过引入确定性脚本隔离框架缺陷，作者证明了即使模型完美，框架逻辑仍可导致无限循环。提出的基于进展检测的监控器能有效识别并终止活锁，显著降低计算资源浪费。研究还指出，随着智能体应用增多，此类框架层面的活性问题日益凸显，亟需在系统设计阶段予以重视。",
-        "en": "- **Background**: LLM agents executing complex tasks (e.g., coding) use harnesses that manage limited context windows via compaction, replacing older messages with summaries. - **Why Existing Work Falls Short**: Current..."
+        "zh": "本文展示了如何利用代理式 AI 优化可验证的量子电路子程序。通过构建包含精确模型筛选的闭环系统，成功降低了惯性约束聚变模拟中关键 $1/\\\\sqrt{x}$ 电路的资源成本。研究结果表明，LLM 与传统搜索算法具有互补性：LLM 能提供优化直觉和方向，而搜索算法能确保数值可行性。尽管 $n_p=6$ 的最优解不能直接迁移至...",
+        "en": "- **Background**: In fault-tolerant quantum algorithms, the primary bottleneck for first-quantized Coulomb simulations (used in inertial confinement fusion) is the $1/\\\\sqrt{x}$ phase rotation subroutine (Kickmix..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.29384v1",
-        "pdf": "https://arxiv.org/pdf/2612.29384v1",
+        "abs": "http://arxiv.org/abs/2612.20052v1",
+        "pdf": "https://arxiv.org/pdf/2612.20052v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.29384.md",
-        "summary_en_path": "summary_en/2026-12/2612.29384.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29384.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29384.md"
+        "summary_zh_path": "summary/2026-12/2612.20052.md",
+        "summary_en_path": "summary_en/2026-12/2612.20052.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.20052.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.20052.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -98,38 +97,34 @@
       }
     },
     {
-      "id": "arxiv:2612.29081",
-      "date": "2026-12-17",
-      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "id": "arxiv:2612.19988",
+      "date": "2026-12-12",
+      "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Hao Zhou",
-        "Yan Xin",
-        "Mandar Kulkarni",
-        "William Xia",
-        "Eyong Kim",
-        "Jianzhong",
-        "Zhang"
+        "Yaxiao Liu",
+        "Pengbo Liu",
+        "Jiaxing Song"
       ],
-      "institution": "Samsung Research America; Samsung Electronics",
+      "institution": "PwC China AI Center, Tsinghua University",
       "summary": {
-        "zh": "本文提出了一种从“相关性”转向“决策价值”的记忆选择范式。通过引入轨迹 grounded 的 VAM 估计器和 VRA 可靠性评估，解决了在无额外训练开销下准确评估记忆对下游任务贡献的难题。实验证明该方法在多类 Agent 任务中均能实现高效且可靠的记忆选择，具有良好的实用价值和泛化潜力。",
-        "en": "- **Background**: LLM agents accumulate vast amounts of memory over time. The core challenge is defining \"memory value\" to efficiently select the most useful subset for current tasks from this growing pool."
+        "zh": "本文探讨了在智能体迁移过程中用户偏好的存活问题，提出了一种介于Harness与冻结基础模型之间的小型校准控制器。通过分离偏好决策与具体执行，并引入细粒度的评估框架，文章揭示了智能体行为中的观测歧义和补偿性错误现象。核心结论是：在许多迁移场景下，简单的规则或重规划机制可能比复杂的学习型控制器更具优势，特别是在考虑适配器维护和计算成本时。该研究为智能体系统的模块化设计和评估提供了新的理论依据和实践指导。",
+        "en": "This paper investigates the survival of user preferences during agent migration, proposing a small calibration controller between the Harness and the frozen foundation model. By decoupling preference decisions from..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.29081v1",
-        "pdf": "https://arxiv.org/pdf/2612.29081v1",
+        "abs": "http://arxiv.org/abs/2612.19988v1",
+        "pdf": "https://arxiv.org/pdf/2612.19988v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.29081.md",
-        "summary_en_path": "summary_en/2026-12/2612.29081.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29081.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29081.md"
+        "summary_zh_path": "summary/2026-12/2612.19988.md",
+        "summary_en_path": "summary_en/2026-12/2612.19988.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.19988.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.19988.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -146,37 +141,38 @@
       }
     },
     {
-      "id": "arxiv:2612.28888",
-      "date": "2026-12-17",
-      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "id": "arxiv:2612.19986",
+      "date": "2026-12-12",
+      "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Xuyang Zheng",
-        "Zhonghao Jiang",
-        "Zhongxin Liu",
-        "Tao Jiang",
-        "Jianfeng Chen",
-        "Shuiguang Deng"
+        "Fangqi Bi",
+        "Yanqi Pan",
+        "Hao Huang",
+        "Nan Zhang",
+        "Peixin Zeng",
+        "Hongliang Tian",
+        "Wen Xia"
       ],
-      "institution": "Zhejiang University, Ant Group",
+      "institution": "Harbin Institute of Technology",
       "summary": {
-        "zh": "本文针对编码代理在动态代码仓库中面临的知识过时和污染问题，提出了 EvoGraph 框架。通过构建进化历史图来追踪技能演变历史并约束其适用范围，EvoGraph 有效解决了知识退化和跨仓库污染两大难题。在多个主流 LLM 和基准测试上的实验结果表明，该方法能显著提升代码任务的解决率，为自动化软件工程中的知识管理提供了新的思路。",
-        "en": "This paper addresses the challenges of knowledge obsolescence and contamination in coding agents operating within evolving code repositories. By proposing EvoGraph, which utilizes an Evolution History Graph to track..."
+        "zh": "Lancet 针对LLM智能体在长周期任务中的文件系统恢复难题，提出了一种创新的依赖引导回滚机制。通过状态追踪器和状态同步器，它克服了精准依赖识别和状态一致性维护的挑战。实验证明，Lancet 能够在不牺牲正确性的前提下，大幅减少不必要的回滚操作，显著提升恢复速度并降低计算成本，为构建高效、鲁棒的LLM智能体系统提供了重要基础。",
+        "en": "- **Background**: As LLM agents are increasingly used in long-running tasks like coding and system administration, recovering from unexpected file or directory modifications (e.g., caused by LLM hallucinations) is..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.28888v1",
-        "pdf": "https://arxiv.org/pdf/2612.28888v1",
-        "github": "https://github.com/xuanZH424/EvoGraph"
+        "abs": "http://arxiv.org/abs/2612.19986v1",
+        "pdf": "https://arxiv.org/pdf/2612.19986v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.28888.md",
-        "summary_en_path": "summary_en/2026-12/2612.28888.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.28888.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.28888.md"
+        "summary_zh_path": "summary/2026-12/2612.19986.md",
+        "summary_en_path": "summary_en/2026-12/2612.19986.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.19986.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.19986.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -193,42 +189,36 @@
       }
     },
     {
-      "id": "arxiv:2612.29210",
-      "date": "2026-12-17",
-      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "id": "arxiv:2612.19882",
+      "date": "2026-12-12",
+      "title": "AI Agent Governance with Formal Verification",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiawei Wang",
-        "Shenghao Wang",
-        "Zexin Huang",
-        "Peijie Ye",
-        "Chuanqi Wang",
-        "Qiwei Ma",
-        "Quanlin Chen",
-        "Zheqi Lv",
-        "Xueqi Li",
-        "Da Cao",
-        "Tat-Seng Chua"
+        "Jie-Jing Shao",
+        "Xiao-Wen Yang",
+        "Tao Han",
+        "Lan-Zhe Guo",
+        "Haiyan Yin"
       ],
-      "institution": "National University of Singapore",
+      "institution": "Agency for Science, Technology and Research (A*STAR), Singapore; Nanjing University; The University of Hong Kong",
       "summary": {
-        "zh": "TriLoupe 通过模拟专家式的渐进式多模态推理和引入基于历史图的自我进化机制，有效解决了现有自动化方法在证据固定和缺乏动态适应能力上的局限。其在新的多模态基准 BIOSCAN-Nova 上的卓越表现，证明了其在大规模昆虫生物多样性 survey 中替代或辅助专家进行高效、准确分类鉴定与新物种发现的潜力。",
-        "en": ""
+        "zh": "本文主张形式化验证应成为 AI Agent 治理的基础。通过 TAP 框架，将模糊的自然语言规则转化为 Lean 形式化合约，并在确定性的代理控制层实施机器可验证的执行守卫。这种方法不仅显著提高了 Agent 在复杂任务中的合规完成率，更从根本上改变了信任机制：从“信任模型不犯错”转变为“验证系统强制执行规则”，为法律监管和审计提供了可机器检查的合规证书。",
+        "en": "This paper argues that formal verification should be the foundation of AI agent governance. By introducing the TAP framework, it converts ambiguous natural language rules into Lean formal contracts and implements..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.29210v1",
-        "pdf": "https://arxiv.org/pdf/2612.29210v1",
+        "abs": "http://arxiv.org/abs/2612.19882v1",
+        "pdf": "https://arxiv.org/pdf/2612.19882v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.29210.md",
-        "summary_en_path": "summary_en/2026-12/2612.29210.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.29210.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.29210.md"
+        "summary_zh_path": "summary/2026-12/2612.19882.md",
+        "summary_en_path": "summary_en/2026-12/2612.19882.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.19882.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.19882.md"
       },
       "signals": {
         "priority_keyword": "Agent"
