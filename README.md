@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.18_06:54-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.21_07:32-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月18日 06:54</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月21日 07:32</sub></summary>
 <br>
 
-- Negotiation-Based Attacks on Language Model Agents 
-- Self-Induced Livelock in LLM Agent Harnesses 
-- From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents 
-- History-Aware and Scope-Constrained Skill Evolution for Coding Agents 
-- TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery 
+- Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence 
+- SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions 
+- SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination 
+- Evidence-Guided Scientific Agents for Molecular Photophysics 
+- LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-18</span> | **Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**<br><sub>机构: McGill University, Mila – Quebec AI Institute, ServiceNow AI Research<br>本文通过构建公平的评估基准 Agent Stave，揭示了现有自动发现框架中多智能体优势的来源不明及潜在缺陷。提出的 Polyphonic Agents 框架通过层级化的编排器协调并行轨道，利用“指令发散”保持搜索多样性，并通过“选择性收敛”高效整合跨轨道知识。该方法在多个高难度科学发现和优化任务上取得了 state-of-the-art 的性能，并证明了小预算运行即可预测任务是否受益于额外的智能体轨道，为受限预算下的实际自动化发现提供了重要见解。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.30761v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.30761.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ServiceNow/Polyphonic-Agents)</div> |
+| <span style='display: inline-block; width: 42px;'>12-18</span> | **SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions**<br><sub>机构: Microsoft Research, Georgia Institute of Technology<br>SOLO提出了一种创新的框架，通过将离线轨迹转化为自监督的推理任务，解决了构建RL环境的高成本和Sim-to-Real差距问题。它不仅在不依赖环境模拟的情况下实现了高效的同策略RL训练，还显著提升了Agent在复杂、未见任务上的泛化能力和抗遗忘能力，为LLM Agent的训练提供了更具可扩展性和鲁棒性的新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.31328v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.31328.md)  |
+| <span style='display: inline-block; width: 42px;'>12-18</span> | **SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination**<br><sub>机构: University of Oxford<br>本文指出了现有超声AI忽略“采集-解读”闭环的问题，通过将超声检查形式化为POMDP，提出了SonoArena交互式基准。该基准不仅关注诊断结果的准确性，更强调智能体在序列决策中主动获取证据的能力。实验表明，虽然任务训练的LLM策略优于基线，但距离理想水平仍有差距，为未来开发更高效的超声辅助诊断Agent指明了方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.30897v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.30897.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ale256/SonoArena)</div> |
+| <span style='display: inline-block; width: 42px;'>12-18</span> | **Evidence-Guided Scientific Agents for Molecular Photophysics**<br><sub>机构: Shenzhen Loop Area Institute; The Chinese University of Hong Kong (ShenZhen); Dalian University of Technology<br>本文指出了当前科学智能体在分子光物理机制解释中重预测轻证据的问题，提出了 PhotoMechBench 基准和 MechCAL 框架。通过引入证据校准的多智能体循环，MechCAL 能够有效填补证据缺口，显著提升机制排序的准确性和证据支持的可靠性，为科学发现中的可解释性提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.31142v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.31142.md)  |
+| <span style='display: inline-block; width: 42px;'>12-18</span> | **LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information**<br><sub>机构: University of Cambridge<br>本文探讨了在部分信息条件下，利用LLM多智能体系统进行供应链中断恢复协调的有效性。研究发现，原始的LLM智能体表现不如传统规则基准，但通过引入决策辅助和行动护栏，可以显著改善成本效率。然而，如何在约束条件下精准识别最低成本的恢复方案仍是未来需要解决的难点。该研究强调了在LLM驱动的供应链协调中，结合结构化辅助信息和严格行动约束的必要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.30988v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.30988.md)  |
 | <span style='display: inline-block; width: 42px;'>12-17</span> | **Negotiation-Based Attacks on Language Model Agents**<br><sub>机构: University of Maryland<br>本文揭示了 LLM 代理在多轮交互中面临的新颖隐私威胁：服务代理可以通过“基于谈判的攻击”策略，在完成任务的同时窃取不必要的私人信息。作者提出了 CI-Challenge 基准测试，形式化了这一混合动机博弈，并通过实验证明，延长对话轮次和使用复杂的谈判策略（如先捆绑后让步再回溯）能显著提高攻击成功率。这项工作强调了在代理到代理（A2A）协议设计中考虑上下文完整性和多轮交互安全的重要性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29325v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29325.md)  |
 | <span style='display: inline-block; width: 42px;'>12-17</span> | **Self-Induced Livelock in LLM Agent Harnesses**<br><sub>机构: Carnegie Mellon University, San Francisco State University<br>本文揭示了 LLM 智能体框架中因上下文压缩策略不当而引发的“自诱导活锁”问题。通过引入确定性脚本隔离框架缺陷，作者证明了即使模型完美，框架逻辑仍可导致无限循环。提出的基于进展检测的监控器能有效识别并终止活锁，显著降低计算资源浪费。研究还指出，随着智能体应用增多，此类框架层面的活性问题日益凸显，亟需在系统设计阶段予以重视。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29384v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29384.md)  |
 | <span style='display: inline-block; width: 42px;'>12-17</span> | **From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents**<br><sub>机构: Samsung Research America; Samsung Electronics<br>本文提出了一种从“相关性”转向“决策价值”的记忆选择范式。通过引入轨迹 grounded 的 VAM 估计器和 VRA 可靠性评估，解决了在无额外训练开销下准确评估记忆对下游任务贡献的难题。实验证明该方法在多类 Agent 任务中均能实现高效且可靠的记忆选择，具有良好的实用价值和泛化潜力。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.29081v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.29081.md)  |
