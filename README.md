@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.21_07:32-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.22_07:44-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月21日 07:32</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月22日 07:44</sub></summary>
 <br>
 
-- Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence 
-- SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions 
-- SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination 
-- Evidence-Guided Scientific Agents for Molecular Photophysics 
-- LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information 
+- LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation 
+- Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization 
+- MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents 
+- Real-Time Adaptive Tour Recommendation with Agentic AI 
+- VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-21</span> | **LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation**<br><sub>机构: Beijing Academy of Artificial Intelligence<br>LiveGeneBench 填补了评估LLM智能体在人类遗传学中进行端到端科学发现能力的空白。通过时间锁定沙盒和前瞻性任务设计，它有效避免了数据泄露问题，并强调了工具接地推理的重要性。尽管最强智能体表现出一定能力，但在复杂机制验证和全基因组发现方面仍有巨大提升空间，揭示了当前AI在科学发现领域的局限性及未来优化方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.34691v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.34691.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ShuqiLu/LiveGeneBench)</div> |
+| <span style='display: inline-block; width: 42px;'>12-21</span> | **Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization**<br><sub>机构: The Hong Kong University of Science and Technology (Guangzhou)<br>本文通过棋盘游戏数字化这一受控领域，解决了评估 LLM 智能体构建复杂有状态系统能力的难题。提出的 BG-100 基准和 BG-DIVER 测试生成器有效克服了长程规则交互验证难和深层状态覆盖率低的问题。实验表明，即使是最先进的模型在处理复杂规则系统和接口一致性方面仍有显著提升空间，该框架为评估软件工程能力提供了可审计、可复现的新标准。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.34655v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.34655.md)  |
+| <span style='display: inline-block; width: 42px;'>12-21</span> | **MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents**<br><sub>机构: Institute of Automation, Chinese Academy of Sciences; JD.com<br>MemVista 创新性地将记忆内容本身作为可学习对象，而非仅仅优化记忆架构。通过从推荐错误中自动学习领域自适应的记忆面，它有效解决了紧凑用户记忆中关键历史信息丢失的问题。实验证明，该方法在多个领域和模型上均显著优于现有基线，确立了基于错误反馈的监督内容选择在 LLM 推荐代理中的重要地位。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.34311v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.34311.md)  |
+| <span style='display: inline-block; width: 42px;'>12-21</span> | **Real-Time Adaptive Tour Recommendation with Agentic AI**<br><sub>机构: Singapore University of Social Sciences, Singapore Management University<br>AdaptTour 填补了 LLM 旅行规划器在“生成后”阶段的空白，提出了一种基于智能体的实时自适应控制架构。通过锁定已执行路径、重优化剩余路径以及确定性与 LLM 相结合的分工策略，有效解决了旅途中的动态干扰问题，同时保证了系统的可审计性和约束满足能力。该系统为构建更健壮、实用的 AI 旅行助手提供了新的架构范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.34647v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.34647.md)  |
+| <span style='display: inline-block; width: 42px;'>12-21</span> | **VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers**<br><sub>机构: Hunan University, Shanghai Jiao Tong University<br>本文引入了 VS-Code Bench，填补了多模态评估中从视觉理解到视觉生产和像素级预测的空白。研究表明，基于代码的生成方法提供了更高的可控性和可追溯性，尤其在结构化任务和精确像素操作上优于传统生成模型，但在追求极致真实感和复杂运动表现上仍有提升空间。这为未来结合代码推理与视觉生成的研究提供了新的方向和评估标准。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.34255v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.34255.md)  |
 | <span style='display: inline-block; width: 42px;'>12-18</span> | **Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence**<br><sub>机构: McGill University, Mila – Quebec AI Institute, ServiceNow AI Research<br>本文通过构建公平的评估基准 Agent Stave，揭示了现有自动发现框架中多智能体优势的来源不明及潜在缺陷。提出的 Polyphonic Agents 框架通过层级化的编排器协调并行轨道，利用“指令发散”保持搜索多样性，并通过“选择性收敛”高效整合跨轨道知识。该方法在多个高难度科学发现和优化任务上取得了 state-of-the-art 的性能，并证明了小预算运行即可预测任务是否受益于额外的智能体轨道，为受限预算下的实际自动化发现提供了重要见解。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.30761v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.30761.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ServiceNow/Polyphonic-Agents)</div> |
 | <span style='display: inline-block; width: 42px;'>12-18</span> | **SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions**<br><sub>机构: Microsoft Research, Georgia Institute of Technology<br>SOLO提出了一种创新的框架，通过将离线轨迹转化为自监督的推理任务，解决了构建RL环境的高成本和Sim-to-Real差距问题。它不仅在不依赖环境模拟的情况下实现了高效的同策略RL训练，还显著提升了Agent在复杂、未见任务上的泛化能力和抗遗忘能力，为LLM Agent的训练提供了更具可扩展性和鲁棒性的新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.31328v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.31328.md)  |
 | <span style='display: inline-block; width: 42px;'>12-18</span> | **SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination**<br><sub>机构: University of Oxford<br>本文指出了现有超声AI忽略“采集-解读”闭环的问题，通过将超声检查形式化为POMDP，提出了SonoArena交互式基准。该基准不仅关注诊断结果的准确性，更强调智能体在序列决策中主动获取证据的能力。实验表明，虽然任务训练的LLM策略优于基线，但距离理想水平仍有差距，为未来开发更高效的超声辅助诊断Agent指明了方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.30897v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.30897.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ale256/SonoArena)</div> |

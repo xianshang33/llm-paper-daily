@@ -1,54 +1,48 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-21T07:32:49.025038+00:00",
-  "run_date": "2026-12-18",
+  "generated_at": "2026-12-22T07:44:08.163672+00:00",
+  "run_date": "2026-12-21",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.30761",
-      "date": "2026-12-18",
-      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "id": "arxiv:2612.34691",
+      "date": "2026-12-21",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yihong Tang",
-        "Guilong Li",
-        "Chunwei Yang",
-        "Fengjie Liang",
-        "Junlin He",
-        "Ao Qu",
-        "Weipeng Deng",
-        "Dingyi Zhuang",
-        "Zihan Wang",
-        "Chuanyang Jin",
-        "Haolun Wu",
-        "Tong Nie",
-        "Sicong Jiang",
-        "Yu Tang",
-        "Bang Liu",
-        "Lijun Sun",
-        "Issam H. Laradji",
-        "Spandana Gella"
+        "Shuqi Lu",
+        "Hongwang Xiao",
+        "Hui Wang",
+        "Haotian Liu",
+        "Angxiao Yue",
+        "Chaofan Li",
+        "Si Cheng",
+        "Rong Liu",
+        "Minghui Jiang",
+        "Hongteng Xu",
+        "Qiwei Ye",
+        "Zheng Liu"
       ],
-      "institution": "McGill University, Mila – Quebec AI Institute, ServiceNow AI Research",
+      "institution": "Beijing Academy of Artificial Intelligence",
       "summary": {
-        "zh": "本文通过构建公平的评估基准 Agent Stave，揭示了现有自动发现框架中多智能体优势的来源不明及潜在缺陷。提出的 Polyphonic Agents 框架通过层级化的编排器协调并行轨道，利用“指令发散”保持搜索多样性，并通过“选择性收敛”高效整合跨轨道知识。该方法在多个高难度科学发现和优化任务上取得了 state-of-the-art...",
-        "en": "This paper identifies the lack of clarity regarding the sources of multi-agent advantages in automated discovery through the Agent Stave benchmark. The proposed Polyphonic Agents framework coordinates parallel tracks..."
+        "zh": "LiveGeneBench 填补了评估LLM智能体在人类遗传学中进行端到端科学发现能力的空白。通过时间锁定沙盒和前瞻性任务设计，它有效避免了数据泄露问题，并强调了工具接地推理的重要性。尽管最强智能体表现出一定能力，但在复杂机制验证和全基因组发现方面仍有巨大提升空间，揭示了当前AI在科学发现领域的局限性及未来优化方向。",
+        "en": "LiveGeneBench fills the gap in evaluating LLM agents' capability for end-to-end scientific discovery in human genetics. By employing a time-locked sandbox and prospective task design, it effectively mitigates data..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.30761v1",
-        "pdf": "https://arxiv.org/pdf/2612.30761v1",
-        "github": "https://github.com/ServiceNow/Polyphonic-Agents"
+        "abs": "http://arxiv.org/abs/2612.34691v1",
+        "pdf": "https://arxiv.org/pdf/2612.34691v1",
+        "github": "https://github.com/ShuqiLu/LiveGeneBench"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.30761.md",
-        "summary_en_path": "summary_en/2026-12/2612.30761.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.30761.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.30761.md"
+        "summary_zh_path": "summary/2026-12/2612.34691.md",
+        "summary_en_path": "summary_en/2026-12/2612.34691.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34691.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34691.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -65,36 +59,40 @@
       }
     },
     {
-      "id": "arxiv:2612.31328",
-      "date": "2026-12-18",
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "id": "arxiv:2612.34655",
+      "date": "2026-12-21",
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ethan Mendes",
-        "Syrine Belakaria",
-        "Alan Ritter",
-        "Jennifer Neville",
-        "Jihoon Tack"
+        "Peisong Wang",
+        "Aochuan Chen",
+        "Fangwen Mu",
+        "Zhitao Wang",
+        "Zinan Zheng",
+        "Heng Chang",
+        "Jun Zhou",
+        "Long Wang",
+        "Jia Li"
       ],
-      "institution": "Microsoft Research, Georgia Institute of Technology",
+      "institution": "The Hong Kong University of Science and Technology (Guangzhou)",
       "summary": {
-        "zh": "SOLO提出了一种创新的框架，通过将离线轨迹转化为自监督的推理任务，解决了构建RL环境的高成本和Sim-to-Real差距问题。它不仅在不依赖环境模拟的情况下实现了高效的同策略RL训练，还显著提升了Agent在复杂、未见任务上的泛化能力和抗遗忘能力，为LLM Agent的训练提供了更具可扩展性和鲁棒性的新范式。",
-        "en": "- **Background**: Online reinforcement learning (RL) has driven progress in Large Language Model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a major..."
+        "zh": "本文通过棋盘游戏数字化这一受控领域，解决了评估 LLM 智能体构建复杂有状态系统能力的难题。提出的 BG-100 基准和 BG-DIVER 测试生成器有效克服了长程规则交互验证难和深层状态覆盖率低的问题。实验表明，即使是最先进的模型在处理复杂规则系统和接口一致性方面仍有显著提升空间，该框架为评估软件工程能力提供了可审计、可复现的新标准。",
+        "en": "- **Background**: Evaluating whether LLM agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing benchmarks focus on..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.31328v1",
-        "pdf": "https://arxiv.org/pdf/2612.31328v1",
+        "abs": "http://arxiv.org/abs/2612.34655v1",
+        "pdf": "https://arxiv.org/pdf/2612.34655v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.31328.md",
-        "summary_en_path": "summary_en/2026-12/2612.31328.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.31328.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.31328.md"
+        "summary_zh_path": "summary/2026-12/2612.34655.md",
+        "summary_en_path": "summary_en/2026-12/2612.34655.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34655.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34655.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -111,85 +109,37 @@
       }
     },
     {
-      "id": "arxiv:2612.30897",
-      "date": "2026-12-18",
-      "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+      "id": "arxiv:2612.34311",
+      "date": "2026-12-21",
+      "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Anjie Le",
-        "Zhiyuan Zhu",
-        "Can Peng",
-        "Jacques Souquet",
-        "Xin Yang",
-        "Cheng Ouyang",
-        "J. Alison Noble"
+        "Ziyi Ni",
+        "Wangzi Yao",
+        "Zhiyu Pan",
+        "Zhiwei Fang",
+        "Changping Peng",
+        "Ching Law"
       ],
-      "institution": "University of Oxford",
+      "institution": "Institute of Automation, Chinese Academy of Sciences; JD.com",
       "summary": {
-        "zh": "本文指出了现有超声AI忽略“采集-解读”闭环的问题，通过将超声检查形式化为POMDP，提出了SonoArena交互式基准。该基准不仅关注诊断结果的准确性，更强调智能体在序列决策中主动获取证据的能力。实验表明，虽然任务训练的LLM策略优于基线，但距离理想水平仍有差距，为未来开发更高效的超声辅助诊断Agent指明了方向。",
-        "en": "- **Background**: Ultrasound examination is a sequential decision-making process where sonographers interpret acquired evidence, decide where to scan next, and stop when sufficient evidence is gathered. This differs..."
+        "zh": "MemVista 创新性地将记忆内容本身作为可学习对象，而非仅仅优化记忆架构。通过从推荐错误中自动学习领域自适应的记忆面，它有效解决了紧凑用户记忆中关键历史信息丢失的问题。实验证明，该方法在多个领域和模型上均显著优于现有基线，确立了基于错误反馈的监督内容选择在 LLM 推荐代理中的重要地位。",
+        "en": "- **Background**: In LLM-based recommendation systems, user memory is compressed into compact representations to manage serving costs. However, if useful historical information is discarded during this compression,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.30897v1",
-        "pdf": "https://arxiv.org/pdf/2612.30897v1",
-        "github": "https://github.com/ale256/SonoArena"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.30897.md",
-        "summary_en_path": "summary_en/2026-12/2612.30897.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.30897.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.30897.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.31142",
-      "date": "2026-12-18",
-      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Kuo-cheng Wu",
-        "Zexin Wei",
-        "Zijie Qiu",
-        "Tan Lee",
-        "Shuquan Ye",
-        "Zhihui Wang"
-      ],
-      "institution": "Shenzhen Loop Area Institute; The Chinese University of Hong Kong (ShenZhen); Dalian University of Technology",
-      "summary": {
-        "zh": "本文指出了当前科学智能体在分子光物理机制解释中重预测轻证据的问题，提出了 PhotoMechBench 基准和 MechCAL 框架。通过引入证据校准的多智能体循环，MechCAL 能够有效填补证据缺口，显著提升机制排序的准确性和证据支持的可靠性，为科学发现中的可解释性提供了新的范式。",
-        "en": "This paper highlights the issue of prioritizing prediction over evidence in scientific agents for molecular photophysics. It introduces the PhotoMechBench benchmark and the MechCAL framework. By employing an..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.31142v1",
-        "pdf": "https://arxiv.org/pdf/2612.31142v1",
+        "abs": "http://arxiv.org/abs/2612.34311v1",
+        "pdf": "https://arxiv.org/pdf/2612.34311v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.31142.md",
-        "summary_en_path": "summary_en/2026-12/2612.31142.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.31142.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.31142.md"
+        "summary_zh_path": "summary/2026-12/2612.34311.md",
+        "summary_en_path": "summary_en/2026-12/2612.34311.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34311.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34311.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -206,35 +156,89 @@
       }
     },
     {
-      "id": "arxiv:2612.30988",
-      "date": "2026-12-18",
-      "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+      "id": "arxiv:2612.34647",
+      "date": "2026-12-21",
+      "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ge Zheng",
-        "Guangya Hao",
-        "Lea Karbevska",
-        "Alexandra Brintrup"
+        "Kwan Hui Lim",
+        "Aldy Gunawan",
+        "Carmen Kar Hang Lee"
       ],
-      "institution": "University of Cambridge",
+      "institution": "Singapore University of Social Sciences, Singapore Management University",
       "summary": {
-        "zh": "本文探讨了在部分信息条件下，利用LLM多智能体系统进行供应链中断恢复协调的有效性。研究发现，原始的LLM智能体表现不如传统规则基准，但通过引入决策辅助和行动护栏，可以显著改善成本效率。然而，如何在约束条件下精准识别最低成本的恢复方案仍是未来需要解决的难点。该研究强调了在LLM驱动的供应链协调中，结合结构化辅助信息和严格行动约束的必要性。",
-        "en": "- **Background**: Supply chain disruption recovery requires timely coordination among firms operating with partial information. Traditional centralized decision-making struggles with distributed resources and..."
+        "zh": "AdaptTour 填补了 LLM 旅行规划器在“生成后”阶段的空白，提出了一种基于智能体的实时自适应控制架构。通过锁定已执行路径、重优化剩余路径以及确定性与 LLM 相结合的分工策略，有效解决了旅途中的动态干扰问题，同时保证了系统的可审计性和约束满足能力。该系统为构建更健壮、实用的 AI 旅行助手提供了新的架构范式。",
+        "en": "- **Background**: Tour recommendation has evolved into LLM-based travel planners (e.g., ItiNera, TravelAgent) that generate itineraries from natural language. However, these systems typically stop after plan generation."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.30988v1",
-        "pdf": "https://arxiv.org/pdf/2612.30988v1",
+        "abs": "http://arxiv.org/abs/2612.34647v1",
+        "pdf": "https://arxiv.org/pdf/2612.34647v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.30988.md",
-        "summary_en_path": "summary_en/2026-12/2612.30988.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.30988.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.30988.md"
+        "summary_zh_path": "summary/2026-12/2612.34647.md",
+        "summary_en_path": "summary_en/2026-12/2612.34647.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34647.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34647.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.34255",
+      "date": "2026-12-21",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Lai Wei",
+        "Yatai Li",
+        "Junhao Zhou",
+        "Xing Wang",
+        "Jin Wang",
+        "Xiaoyu Chen",
+        "Xuerui Qiu",
+        "Xiangyu Zou",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Yue Wang",
+        "Linghe Kong",
+        "Weiran Huang"
+      ],
+      "institution": "Hunan University, Shanghai Jiao Tong University",
+      "summary": {
+        "zh": "本文引入了 VS-Code Bench，填补了多模态评估中从视觉理解到视觉生产和像素级预测的空白。研究表明，基于代码的生成方法提供了更高的可控性和可追溯性，尤其在结构化任务和精确像素操作上优于传统生成模型，但在追求极致真实感和复杂运动表现上仍有提升空间。这为未来结合代码推理与视觉生成的研究提供了新的方向和评估标准。",
+        "en": "This paper introduces VS-Code Bench, bridging the gap in multimodal evaluation from visual understanding to visual production and pixel-level prediction. The study demonstrates that code-based generation offers higher..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.34255v1",
+        "pdf": "https://arxiv.org/pdf/2612.34255v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.34255.md",
+        "summary_en_path": "summary_en/2026-12/2612.34255.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34255.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34255.md"
       },
       "signals": {
         "priority_keyword": "Agent"
