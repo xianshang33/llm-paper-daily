@@ -1,48 +1,43 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-22T07:44:08.163672+00:00",
-  "run_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:32:26.004209+00:00",
+  "run_date": "2026-12-22",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.34691",
-      "date": "2026-12-21",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "id": "arxiv:2612.37618",
+      "date": "2026-12-22",
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Shuqi Lu",
-        "Hongwang Xiao",
-        "Hui Wang",
-        "Haotian Liu",
-        "Angxiao Yue",
-        "Chaofan Li",
-        "Si Cheng",
-        "Rong Liu",
-        "Minghui Jiang",
-        "Hongteng Xu",
-        "Qiwei Ye",
-        "Zheng Liu"
+        "Ryan Faulkner",
+        "Stanisław Szufa",
+        "Dan Hoyer",
+        "Terry Jingchen Zhang",
+        "Roland Bouffanais",
+        "Joel Z. Leibo",
+        "Zhijing Jin"
       ],
-      "institution": "Beijing Academy of Artificial Intelligence",
+      "institution": "University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems",
       "summary": {
-        "zh": "LiveGeneBench 填补了评估LLM智能体在人类遗传学中进行端到端科学发现能力的空白。通过时间锁定沙盒和前瞻性任务设计，它有效避免了数据泄露问题，并强调了工具接地推理的重要性。尽管最强智能体表现出一定能力，但在复杂机制验证和全基因组发现方面仍有巨大提升空间，揭示了当前AI在科学发现领域的局限性及未来优化方向。",
-        "en": "LiveGeneBench fills the gap in evaluating LLM agents' capability for end-to-end scientific discovery in human genetics. By employing a time-locked sandbox and prospective task design, it effectively mitigates data..."
+        "zh": "本文提出了 VoteSim 框架，旨在通过模拟现实世界的选举制度来解决多智能体 LLM 中的多元对齐问题。研究发现，借鉴人类民主社会的经验，采用比例代表制而非简单的多数决，能更有效地调和竞争性偏好，实现更公平、更具代表性的集体决策。这为构建符合多元价值观的 AI 系统提供了新的方法论启示。",
+        "en": "- **Background**: Faithfully representing diverse and conflicting interests is a core challenge in Multi-Agent LLMs (MA-LLMs). While simple plurality voting improves benchmark performance, it remains unclear which..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.34691v1",
-        "pdf": "https://arxiv.org/pdf/2612.34691v1",
-        "github": "https://github.com/ShuqiLu/LiveGeneBench"
+        "abs": "http://arxiv.org/abs/2612.37618v1",
+        "pdf": "https://arxiv.org/pdf/2612.37618v1",
+        "github": "https://github.com/rfaulkner/VoteSim"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.34691.md",
-        "summary_en_path": "summary_en/2026-12/2612.34691.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34691.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34691.md"
+        "summary_zh_path": "summary/2026-12/2612.37618.md",
+        "summary_en_path": "summary_en/2026-12/2612.37618.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37618.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37618.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -59,40 +54,36 @@
       }
     },
     {
-      "id": "arxiv:2612.34655",
-      "date": "2026-12-21",
-      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "id": "arxiv:2612.37607",
+      "date": "2026-12-22",
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Peisong Wang",
-        "Aochuan Chen",
-        "Fangwen Mu",
-        "Zhitao Wang",
-        "Zinan Zheng",
-        "Heng Chang",
-        "Jun Zhou",
-        "Long Wang",
-        "Jia Li"
+        "Hung-Chun Lin",
+        "Ching-Lun Tai",
+        "Cheng-Yeh Chen",
+        "Yuan-Hsiang Lu",
+        "Raghupathy Sivakumar"
       ],
-      "institution": "The Hong Kong University of Science and Technology (Guangzhou)",
+      "institution": "Georgia Institute of Technology",
       "summary": {
-        "zh": "本文通过棋盘游戏数字化这一受控领域，解决了评估 LLM 智能体构建复杂有状态系统能力的难题。提出的 BG-100 基准和 BG-DIVER 测试生成器有效克服了长程规则交互验证难和深层状态覆盖率低的问题。实验表明，即使是最先进的模型在处理复杂规则系统和接口一致性方面仍有显著提升空间，该框架为评估软件工程能力提供了可审计、可复现的新标准。",
-        "en": "- **Background**: Evaluating whether LLM agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing benchmarks focus on..."
+        "zh": "- **背景**：在多智能体大型语言模型（LLM）系统中，智能体之间频繁交换自然语言消息。当发送方和接收方共享同一模型时，理论上可以传输发送方的键值（KV）缓存以避免接收方进行冗余的预填充（prefilling）计算。 -...",
+        "en": "- **Background**: In multi-agent Large Language Model (LLM) systems, agents frequently exchange natural language messages. When sender and receiver share the same model, transferring the sender's Key-Value (KV) cache..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.34655v1",
-        "pdf": "https://arxiv.org/pdf/2612.34655v1",
+        "abs": "http://arxiv.org/abs/2612.37607v1",
+        "pdf": "https://arxiv.org/pdf/2612.37607v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.34655.md",
-        "summary_en_path": "summary_en/2026-12/2612.34655.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34655.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34655.md"
+        "summary_zh_path": "summary/2026-12/2612.37607.md",
+        "summary_en_path": "summary_en/2026-12/2612.37607.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37607.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37607.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -109,37 +100,35 @@
       }
     },
     {
-      "id": "arxiv:2612.34311",
-      "date": "2026-12-21",
-      "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+      "id": "arxiv:2612.36912",
+      "date": "2026-12-22",
+      "title": "Learning to Surpass: Training Tool-Using Agents with Anchored Feedback",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ziyi Ni",
-        "Wangzi Yao",
-        "Zhiyu Pan",
-        "Zhiwei Fang",
-        "Changping Peng",
-        "Ching Law"
+        "John Gkountouras",
+        "Fengjun Wang",
+        "Angelantonio Castelli",
+        "Satendra Kumar"
       ],
-      "institution": "Institute of Automation, Chinese Academy of Sciences; JD.com",
+      "institution": "University of Amsterdam, Booking.com",
       "summary": {
-        "zh": "MemVista 创新性地将记忆内容本身作为可学习对象，而非仅仅优化记忆架构。通过从推荐错误中自动学习领域自适应的记忆面，它有效解决了紧凑用户记忆中关键历史信息丢失的问题。实验证明，该方法在多个领域和模型上均显著优于现有基线，确立了基于错误反馈的监督内容选择在 LLM 推荐代理中的重要地位。",
-        "en": "- **Background**: In LLM-based recommendation systems, user memory is compressed into compact representations to manage serving costs. However, if useful historical information is discarded during this compression,..."
+        "zh": "本文提出了一种名为“锚定比较反馈”的新范式，有效解决了在仅有最终结果监督的情况下训练工具使用代理的难题。通过将高质量结果作为锚点，并利用比较性 LLM 评判来驱动优化，该方法不仅避免了中间轨迹推断的不确定性，还消除了评判中的表面偏差。实验结果表明，该方法在多个基准测试中显著优于现有的模仿学习方法，为从结果导向的监督中学习复杂规划任务提供了高效且可迁移的解决方案。",
+        "en": "This paper introduces \"Anchored Comparative Feedback,\" a novel paradigm that effectively addresses the challenge of training tool-using agents with only outcome-based supervision. By using high-quality results as..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.34311v1",
-        "pdf": "https://arxiv.org/pdf/2612.34311v1",
+        "abs": "http://arxiv.org/abs/2612.36912v1",
+        "pdf": "https://arxiv.org/pdf/2612.36912v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.34311.md",
-        "summary_en_path": "summary_en/2026-12/2612.34311.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34311.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34311.md"
+        "summary_zh_path": "summary/2026-12/2612.36912.md",
+        "summary_en_path": "summary_en/2026-12/2612.36912.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.36912.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.36912.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -156,34 +145,40 @@
       }
     },
     {
-      "id": "arxiv:2612.34647",
-      "date": "2026-12-21",
-      "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+      "id": "arxiv:2612.37570",
+      "date": "2026-12-22",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Kwan Hui Lim",
-        "Aldy Gunawan",
-        "Carmen Kar Hang Lee"
+        "Shengda Fan",
+        "Zihao Tang",
+        "Shengze Huang",
+        "Murong Ma",
+        "Haizhen Huang",
+        "Weiwei Deng",
+        "Yeyun Gong",
+        "Jian Jiao",
+        "Yankai Lin"
       ],
-      "institution": "Singapore University of Social Sciences, Singapore Management University",
+      "institution": "Renmin University of China, Microsoft, Zhejiang University, National University of Singapore",
       "summary": {
-        "zh": "AdaptTour 填补了 LLM 旅行规划器在“生成后”阶段的空白，提出了一种基于智能体的实时自适应控制架构。通过锁定已执行路径、重优化剩余路径以及确定性与 LLM 相结合的分工策略，有效解决了旅途中的动态干扰问题，同时保证了系统的可审计性和约束满足能力。该系统为构建更健壮、实用的 AI 旅行助手提供了新的架构范式。",
-        "en": "- **Background**: Tour recommendation has evolved into LLM-based travel planners (e.g., ItiNera, TravelAgent) that generate itineraries from natural language. However, these systems typically stop after plan generation."
+        "zh": "本文针对超长视界 LLM 智能体训练中的信用分配难题，提出了 FocalRL 方法。通过理论分析指出 GRPO 在长程任务中因历史价值偏移和后续随机性导致的缺陷，并设计了基于局部动作修复的机制。该方法利用 LLM 定位关键错误、生成修正标准并进行局部采样评估，有效 mitigated 了传统轨迹级优势的局限性。实验证明，FocalRL 在搜索和编码任务上显著提升了训练效率和最终性能，为小参数模型实现高性能长程智能体提供了新路径。",
+        "en": "- **Background**: Large Language Models (LLMs) are increasingly deployed as agents for complex tasks like deep research and software engineering, involving hundreds of interaction turns and massive contexts. Current..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.34647v1",
-        "pdf": "https://arxiv.org/pdf/2612.34647v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.37570v1",
+        "pdf": "https://arxiv.org/pdf/2612.37570v1",
+        "github": "https://github.com/microsoft/FocalRL"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.34647.md",
-        "summary_en_path": "summary_en/2026-12/2612.34647.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34647.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34647.md"
+        "summary_zh_path": "summary/2026-12/2612.37570.md",
+        "summary_en_path": "summary_en/2026-12/2612.37570.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37570.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37570.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -200,45 +195,40 @@
       }
     },
     {
-      "id": "arxiv:2612.34255",
-      "date": "2026-12-21",
-      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "id": "arxiv:2612.37194",
+      "date": "2026-12-22",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Lai Wei",
-        "Yatai Li",
-        "Junhao Zhou",
-        "Xing Wang",
-        "Jin Wang",
-        "Xiaoyu Chen",
-        "Xuerui Qiu",
-        "Xiangyu Zou",
-        "Jun Lan",
-        "Huijia Zhu",
-        "Weiqiang Wang",
-        "Yue Wang",
-        "Linghe Kong",
-        "Weiran Huang"
+        "Yufei Chen",
+        "Yukun Zhao",
+        "Lingyong Yan",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Pengjie Ren",
+        "Zhumin Chen",
+        "Maarten de Rijke",
+        "Zhaochun Ren"
       ],
-      "institution": "Hunan University, Shanghai Jiao Tong University",
+      "institution": "Shandong University, Shandong Academy of Artificial Intelligence, Baidu, University of Amsterdam, Leiden University",
       "summary": {
-        "zh": "本文引入了 VS-Code Bench，填补了多模态评估中从视觉理解到视觉生产和像素级预测的空白。研究表明，基于代码的生成方法提供了更高的可控性和可追溯性，尤其在结构化任务和精确像素操作上优于传统生成模型，但在追求极致真实感和复杂运动表现上仍有提升空间。这为未来结合代码推理与视觉生成的研究提供了新的方向和评估标准。",
-        "en": "This paper introduces VS-Code Bench, bridging the gap in multimodal evaluation from visual understanding to visual production and pixel-level prediction. The study demonstrates that code-based generation offers higher..."
+        "zh": "本文针对长程 LLM 智能体蒸馏中的探索受限和监督噪声问题，提出了 HI-OPD 方法。通过结合基于完整轨迹的事后信用和动态调整的模仿权重，该方法不仅提高了小模型的基础能力，还保留了其探索潜力。实验证明，HI-OPD 能显著提升小模型性能，甚至实现小模型超越大模型教师的效果，为低成本部署长程智能体提供了有效方案。",
+        "en": "- **Background**: Large Language Model (LLM) agents excel in long-horizon tasks, but high inference latency and costs drive the need to transfer capabilities from large models to smaller ones. On-Policy Distillation..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.34255v1",
-        "pdf": "https://arxiv.org/pdf/2612.34255v1",
+        "abs": "http://arxiv.org/abs/2612.37194v1",
+        "pdf": "https://arxiv.org/pdf/2612.37194v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.34255.md",
-        "summary_en_path": "summary_en/2026-12/2612.34255.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.34255.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.34255.md"
+        "summary_zh_path": "summary/2026-12/2612.37194.md",
+        "summary_en_path": "summary_en/2026-12/2612.37194.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37194.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37194.md"
       },
       "signals": {
         "priority_keyword": "Agent"
