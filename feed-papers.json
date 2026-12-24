@@ -1,89 +1,47 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-23T07:32:26.004209+00:00",
-  "run_date": "2026-12-22",
+  "generated_at": "2026-12-24T07:38:35.713040+00:00",
+  "run_date": "2026-12-23",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.37618",
-      "date": "2026-12-22",
-      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "id": "arxiv:2612.39236",
+      "date": "2026-12-23",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ryan Faulkner",
-        "Stanisław Szufa",
-        "Dan Hoyer",
-        "Terry Jingchen Zhang",
-        "Roland Bouffanais",
-        "Joel Z. Leibo",
-        "Zhijing Jin"
+        "A. Molaeinezhad",
+        "M. Riello",
+        "N. A. Walton",
+        "R. Daniels",
+        "F. De Angeli",
+        "E. A. González-Solares",
+        "D. Bressan",
+        "G. D'Ago",
+        "L. Smith",
+        "T. Whitmarsh",
+        "P. Burgess"
       ],
-      "institution": "University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems",
+      "institution": "University of Cambridge",
       "summary": {
-        "zh": "本文提出了 VoteSim 框架，旨在通过模拟现实世界的选举制度来解决多智能体 LLM 中的多元对齐问题。研究发现，借鉴人类民主社会的经验，采用比例代表制而非简单的多数决，能更有效地调和竞争性偏好，实现更公平、更具代表性的集体决策。这为构建符合多元价值观的 AI 系统提供了新的方法论启示。",
-        "en": "- **Background**: Faithfully representing diverse and conflicting interests is a core challenge in Multi-Agent LLMs (MA-LLMs). While simple plurality voting improves benchmark performance, it remains unclear which..."
+        "zh": "CAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。",
+        "en": "CAMSPER is an innovative governed agentic AI platform addressing knowledge fragmentation and infrastructure complexity in data-intensive science. By introducing strict governance, project memory, and multi-step..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.37618v1",
-        "pdf": "https://arxiv.org/pdf/2612.37618v1",
-        "github": "https://github.com/rfaulkner/VoteSim"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.37618.md",
-        "summary_en_path": "summary_en/2026-12/2612.37618.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37618.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37618.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.37607",
-      "date": "2026-12-22",
-      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Hung-Chun Lin",
-        "Ching-Lun Tai",
-        "Cheng-Yeh Chen",
-        "Yuan-Hsiang Lu",
-        "Raghupathy Sivakumar"
-      ],
-      "institution": "Georgia Institute of Technology",
-      "summary": {
-        "zh": "- **背景**：在多智能体大型语言模型（LLM）系统中，智能体之间频繁交换自然语言消息。当发送方和接收方共享同一模型时，理论上可以传输发送方的键值（KV）缓存以避免接收方进行冗余的预填充（prefilling）计算。 -...",
-        "en": "- **Background**: In multi-agent Large Language Model (LLM) systems, agents frequently exchange natural language messages. When sender and receiver share the same model, transferring the sender's Key-Value (KV) cache..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.37607v1",
-        "pdf": "https://arxiv.org/pdf/2612.37607v1",
+        "abs": "http://arxiv.org/abs/2612.39236v1",
+        "pdf": "https://arxiv.org/pdf/2612.39236v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.37607.md",
-        "summary_en_path": "summary_en/2026-12/2612.37607.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37607.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37607.md"
+        "summary_zh_path": "summary/2026-12/2612.39236.md",
+        "summary_en_path": "summary_en/2026-12/2612.39236.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39236.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39236.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -100,35 +58,34 @@
       }
     },
     {
-      "id": "arxiv:2612.36912",
-      "date": "2026-12-22",
-      "title": "Learning to Surpass: Training Tool-Using Agents with Anchored Feedback",
+      "id": "arxiv:2612.39727",
+      "date": "2026-12-23",
+      "title": "A harness for evaluating coding agents that build surrogate models",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "John Gkountouras",
-        "Fengjun Wang",
-        "Angelantonio Castelli",
-        "Satendra Kumar"
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
       ],
-      "institution": "University of Amsterdam, Booking.com",
+      "institution": "Purdue University",
       "summary": {
-        "zh": "本文提出了一种名为“锚定比较反馈”的新范式，有效解决了在仅有最终结果监督的情况下训练工具使用代理的难题。通过将高质量结果作为锚点，并利用比较性 LLM 评判来驱动优化，该方法不仅避免了中间轨迹推断的不确定性，还消除了评判中的表面偏差。实验结果表明，该方法在多个基准测试中显著优于现有的模仿学习方法，为从结果导向的监督中学习复杂规划任务提供了高效且可迁移的解决方案。",
-        "en": "This paper introduces \"Anchored Comparative Feedback,\" a novel paradigm that effectively addresses the challenge of training tool-using agents with only outcome-based supervision. By using high-quality results as..."
+        "zh": "本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。",
+        "en": "This paper introduces Harn, a rigorous evaluation framework for testing coding agents' ability to autonomously build scientific machine learning surrogate models. By enforcing strict isolation and blind testing, it..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.36912v1",
-        "pdf": "https://arxiv.org/pdf/2612.36912v1",
+        "abs": "http://arxiv.org/abs/2612.39727v1",
+        "pdf": "https://arxiv.org/pdf/2612.39727v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.36912.md",
-        "summary_en_path": "summary_en/2026-12/2612.36912.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.36912.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.36912.md"
+        "summary_zh_path": "summary/2026-12/2612.39727.md",
+        "summary_en_path": "summary_en/2026-12/2612.39727.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39727.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39727.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -145,90 +102,178 @@
       }
     },
     {
-      "id": "arxiv:2612.37570",
-      "date": "2026-12-22",
-      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "id": "arxiv:2612.39241",
+      "date": "2026-12-23",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Shengda Fan",
-        "Zihao Tang",
-        "Shengze Huang",
-        "Murong Ma",
-        "Haizhen Huang",
-        "Weiwei Deng",
-        "Yeyun Gong",
-        "Jian Jiao",
-        "Yankai Lin"
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
       ],
-      "institution": "Renmin University of China, Microsoft, Zhejiang University, National University of Singapore",
+      "institution": "University of Illinois Urbana-Champaign",
       "summary": {
-        "zh": "本文针对超长视界 LLM 智能体训练中的信用分配难题，提出了 FocalRL 方法。通过理论分析指出 GRPO 在长程任务中因历史价值偏移和后续随机性导致的缺陷，并设计了基于局部动作修复的机制。该方法利用 LLM 定位关键错误、生成修正标准并进行局部采样评估，有效 mitigated 了传统轨迹级优势的局限性。实验证明，FocalRL 在搜索和编码任务上显著提升了训练效率和最终性能，为小参数模型实现高性能长程智能体提供了新路径。",
-        "en": "- **Background**: Large Language Models (LLMs) are increasingly deployed as agents for complex tasks like deep research and software engineering, involving hundreds of interaction turns and massive contexts. Current..."
+        "zh": "本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。",
+        "en": "This paper addresses the challenges LLM agents face in adhering to complex domain policies by proposing SteerGen. By designing the decidable WO-TDL policy language, it overcomes the limitations of existing methods..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.37570v1",
-        "pdf": "https://arxiv.org/pdf/2612.37570v1",
-        "github": "https://github.com/microsoft/FocalRL"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.37570.md",
-        "summary_en_path": "summary_en/2026-12/2612.37570.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37570.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37570.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.37194",
-      "date": "2026-12-22",
-      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Yufei Chen",
-        "Yukun Zhao",
-        "Lingyong Yan",
-        "Shuaiqiang Wang",
-        "Dawei Yin",
-        "Pengjie Ren",
-        "Zhumin Chen",
-        "Maarten de Rijke",
-        "Zhaochun Ren"
-      ],
-      "institution": "Shandong University, Shandong Academy of Artificial Intelligence, Baidu, University of Amsterdam, Leiden University",
-      "summary": {
-        "zh": "本文针对长程 LLM 智能体蒸馏中的探索受限和监督噪声问题，提出了 HI-OPD 方法。通过结合基于完整轨迹的事后信用和动态调整的模仿权重，该方法不仅提高了小模型的基础能力，还保留了其探索潜力。实验证明，HI-OPD 能显著提升小模型性能，甚至实现小模型超越大模型教师的效果，为低成本部署长程智能体提供了有效方案。",
-        "en": "- **Background**: Large Language Model (LLM) agents excel in long-horizon tasks, but high inference latency and costs drive the need to transfer capabilities from large models to smaller ones. On-Policy Distillation..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.37194v1",
-        "pdf": "https://arxiv.org/pdf/2612.37194v1",
+        "abs": "http://arxiv.org/abs/2612.39241v1",
+        "pdf": "https://arxiv.org/pdf/2612.39241v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.37194.md",
-        "summary_en_path": "summary_en/2026-12/2612.37194.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.37194.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.37194.md"
+        "summary_zh_path": "summary/2026-12/2612.39241.md",
+        "summary_en_path": "summary_en/2026-12/2612.39241.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39241.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39241.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.39625",
+      "date": "2026-12-23",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao",
+        "Xuanang Gao",
+        "Zhangxuan Gu",
+        "Yuan Guo",
+        "Weitong Huang",
+        "Jianrong Jiang",
+        "Runze Li",
+        "Changle Qu",
+        "Shuheng Shen",
+        "Xinyan Shi",
+        "Minghao Tang",
+        "Qiao Tong",
+        "Guoqing Wang",
+        "Wei Wang",
+        "Xiaofeng Wu",
+        "Hexiong Yang",
+        "Changshuo Zhang",
+        "Yunzhu Zhang",
+        "Beitong Zhou",
+        "Jing Zhou",
+        "Shiwen Cui",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Yanrui Du",
+        "Yue Fang",
+        "Zichun Guo",
+        "Chunya Liu",
+        "Yuxuan Liu",
+        "Jianan Ma",
+        "Hongliang Mao",
+        "Yuqi Qing",
+        "Shuo Shao",
+        "Wujun Shi",
+        "Yuhao Sun",
+        "Qiwen Wang",
+        "Ming Wen",
+        "Jialin Wu",
+        "Zhuoer Xu",
+        "Zihan Yan",
+        "Kun Yang",
+        "Sibo Yi",
+        "Shenglin Yin",
+        "Yitong Zhang",
+        "Zhe Zhao",
+        "Jinzhen Lin",
+        "Nanjun Yu",
+        "Wenliang Zeng",
+        "Lianrun Zhang",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "institution": "Ant Group",
+      "summary": {
+        "zh": "Agent-Venus 通过创新的递归自我改进机制和精细化的安全后训练策略，成功在紧凑型 MoE 模型上实现了能力与安全的双重突破。它不仅解决了传统安全对齐带来的能力退化问题，还通过大幅减少生成 token 提升了推理效率，为高效、安全的自主智能体部署提供了新的范式。",
+        "en": "- **Background**: As LLMs evolve into autonomous agents capable of tool use, command execution, and desktop navigation, advancing both capability and safety at compact model scales remains a significant challenge. -..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.39625v1",
+        "pdf": "https://arxiv.org/pdf/2612.39625v1",
+        "github": "https://github.com/inclusionAI/Agent-Venus"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.39625.md",
+        "summary_en_path": "summary_en/2026-12/2612.39625.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39625.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39625.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.39379",
+      "date": "2026-12-23",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Yaoxin Wu",
+        "Yue Yu",
+        "Hexiang Li",
+        "Jie Gao",
+        "Yingqian Zhang",
+        "Zhiyuan Liu"
+      ],
+      "institution": "Eindhoven University of Technology, Delft University of Technology, Southeast University",
+      "summary": {
+        "zh": "本文提出了一种基于决策合约的多智能体协作框架，有效解决了多城市旅行规划中跨领域决策耦合导致的可行性难题。通过分离语义推理与确定性执行，并引入跨域协调器进行全局指导与合约调和，该方法显著提升了复杂约束下的规划成功率，特别是在处理需要回溯修改的冲突场景时表现优异。",
+        "en": "- **Background**: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring joint feasibility of mobility, accommodation, and activity choices under temporal, spatial, budget, and..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.39379v1",
+        "pdf": "https://arxiv.org/pdf/2612.39379v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.39379.md",
+        "summary_en_path": "summary_en/2026-12/2612.39379.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39379.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39379.md"
       },
       "signals": {
         "priority_keyword": "Agent"

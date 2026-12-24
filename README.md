@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.23_07:32-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.24_07:38-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月23日 07:32</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月24日 07:38</sub></summary>
 <br>
 
-- Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs 
-- AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference 
-- Learning to Surpass: Training Tool-Using Agents with Anchored Feedback 
-- Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning 
-- HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent 
+- CAMSPER: a governed agentic AI platform for data-intensive science 
+- A harness for evaluating coding agents that build surrogate models 
+- Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies 
+- Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence 
+- Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-23</span> | **CAMSPER: a governed agentic AI platform for data-intensive science**<br><sub>机构: University of Cambridge<br>CAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39236v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39236.md)  |
+| <span style='display: inline-block; width: 42px;'>12-23</span> | **A harness for evaluating coding agents that build surrogate models**<br><sub>机构: Purdue University<br>本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39727v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39727.md)  |
+| <span style='display: inline-block; width: 42px;'>12-23</span> | **Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies**<br><sub>机构: University of Illinois Urbana-Champaign<br>本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39241v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39241.md)  |
+| <span style='display: inline-block; width: 42px;'>12-23</span> | **Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**<br><sub>机构: Ant Group<br>Agent-Venus 通过创新的递归自我改进机制和精细化的安全后训练策略，成功在紧凑型 MoE 模型上实现了能力与安全的双重突破。它不仅解决了传统安全对齐带来的能力退化问题，还通过大幅减少生成 token 提升了推理效率，为高效、安全的自主智能体部署提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39625v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39625.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/inclusionAI/Agent-Venus)</div> |
+| <span style='display: inline-block; width: 42px;'>12-23</span> | **Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning**<br><sub>机构: Eindhoven University of Technology, Delft University of Technology, Southeast University<br>本文提出了一种基于决策合约的多智能体协作框架，有效解决了多城市旅行规划中跨领域决策耦合导致的可行性难题。通过分离语义推理与确定性执行，并引入跨域协调器进行全局指导与合约调和，该方法显著提升了复杂约束下的规划成功率，特别是在处理需要回溯修改的冲突场景时表现优异。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39379v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39379.md)  |
 | <span style='display: inline-block; width: 42px;'>12-22</span> | **Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs**<br><sub>机构: University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems<br>本文提出了 VoteSim 框架，旨在通过模拟现实世界的选举制度来解决多智能体 LLM 中的多元对齐问题。研究发现，借鉴人类民主社会的经验，采用比例代表制而非简单的多数决，能更有效地调和竞争性偏好，实现更公平、更具代表性的集体决策。这为构建符合多元价值观的 AI 系统提供了新的方法论启示。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.37618v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.37618.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/rfaulkner/VoteSim)</div> |
 | <span style='display: inline-block; width: 42px;'>12-22</span> | **AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference**<br><sub>机构: Georgia Institute of Technology<br>## 文章做了什么 - **背景**：在多智能体大型语言模型（LLM）系统中，智能体之间频繁交换自然语言消息。当发送方和接收方共享同一模型时，理论上可以传输发送方的键值（KV）缓存以避免接收方进行冗余的预填充（prefilling）计算。 - **已有的工作为什么解决不了**：现有的KV缓存移交方法面临两个主要问题。首先，KV状态是上下文依赖的，发送方的缓存与接收方在其特定上下文（如不同的角色指令、历史对话）下生成的缓存不匹配，直接导入会导致预测偏差。其次，接收方在解码过程中可能只需要消息的一部分，但现有方法（如CacheBlend, RelayCaching, KVCOMM）在决定哪些令牌需要重新计算以及哪些缓存条目需要保留在内存中时，往往需要高昂的计算开销或巨大的额外内存占用（如KVCOMM需要约24 GiB的持久锚点池），无法同时优化接收方的首字延迟（TTFT）和内存使用。 ## 文章的核心贡献点 - **提出了一个 AttuneKV**：这是一种接收方感知的KV缓存移交方法，旨在通过高效的资源决策，使接收方的TTFT和内存占用均低于密集预填充（dense prefill）。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.37607v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.37607.md)  |
 | <span style='display: inline-block; width: 42px;'>12-22</span> | **Learning to Surpass: Training Tool-Using Agents with Anchored Feedback**<br><sub>机构: University of Amsterdam, Booking.com<br>本文提出了一种名为“锚定比较反馈”的新范式，有效解决了在仅有最终结果监督的情况下训练工具使用代理的难题。通过将高质量结果作为锚点，并利用比较性 LLM 评判来驱动优化，该方法不仅避免了中间轨迹推断的不确定性，还消除了评判中的表面偏差。实验结果表明，该方法在多个基准测试中显著优于现有的模仿学习方法，为从结果导向的监督中学习复杂规划任务提供了高效且可迁移的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.36912v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.36912.md)  |

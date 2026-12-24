@@ -1,100 +1,53 @@
 {
   "schema_version": "v1",
-  "generated_at": "2026-12-23T07:32:26.004209+00:00",
-  "run_date": "2026-12-22",
+  "generated_at": "2026-12-24T07:38:35.713040+00:00",
+  "run_date": "2026-12-23",
   "items": [
     {
       "schema_version": "v1",
-      "paper_id": "2612.37618",
-      "date": "2026-12-22",
-      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "paper_id": "2612.39236",
+      "date": "2026-12-23",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
       "authors": [
-        "Ryan Faulkner",
-        "Stanisław Szufa",
-        "Dan Hoyer",
-        "Terry Jingchen Zhang",
-        "Roland Bouffanais",
-        "Joel Z. Leibo",
-        "Zhijing Jin"
+        "A. Molaeinezhad",
+        "M. Riello",
+        "N. A. Walton",
+        "R. Daniels",
+        "F. De Angeli",
+        "E. A. González-Solares",
+        "D. Bressan",
+        "G. D'Ago",
+        "L. Smith",
+        "T. Whitmarsh",
+        "P. Burgess"
       ],
-      "abstract": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
+      "abstract": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scientific tools and computing jobs, and support software development, using models on our own processors, in the Zenith LLM library provided by the Research Computing Services of the University of Cambridge and from commercial providers. Project knowledge is drawn from repositories, documents and team discussions, and models are managed in a Model Studio. Agents work across the projects a user belongs to, and the platform improves through reviewed project memory and lessons. They work within a project-defined governance framework that controls which knowledge, models and tools are available to each user, and records what was done. The platform is reached through web, command-line and embedded interfaces. Originally developed for large astronomical surveys, it is now being deployed by several data-intensive scientific projects, including multidisciplinary work in cancer research. We describe its main capabilities, current research deployments and an evaluation of what project knowledge and tools add to a model.",
       "links": {
-        "abs": "http://arxiv.org/abs/2612.37618v1",
-        "pdf": "https://arxiv.org/pdf/2612.37618v1",
-        "github": "https://github.com/rfaulkner/VoteSim",
-        "blog": null
-      },
-      "institution": "University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems",
-      "category_key": "agent",
-      "category_alias": "Agent",
-      "category_display": {
-        "zh": "Agent",
-        "en": "Agent"
-      },
-      "summary_cn": "## 文章做了什么\n- **背景**：在多智能体大语言模型（MA-LLMs）中，如何忠实代表多元化的利益和相互冲突的观点是一个核心挑战。虽然简单的多数投票已被证明能提升基准性能，但在需要综合多样化观点以实现“多元对齐”的场景下，尚不清楚哪种集体决策机制最能调和竞争性偏好。\n- **已有工作为什么解决不了**：现有的研究多集中于简单的单一候选人选举或多数投票机制。然而，社会选择理论指出，单一候选人选举在偏好匹配上存在局限性（如阿罗不可能定理），且容易忽视少数群体的利益，导致潜在的社会危害。因此，仅靠简单的投票无法有效解决复杂的多元偏好对齐问题，需要引入更精细的比例代表机制。\n\n## 文章的核心贡献点\n- **提出了一个 VoteSim 框架**：这是一个用于模拟各种选举制度、社会政治话题以及多样化个性化选民 LLM 智能体的框架。\n- **挑战1：如何在多智能体系统中建模和综合相互冲突的多元化偏好？**\n  - **难点**：不同智能体持有基于不同人设的 conflicting viewpoints，简单的聚合方法（如平均或多数决）会抹杀少数派声音，导致代表性偏差。\n  - **解决方法**：论文引入了多种真实的选举制度（特别是比例代表制），通过模拟政党根据选民偏好制定政策、选民排序投票、议会分配席位及立法审议的全过程，从而在系统层面实现更公平的偏好综合。\n- **挑战2：缺乏评估不同集体决策机制在 LLM 多元对齐中效果的标准框架。**\n  - **难点**：以往研究缺乏将现实世界复杂的立法程序与 LLM 行为相结合的系统性实验平台，难以量化不同选举制度对最终政策满意度的影响。\n  - **解决方法**：VoteSim 结合了丰富的人设数据集和社会政治议题，生成社会政策并通过 deliberation（审议）过程，让投票智能体对政策进行排序，从而实证分析不同选举制度满足群体偏好的能力。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：VoteSim 框架包含六个阶段：收集个性化选民偏好、政党根据平台和选民偏好制定政策、选民对政党政策进行排序投票、根据不同选举制度分配议会席位、当选机构提出并投票表决法案、选民对最终法案进行偏好排序。代码已开源。\n- **Evaluation 结果**：详细的实证分析表明，在重要的社会政治问题上，多智能体 LLM 的多元对齐通过**比例选举代表制（Proportional Electoral Representation）**效果最佳。\n- **对比**：与简单的多数投票或单一候选人选举相比，比例代表制更能反映人类社会多党制下的结果，更好地平衡了多数派与少数派的利益，减少了因代表性不足带来的社会危害风险。\n\n#### 总结\n本文提出了 VoteSim 框架，旨在通过模拟现实世界的选举制度来解决多智能体 LLM 中的多元对齐问题。研究发现，借鉴人类民主社会的经验，采用比例代表制而非简单的多数决，能更有效地调和竞争性偏好，实现更公平、更具代表性的集体决策。这为构建符合多元价值观的 AI 系统提供了新的方法论启示。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Faithfully representing diverse and conflicting interests is a core challenge in Multi-Agent LLMs (MA-LLMs). While simple plurality voting improves benchmark performance, it remains unclear which collective decision-making mechanisms best reconcile competing preferences for \"pluralistic alignment.\"\n- **Why Existing Work Falls Short**: Prior work largely focuses on simple plurality or single-candidate elections. However, social choice theory highlights limitations in these methods (e.g., Arrow's Impossibility Theorem), noting they often fail to match preferences accurately and can marginalize minority groups, leading to potential social harm. Thus, simple voting is insufficient for complex pluralistic alignment.\n\n## Core Contributions\n- **Proposed VoteSim Framework**: A framework to simulate a wide range of electoral systems, sociopolitical topics, and diverse personalized voter LLM agents.\n- **Challenge 1: How to model and synthesize conflicting pluralistic preferences in multi-agent systems?**\n  - **Difficulty**: Agents hold conflicting viewpoints based on diverse personas; simple aggregation methods (like averaging or majority rule) erase minority voices, causing representation bias.\n  - **Solution**: The paper introduces various real-world electoral systems (especially Proportional Representation). It simulates a full legislative process: parties craft policies based on voter preferences, voters rank policies, seats are allocated, and laws are deliberated, achieving fairer preference synthesis at the system level.\n- **Challenge 2: Lack of a standard framework to evaluate different collective decision mechanisms in LLM pluralistic alignment.**\n  - **Difficulty**: Previous studies lacked a systematic platform combining real-world legislative procedures with LLM behaviors, making it hard to quantify the impact of electoral systems on policy satisfaction.\n  - **Solution**: VoteSim integrates rich persona datasets and sociopolitical issues to generate policies through deliberation. Voting agents rank policies, allowing empirical analysis of how different electoral systems satisfy group preferences.\n\n## Implementation and Evaluation\n- **Implementation**: VoteSim operates in six phases: collecting voter preferences, party policy crafting, voter ranking, seat allocation via electoral systems, legislative voting, and final voter ranking of bills. Code is open-sourced.\n- **Evaluation Results**: Detailed empirical analysis reveals that **Proportional Electoral Representation** best achieves pluralistic alignment in MA-LLMs on important sociopolitical issues.\n- **Comparison**: Compared to simple majority voting or single-candidate elections, proportional representation better reflects outcomes in human multi-party systems, balancing majority and minority interests and reducing risks associated with under-representation.\n\n## 4. Conclusion\nThis paper presents VoteSim to address pluralistic alignment in MA-LLMs by simulating real-world electoral systems. The study finds that adopting Proportional Representation, rather than simple majority rule, more effectively reconciles competing preferences, leading to fairer and more representative collective decisions. This offers new methodological insights for building AI systems aligned with diverse values.",
-      "render_excerpt": "机构: University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems<br>本文提出了 VoteSim 框架，旨在通过模拟现实世界的选举制度来解决多智能体 LLM 中的多元对齐问题。研究发现，借鉴人类民主社会的经验，采用比例代表制而非简单的多数决，能更有效地调和竞争性偏好，实现更公平、更具代表性的集体决策。这为构建符合多元价值观的 AI 系统提供了新的方法论启示。",
-      "render_excerpt_en": "Institution: University of Toronto, Vector Institute, Google DeepMind, University of Geneva, Societal Dynamics, Max Planck Institute for Intelligent Systems<br>## 1. What the Paper Does - **Background**: Faithfully representing diverse and conflicting interests is a core challenge in Multi-Agent LLMs (MA-LLMs). While simple plurality voting improves benchmark performance, it remains unclear which collective decision-making mechanisms best reconcile competing preferences for \"pluralistic alignment.\" - **Why Existing Work Falls Short**: Prior work largely focuses on simple plurality or single-candidate elections.",
-      "source_discovery": {
-        "source": "arxiv",
-        "query": "Agent",
-        "captured_at": "2026-12-22T18:08:57Z"
-      },
-      "source_summary": {
-        "provider": "dashscope-compatible",
-        "model": "qwen3.6-plus",
-        "captured_at": "2026-12-22"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "paper_id": "2612.37607",
-      "date": "2026-12-22",
-      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-      "authors": [
-        "Hung-Chun Lin",
-        "Ching-Lun Tai",
-        "Cheng-Yeh Chen",
-        "Yuan-Hsiang Lu",
-        "Raghupathy Sivakumar"
-      ],
-      "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring both receiver time to first token (TTFT) and memory below dense prefill. AttuneKV forwards only the first receiver-side token after the message, before any recomputation. Its layerwise attention ranks message positions for recomputation, while the attention-output change induced by removing each entry ranks positions for retention. The same observation supports both decisions without forwarding the incoming message positions for selection or maintaining a persistent KV reference pool. At 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend. It also reduces KV-handoff memory by 2.0x relative to dense prefill, CacheBlend, and RelayCaching (0.75 vs. 1.50 GiB of message KV), and it avoids the persistent anchor pool of KVCOMM, which occupies about 24 GiB. On a long-message workload of about 10K input tokens, it reaches 76.95% accuracy against 77.10% for dense prefill, and across math problem solving, broad-domain knowledge evaluation, and code generation, the largest drop relative to dense prefill is 3.56 pp.",
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.37607v1",
-        "pdf": "https://arxiv.org/pdf/2612.37607v1",
+        "abs": "http://arxiv.org/abs/2612.39236v1",
+        "pdf": "https://arxiv.org/pdf/2612.39236v1",
         "github": null,
         "blog": null
       },
-      "institution": "Georgia Institute of Technology",
+      "institution": "University of Cambridge",
       "category_key": "agent",
       "category_alias": "Agent",
       "category_display": {
         "zh": "Agent",
         "en": "Agent"
       },
-      "summary_cn": "## 文章做了什么\n- **背景**：在多智能体大型语言模型（LLM）系统中，智能体之间频繁交换自然语言消息。当发送方和接收方共享同一模型时，理论上可以传输发送方的键值（KV）缓存以避免接收方进行冗余的预填充（prefilling）计算。\n- **已有的工作为什么解决不了**：现有的KV缓存移交方法面临两个主要问题。首先，KV状态是上下文依赖的，发送方的缓存与接收方在其特定上下文（如不同的角色指令、历史对话）下生成的缓存不匹配，直接导入会导致预测偏差。其次，接收方在解码过程中可能只需要消息的一部分，但现有方法（如CacheBlend, RelayCaching, KVCOMM）在决定哪些令牌需要重新计算以及哪些缓存条目需要保留在内存中时，往往需要高昂的计算开销或巨大的额外内存占用（如KVCOMM需要约24 GiB的持久锚点池），无法同时优化接收方的首字延迟（TTFT）和内存使用。\n\n## 文章的核心贡献点\n- **提出了一个 AttuneKV**：这是一种接收方感知的KV缓存移交方法，旨在通过高效的资源决策，使接收方的TTFT和内存占用均低于密集预填充（dense prefill）。\n- **挑战1：如何高效决定哪些位置需要重新计算以修正上下文差异？**\n    - **难点**：选择性重计算可以减少开销，但确定哪些令牌需要重计算本身可能需要处理大量消息位置，导致额外的延迟。\n    - **解决方法**：AttuneKV利用分层注意力机制对消息位置进行排名，识别出对上下文变化最敏感的位置进行重计算，而无需转发 incoming message positions 进行选择。\n- **挑战2：如何决定保留哪些传输进来的KV条目以节省内存？**\n    - **难点**：接收方可能不需要全部消息，盲目保留所有KV条目会浪费内存，而随意丢弃可能影响精度。\n    - **解决方法**：通过观察移除每个条目引起的注意力输出变化来对位置进行排名，从而决定保留哪些条目。这种方法与重计算决策基于相同的观察，无需维护持久的KV参考池。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **性能对比**：在12,288个传入令牌的情况下，AttuneKV相比密集预填充实现了2.92倍的TTFT加速，比RelayCaching快1.45倍，比CacheBlend快1.12倍。\n- **内存效率**：AttuneKV将KV移交内存减少了2.0倍（0.75 GiB vs 1.50 GiB），相较于密集预填充、CacheBlend和RelayCaching。此外，它避免了KVCOMM所需的约24 GiB持久锚点池。\n- **准确性**：在约10K输入令牌的长消息工作负载上，AttuneKV的准确率为76.95%，略低于密集预填充的77.10%。在数学问题解决、广泛领域知识评估和代码生成任务中，相对于密集预填充的最大精度下降仅为3.56个百分点。\n\n## 总结\nAttuneKV通过引入一种新颖的接收方感知KV缓存移交机制，有效解决了多智能体LLM系统中的上下文不匹配和资源效率问题。它利用分层注意力排名和注意力输出变化分析，同时优化了重计算位置和缓存保留策略，无需额外的选择数据传输或庞大的参考池。实验结果表明，AttuneKV在显著降低首字延迟和内存占用的同时，保持了与密集预填充相当的准确性，优于现有的RelayCaching、CacheBlend和KVCOMM等方法。",
-      "summary_en": "## What the Paper Does\n- **Background**: In multi-agent Large Language Model (LLM) systems, agents frequently exchange natural language messages. When sender and receiver share the same model, transferring the sender's Key-Value (KV) cache offers an opportunity to avoid redundant prefilling computations at the receiver.\n- **Why Existing Work Falls Short**: Existing KV handoff methods face two main issues. First, KV states are context-dependent; the sender's cache mismatches the receiver's specific context (e.g., different role instructions, history), leading to prediction deviations if imported directly. Second, receivers may only need part of the message, but current methods (like CacheBlend, RelayCaching, KVCOMM) incur high computational overhead or massive memory costs (e.g., KVCOMM's ~24 GiB anchor pool) when deciding which tokens to recompute and which cache entries to retain, failing to optimize both Time to First Token (TTFT) and memory usage simultaneously.\n\n## Core Contributions\n- **Proposed AttuneKV**: A receiver-aware KV handoff method designed to efficiently reduce both receiver TTFT and memory usage below that of dense prefill.\n- **Challenge 1: How to efficiently decide which positions require recomputation to correct context mismatch?**\n    - **Difficulty**: Selective recomputation saves cost, but identifying which tokens need it can itself require processing many message positions, adding latency.\n    - **Solution**: AttuneKV uses layerwise attention to rank message positions for recomputation, identifying those most sensitive to context changes without forwarding incoming message positions for selection.\n- **Challenge 2: How to decide which transferred KV entries to retain to save memory?**\n    - **Difficulty**: Retaining all KV entries wastes memory as the receiver may not need the full message, while arbitrary deletion harms accuracy.\n    - **Solution**: It ranks positions for retention based on the change in attention output induced by removing each entry. This decision leverages the same observation as the recomputation strategy, eliminating the need for a persistent KV reference pool.\n\n## Implementation, Deployment, and Evaluation Results\n- **Performance Comparison**: With 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend.\n- **Memory Efficiency**: AttuneKV reduces KV-handoff memory by 2.0x compared to dense prefill, CacheBlend, and RelayCaching (0.75 GiB vs. 1.50 GiB). It also avoids the ~24 GiB persistent anchor pool required by KVCOMM.\n- **Accuracy**: On a long-message workload (~10K input tokens), AttuneKV achieves 76.95% accuracy, compared to 77.10% for dense prefill. Across math problem solving, broad-domain knowledge evaluation, and code generation, the largest accuracy drop relative to dense prefill is only 3.56 percentage points.\n\n## Summary\nAttuneKV effectively addresses context mismatch and resource efficiency issues in multi-agent LLM systems through a novel receiver-aware KV cache handoff mechanism. By leveraging layerwise attention ranking and attention output change analysis, it simultaneously optimizes recomputation locations and cache retention strategies without additional data transmission for selection or large reference pools. Experimental results demonstrate that AttuneKV significantly reduces TTFT and memory usage while maintaining accuracy comparable to dense prefill, outperforming existing methods like RelayCaching, CacheBlend, and KVCOMM.",
-      "render_excerpt": "机构: Georgia Institute of Technology<br>## 文章做了什么 - **背景**：在多智能体大型语言模型（LLM）系统中，智能体之间频繁交换自然语言消息。当发送方和接收方共享同一模型时，理论上可以传输发送方的键值（KV）缓存以避免接收方进行冗余的预填充（prefilling）计算。 - **已有的工作为什么解决不了**：现有的KV缓存移交方法面临两个主要问题。首先，KV状态是上下文依赖的，发送方的缓存与接收方在其特定上下文（如不同的角色指令、历史对话）下生成的缓存不匹配，直接导入会导致预测偏差。其次，接收方在解码过程中可能只需要消息的一部分，但现有方法（如CacheBlend, RelayCaching, KVCOMM）在决定哪些令牌需要重新计算以及哪些缓存条目需要保留在内存中时，往往需要高昂的计算开销或巨大的额外内存占用（如KVCOMM需要约24 GiB的持久锚点池），无法同时优化接收方的首字延迟（TTFT）和内存使用。 ## 文章的核心贡献点 - **提出了一个 AttuneKV**：这是一种接收方感知的KV缓存移交方法，旨在通过高效的资源决策，使接收方的TTFT和内存占用均低于密集预填充（dense prefill）。",
-      "render_excerpt_en": "Institution: Georgia Institute of Technology<br>## What the Paper Does - **Background**: In multi-agent Large Language Model (LLM) systems, agents frequently exchange natural language messages. When sender and receiver share the same model, transferring the sender's Key-Value (KV) cache offers an opportunity to avoid redundant prefilling computations at the receiver. - **Why Existing Work Falls Short**: Existing KV handoff methods face two main issues.",
+      "summary_cn": "## 文章做了什么\n- **背景**：现代科学研究日益依赖于庞大的数据、代码和文档库。特别是在大型科学调查（如天文学巡天）中，团队协作涉及大量未公开或受访问控制的知识（如技术决策记录、管道运维知识）。虽然现有的编码助手在仓库内表现良好，但难以跨越项目边界整合分散的隐性知识和基础设施管理。\n- **已有工作的局限**：现有工具如 ToolUniverse 主要关注生物医学领域的工具调用，缺乏对多模态项目上下文（文档、讨论、代码）的深度整合；AquiLLM 等 RAG 系统虽能检索研究材料，但缺乏对复杂多步工作流的规划能力、严格的治理框架以及对计算基础设施的直接操作能力。它们通常无法在受控的治理环境下，同时服务于数据科学家和基础设施工程师。\n\n## 文章的核心贡献点\n- **提出了一个名为 CAMSPER（Cambridge Scientific Platform for Exploration and Research）的治理型代理 AI 平台**，专为数据密集型科学研究设计，集成了模型管理、项目记忆和多步任务规划。\n- **挑战1：如何在确保数据安全与合规的前提下，让 AI 代理访问并利用分散且敏感的项目隐性知识？**\n  - **难点**：科学知识往往存在于非结构化的文档、团队讨论和受控的代码库中，直接开放给 LLM 存在泄露风险且难以结构化。\n  - **解决方案**：CAMSPER 引入了“项目定义的治理框架”，严格控制每个用户可访问的知识、模型和工具，并通过“Model Studio”统一管理模型。它从存储库、文档和团队讨论中提取项目知识，形成经过审查的“项目记忆”，使代理能在安全边界内推理和利用这些上下文。\n- **挑战2：如何让 AI 代理不仅进行信息查询，还能实际执行复杂的科学计算任务和基础设施运维？**\n  - **难点**：科学研究不仅需要回答问题，还需要运行具体的科学工具、提交计算作业和维护服务，这要求代理具备长程规划和工具执行能力。\n  - **解决方案**：CAMSPER 代理能够规划多步骤工作流，直接调用科学工具和计算作业，并支持软件开发。它利用 Zenith LLM 库中的本地或商业模型，结合工具调用能力，实现了从代码编写到实际计算任务执行的全流程自动化，并通过 Web、命令行和嵌入式接口提供服务。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：CAMSPER 最初为大型天文调查开发，目前正部署于多个数据密集型科学项目中，包括癌症研究的多学科工作。平台提供 Web、命令行和嵌入式接口，支持跨项目协作。\n- **评估结果**：论文评估了项目知识和工具对模型性能的提升作用。结果显示，接入项目特定的知识库和工具后，代理在处理复杂科学查询和执行任务时的准确性和效率显著高于通用基线模型。\n- **与相关工作对比**：\n  - 相比 **ToolUniverse**，CAMSPER 更强调治理框架和跨领域（从天文到生物医学）的基础设施运维能力，而不仅仅是工具发现。\n  - 相比 **AquiLLM** 和 **ESOFinder**，CAMSPER 不仅提供 RAG 检索，还具备主动规划和执行能力（Agentic），并能管理计算资源，适用于更广泛的工程和数据科学任务。\n\n#### 总结\nCAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: Modern science relies on vast amounts of data, code, and documentation. In large scientific surveys (e.g., astronomy), collaboration involves significant unpublished or access-controlled knowledge (technical decisions, pipeline operations). While coding assistants work well within repositories, they struggle to integrate dispersed tacit knowledge and manage infrastructure across project boundaries.\n- **Limitations of Existing Work**: Tools like ToolUniverse focus on tool invocation in biomedical research but lack deep integration of multi-modal project context. RAG systems like AquiLLM retrieve research materials but lack complex workflow planning, strict governance, and direct infrastructure operation capabilities. They often fail to serve both data scientists and infrastructure engineers within a controlled environment.\n\n## Core Contributions\n- **Proposed CAMSPER (Cambridge Scientific Platform for Exploration and Research)**, a governed agentic AI platform designed for data-intensive scientific research, integrating model management, project memory, and multi-step task planning.\n- **Challenge 1: How to enable AI agents to access and utilize dispersed, sensitive project tacit knowledge while ensuring data security and compliance?**\n  - **Difficulty**: Scientific knowledge is scattered across unstructured documents, discussions, and controlled codebases, posing leakage risks and structural challenges for LLMs.\n  - **Solution**: CAMSPER introduces a \"project-defined governance framework\" that strictly controls access to knowledge, models, and tools. It extracts project knowledge from repositories and discussions into reviewed \"project memory,\" allowing agents to reason within safe boundaries via a managed \"Model Studio.\"\n- **Challenge 2: How to enable AI agents to execute complex scientific computing tasks and infrastructure maintenance, not just answer questions?**\n  - **Difficulty**: Scientific research requires running specific tools, submitting compute jobs, and maintaining services, demanding long-horizon planning and execution capabilities.\n  - **Solution**: CAMSPER agents plan multi-step workflows, directly invoke scientific tools and compute jobs, and support software development. Leveraging the Zenith LLM library, it automates the full lifecycle from coding to execution, accessible via Web, CLI, and embedded interfaces.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: Originally developed for large astronomical surveys, CAMSPER is now deployed in multiple data-intensive projects, including multidisciplinary cancer research. It offers Web, CLI, and embedded interfaces for cross-project collaboration.\n- **Evaluation Results**: The paper evaluates the impact of project knowledge and tools on model performance. Results show that agents equipped with project-specific knowledge and tools significantly outperform generic baselines in accuracy and efficiency for complex scientific queries and task execution.\n- **Comparison with Related Work**:\n  - Compared to **ToolUniverse**, CAMSPER emphasizes governance and infrastructure operations across domains (astronomy to biomedicine), rather than just tool discovery.\n  - Compared to **AquiLLM** and **ESOFinder**, CAMSPER goes beyond RAG retrieval by offering active planning and execution (Agentic) capabilities and compute resource management, suitable for broader engineering and data science tasks.\n\n#### Summary\nCAMSPER is an innovative governed agentic AI platform addressing knowledge fragmentation and infrastructure complexity in data-intensive science. By introducing strict governance, project memory, and multi-step planning, it extends LLM capabilities to actual scientific workflows and infrastructure operations. Its initial deployments in astronomy and cancer research demonstrate its potential to enhance research efficiency and data security, offering a valuable reference for future scientific AI platforms.",
+      "render_excerpt": "机构: University of Cambridge<br>CAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。",
+      "render_excerpt_en": "Institution: University of Cambridge<br>CAMSPER is an innovative governed agentic AI platform addressing knowledge fragmentation and infrastructure complexity in data-intensive science. By introducing strict governance, project memory, and multi-step planning, it extends LLM capabilities to actual scientific workflows and infrastructure operations. Its initial deployments in astronomy and cancer research demonstrate its potential to enhance research efficiency and data security, offering a valuable reference for future scientific AI platforms.",
       "source_discovery": {
         "source": "arxiv",
         "query": "Agent",
-        "captured_at": "2026-12-22T18:01:23Z"
+        "captured_at": "2026-12-23T14:49:20Z"
       },
       "source_summary": {
         "provider": "dashscope-compatible",
         "model": "qwen3.6-plus",
-        "captured_at": "2026-12-22"
+        "captured_at": "2026-12-23"
       },
       "provenance": {
         "institution": "dashscope|pdf-first-page-hint",
@@ -109,42 +62,41 @@
     },
     {
       "schema_version": "v1",
-      "paper_id": "2612.36912",
-      "date": "2026-12-22",
-      "title": "Learning to Surpass: Training Tool-Using Agents with Anchored Feedback",
+      "paper_id": "2612.39727",
+      "date": "2026-12-23",
+      "title": "A harness for evaluating coding agents that build surrogate models",
       "authors": [
-        "John Gkountouras",
-        "Fengjun Wang",
-        "Angelantonio Castelli",
-        "Satendra Kumar"
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
       ],
-      "abstract": "Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. A common response is to impute traces and apply imitation learning, but this approach is indirect and structurally limited to matching the reference rather than improving upon it. We propose anchored comparative feedback: rather than imitating a reference plan, we train agents to surpass it under a comparative LLM judge while satisfying hard constraints. The anchor provides a stable optimization target, and comparing two identically rendered plans neutralizes surface-level judge biases. On TripTailor, a tool-augmented travel planning benchmark, anchored GRPO achieves 80.1% final success rate compared to 43.7% for imitation learning on imputed traces, with gains on both constraint satisfaction and LLM-judged preference that persist across judge families, rubrics, and a held-out reward model. Gains generalize beyond TripTailor, with a fivefold improvement on the held-out TravelPlanner benchmark. These results suggest that anchored comparative feedback offers an effective approach for learning transferable tool-using planners from outcome-only supervision.",
+      "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
       "links": {
-        "abs": "http://arxiv.org/abs/2612.36912v1",
-        "pdf": "https://arxiv.org/pdf/2612.36912v1",
+        "abs": "http://arxiv.org/abs/2612.39727v1",
+        "pdf": "https://arxiv.org/pdf/2612.39727v1",
         "github": null,
         "blog": null
       },
-      "institution": "University of Amsterdam, Booking.com",
+      "institution": "Purdue University",
       "category_key": "agent",
       "category_alias": "Agent",
       "category_display": {
         "zh": "Agent",
         "en": "Agent"
       },
-      "summary_cn": "## 文章做了什么\n- **背景**：大型语言模型（LLM）作为使用工具的代理进行规划时，往往只能获得高质量的最终结果（如 curated itineraries），而缺乏产生这些结果的中间工具调用轨迹。\n- **已有工作的局限性**：常见的解决方法是推断缺失的中间步骤并应用模仿学习（Imitation Learning）。这种方法不仅间接，依赖于重构轨迹的保真度，而且在结构上局限于模仿参考方案，无法实现超越参考方案的优化。\n\n## 文章的核心贡献点\n- **提出了锚定比较反馈（Anchored Comparative Feedback）**：一种从仅结果监督中学习可迁移工具使用规划器的方法，通过让代理在满足硬约束的同时，在比较性 LLM 评判下超越锚定参考方案来进行训练。\n- **挑战1：缺乏中间轨迹导致监督信号稀疏且 noisy**\n  - **难点**：仅有最终结果而无中间步骤，传统模仿学习难以捕捉正确的推理路径，且容易过拟合于特定的参考轨迹而非学习通用规划能力。\n  - **解决**：引入“锚定”机制，将高质量结果作为稳定的优化目标，避免了对中间轨迹推断的依赖，直接利用结果层面的监督信号。\n- **挑战2：LLM 评判存在表面偏差且绝对评分不稳定**\n  - **难点**：直接使用 LLM 对计划进行绝对打分容易受到格式、长度等表面特征的干扰，导致奖励信号不一致，难以指导模型优化主观质量。\n  - **解决**：采用“比较性”评判，让 LLM 对比模型生成的计划与锚定计划。由于两者渲染格式一致，这种比较中和了表面层面的评判偏差，提供了更稳定、更具区分度的偏好奖励信号。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现方法**：基于 Anchored GRPO（Group Relative Policy Optimization）算法进行训练。训练过程中，模型生成的计划需通过硬性约束检查（如预算可行性、实体有效性），并通过 LLM 法官与锚定计划进行比较以获得偏好奖励。\n- **评估结果**：\n  - 在 TripTailor（工具增强型旅行规划基准）上，Anchored GRPO 的最终成功率达到 **80.1%**，显著高于基于推断轨迹的模仿学习的 **43.7%**。\n  - 在约束满足度和 LLM 评判偏好方面均有提升，且这些优势在不同的法官家族、评分细则以及持有的奖励模型中保持一致。\n  - **泛化能力**：在持外的 TravelPlanner 基准测试中，性能提升了 **5倍**，证明该方法具有良好的泛化性。\n- **对比**：相比传统的模仿学习（Imitation Learning on imputed traces），该方法不仅在成功率上大幅领先，还克服了模仿学习无法超越参考方案的结构性限制。\n\n#### 总结\n本文提出了一种名为“锚定比较反馈”的新范式，有效解决了在仅有最终结果监督的情况下训练工具使用代理的难题。通过将高质量结果作为锚点，并利用比较性 LLM 评判来驱动优化，该方法不仅避免了中间轨迹推断的不确定性，还消除了评判中的表面偏差。实验结果表明，该方法在多个基准测试中显著优于现有的模仿学习方法，为从结果导向的监督中学习复杂规划任务提供了高效且可迁移的解决方案。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Training Large Language Models (LLMs) as tool-using agents for planning is difficult when high-quality demonstrations are available only as final outcomes, lacking the intermediate tool interaction traces.\n- **Limitations of Existing Work**: Common approaches involve imputing missing intermediate steps and applying imitation learning. This method is indirect, relies on the fidelity of reconstructed trajectories, and is structurally limited to mimicking the reference rather than improving upon it.\n\n## Core Contributions\n- **Proposed Anchored Comparative Feedback**: A method to train tool-using planners from outcome-only supervision by treating high-quality outcomes as anchors and training agents to surpass them under a comparative LLM judge while satisfying hard constraints.\n- **Challenge 1: Sparse and Noisy Supervision due to Missing Intermediate Traces**\n  - **Difficulty**: Without intermediate steps, traditional imitation learning struggles to capture correct reasoning paths and tends to overfit to specific reference trajectories rather than learning general planning capabilities.\n  - **Solution**: Introduces an \"anchoring\" mechanism that uses high-quality outcomes as stable optimization targets, bypassing the need for intermediate trace inference and leveraging direct outcome-level supervision.\n- **Challenge 2: Surface-Level Biases and Instability in LLM Judging**\n  - **Difficulty**: Absolute scoring by LLMs is prone to biases related to surface features (e.g., format, length), leading to inconsistent reward signals that hinder optimization of subjective quality.\n  - **Solution**: Employs \"comparative\" judging, where the LLM compares the model's plan against the anchor. Since both plans are rendered identically, this neutralizes surface-level biases, providing a more stable and discriminative preference reward signal.\n\n## Implementation and Evaluation\n- **Implementation**: Uses Anchored GRPO (Group Relative Policy Optimization). Generated plans must pass hard constraint checks (e.g., budget feasibility) and receive preference rewards based on comparison with the anchor plan by an LLM judge.\n- **Evaluation Results**:\n  - On the TripTailor benchmark, Anchored GRPO achieved a final success rate of **80.1%**, significantly outperforming imitation learning on imputed traces (**43.7%**).\n  - Improvements were observed in both constraint satisfaction and LLM-judged preference, persisting across different judge families, rubrics, and held-out reward models.\n  - **Generalization**: Demonstrated a **fivefold improvement** on the held-out TravelPlanner benchmark, indicating strong generalization capabilities.\n- **Comparison**: Significantly outperforms traditional imitation learning, overcoming its structural limitation of merely copying references and enabling the agent to surpass the quality of the anchor.\n\n#### Summary\nThis paper introduces \"Anchored Comparative Feedback,\" a novel paradigm that effectively addresses the challenge of training tool-using agents with only outcome-based supervision. By using high-quality results as anchors and driving optimization through comparative LLM judging, the method avoids the uncertainties of intermediate trace inference and eliminates surface-level judging biases. Experimental results show significant superiority over existing imitation learning methods across multiple benchmarks, offering an efficient and transferable solution for learning complex planning tasks from outcome-oriented supervision.",
-      "render_excerpt": "机构: University of Amsterdam, Booking.com<br>本文提出了一种名为“锚定比较反馈”的新范式，有效解决了在仅有最终结果监督的情况下训练工具使用代理的难题。通过将高质量结果作为锚点，并利用比较性 LLM 评判来驱动优化，该方法不仅避免了中间轨迹推断的不确定性，还消除了评判中的表面偏差。实验结果表明，该方法在多个基准测试中显著优于现有的模仿学习方法，为从结果导向的监督中学习复杂规划任务提供了高效且可迁移的解决方案。",
-      "render_excerpt_en": "Institution: University of Amsterdam, Booking.com<br>This paper introduces \"Anchored Comparative Feedback,\" a novel paradigm that effectively addresses the challenge of training tool-using agents with only outcome-based supervision. By using high-quality results as anchors and driving optimization through comparative LLM judging, the method avoids the uncertainties of intermediate trace inference and eliminates surface-level judging biases. Experimental results show significant superiority over existing imitation learning methods across multiple benchmarks, offering an efficient and transferable solution for learning complex planning tasks from outcome-oriented supervision.",
+      "summary_cn": "## 文章做了什么\n- **背景**：在工程优化和不确定性量化等任务中，高保真物理模拟器计算成本高昂且耗时。替代方案是使用机器学习构建“代理模型”（Surrogate Models），以极低的计算成本近似模拟器的行为。随着具备强大推理能力的代码智能体（Coding Agents）出现，自动化这一科学机器学习流程成为可能。\n- **已有工作为什么解决不了**：现有的评估方法缺乏严谨的形式化定义，导致评估过程不公平或不可靠。智能体可能通过读取评分器、复用先前工作或自行选择测试数据来“作弊”。此外，传统库未充分考虑工程约束（如预算和时间限制），且缺乏对智能体在不同工具配置下可靠性的系统评估。\n\n## 文章的核心贡献点\n- **提出了一个基于范畴论形式化定义的评估框架 Harn**：这是一个用于评估代理建模智能体的“ harness ”（固定代码环境），严格定义了评估中哪些部分必须冻结（如任务、时间限制、会话隔离、盲测集），哪些部分可以变化（仅允许改变提供给智能体的工具）。\n- **挑战1：评估的公平性与防作弊机制**。难点在于智能体具有高度自主性，可能探索并利用评估系统的漏洞。**解决方法**：通过 Harn 形式化定义，强制隔离会话并使用智能体从未见过的测试集进行评分，确保只有工具配置是变量，从而保证评估的公正性。\n- **挑战2：确定智能体胜任任务所需的工具层级**。难点在于不清楚基础代码能力是否足够，还是需要领域知识或规划能力辅助。**解决方法**：设计了三层工具配置（裸代码智能体、包含代理建模知识的引导智能体、具备规划工具的规划智能体），并在10个不同难度的问题上各运行10次，通过通过率量化不同工具层级的有效性。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验设置**：应用于10个代理建模问题，涵盖从表格数据集到偏微分方程（PDE）求解。每种问题在三种工具层级下各运行10次，共300次会话。\n- **结果**：智能体在300次会话中的283次成功交付了合格的代理模型，显示出极高的可靠性。\n- **对比与结论**：与传统需要科学机器学习专家介入的流程相比，该研究表明在大多数提出的问题中，代码智能体已准备好接管模型构建工作。通过分层实验，验证了增加领域特定技能和规划工具能进一步提升智能体在复杂任务（如PDE求解）中的表现，而不仅仅是依赖基础编码能力。\n\n#### 总结\n本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。",
+      "summary_en": "## 1. What the Paper Did\n- **Background**: Engineering tasks like optimization and uncertainty quantification often rely on expensive, high-fidelity physics simulators. Surrogate modeling uses machine learning to approximate these simulators, enabling millisecond-level forward solves. The rise of reasoning-capable LLM coding agents offers a path to automate this labor-intensive scientific machine learning workflow.\n- **Why Existing Work Falls Short**: Current evaluation methods lack formal rigor, allowing agents to potentially cheat by reading graders, reusing prior work, or self-selecting test data. Furthermore, traditional libraries do not adequately account for engineering constraints (budget, time) and fail to systematically assess agent reliability under varying tool configurations.\n\n## Core Contributions\n- **Proposed Harn**: A harness for agentic surrogate modeling, mathematically defined using category-theoretic formalism. It strictly specifies what is frozen (task, time limit, session isolation, blind test set) and what is variable (only the tooling provided to the agent) to ensure fair evaluation.\n- **Challenge 1: Ensuring Evaluation Fairness and Preventing Cheating**. Difficulty: Autonomous agents may exploit evaluation loopholes. Solution: Harn enforces session isolation and grading on unseen test sets, ensuring that only the tooling varies while all other conditions remain fixed.\n- **Challenge 2: Determining Necessary Tooling Levels**. Difficulty: It is unclear whether base coding skills suffice or if domain knowledge/planning is required. Solution: The study tests three tooling levels (bare agent, guided agent with surrogate knowledge, planning agent with planning tools) across 10 problems, measuring reliability via pass rates over multiple runs.\n\n## Implementation and Evaluation\n- **Setup**: Applied to 10 surrogate problems ranging from tabular datasets to PDE solves. Each problem was run 10 times at each of the three tooling levels (300 sessions total).\n- **Results**: Agents delivered passing surrogate models in 283 out of 300 sessions, demonstrating high reliability.\n- **Comparison & Conclusion**: Compared to traditional workflows requiring human scientific machine learning experts, the results indicate that coding agents are ready to take over the model-building role in most posed problems. The layered experiment confirms that adding domain-specific skills and planning tools enhances performance, especially for complex tasks like PDE solving.\n\n#### Summary\nThis paper introduces Harn, a rigorous evaluation framework for testing coding agents' ability to autonomously build scientific machine learning surrogate models. By enforcing strict isolation and blind testing, it addresses fairness issues in previous evaluations. Experimental results show that agents equipped with appropriate tools can reliably replace human experts in constructing surrogate models for most engineering scenarios, marking a significant step forward in automated scientific machine learning.",
+      "render_excerpt": "机构: Purdue University<br>本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。",
+      "render_excerpt_en": "Institution: Purdue University<br>This paper introduces Harn, a rigorous evaluation framework for testing coding agents' ability to autonomously build scientific machine learning surrogate models. By enforcing strict isolation and blind testing, it addresses fairness issues in previous evaluations. Experimental results show that agents equipped with appropriate tools can reliably replace human experts in constructing surrogate models for most engineering scenarios, marking a significant step forward in automated scientific machine learning.",
       "source_discovery": {
         "source": "arxiv",
         "query": "Agent",
-        "captured_at": "2026-12-22T12:28:14Z"
+        "captured_at": "2026-12-23T18:47:43Z"
       },
       "source_summary": {
         "provider": "dashscope-compatible",
         "model": "qwen3.6-plus",
-        "captured_at": "2026-12-22"
+        "captured_at": "2026-12-23"
       },
       "provenance": {
         "institution": "dashscope|pdf-first-page-hint",
@@ -159,102 +111,195 @@
     },
     {
       "schema_version": "v1",
-      "paper_id": "2612.37570",
-      "date": "2026-12-22",
-      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "paper_id": "2612.39241",
+      "date": "2026-12-23",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
       "authors": [
-        "Shengda Fan",
-        "Zihao Tang",
-        "Shengze Huang",
-        "Murong Ma",
-        "Haizhen Huang",
-        "Weiwei Deng",
-        "Yeyun Gong",
-        "Jian Jiao",
-        "Yankai Lin"
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
       ],
-      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on $τ^2$-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
       "links": {
-        "abs": "http://arxiv.org/abs/2612.37570v1",
-        "pdf": "https://arxiv.org/pdf/2612.37570v1",
-        "github": "https://github.com/microsoft/FocalRL",
-        "blog": null
-      },
-      "institution": "Renmin University of China, Microsoft, Zhejiang University, National University of Singapore",
-      "category_key": "agent",
-      "category_alias": "Agent",
-      "category_display": {
-        "zh": "Agent",
-        "en": "Agent"
-      },
-      "summary_cn": "## 文章做了什么\n- **背景**：随着大语言模型（LLM）在深度研究和软件工程等复杂任务中的应用，智能体需要通过与环境进行数百轮交互来完成任务，轨迹长度极长且上下文巨大。目前主流的训练方法如组相对策略优化（GRPO）依赖基于结果的强化学习。\n- **已有工作为什么解决不了**：GRPO 存在严重的信用分配（Credit Assignment）问题。首先，它给轨迹中的所有动作分配相同的轨迹级优势值，忽略了不同动作对任务成功贡献的差异。其次，在长 horizon 任务中，同一组内的轨迹往往全部成功或全部失败，导致奖励方差为零，无法提供有效的策略梯度信号。此外，通过策略梯度分析发现，轨迹级优势与理想的动作级信用之间存在不匹配，主要源于历史继承的价值偏移和后续交互的随机性。\n\n## 文章的核心贡献点\n- **提出了一个 FocalRL 框架**：一种针对超长视界智能体强化学习的焦点信用分配方法，通过局部动作修复来解决长程信用分配难题。\n- **挑战1：历史价值偏移导致的信用分配不准**。由于 GRPO 使用轨迹级优势，早期动作的价值估计会受到之前历史状态的累积偏差影响，难以准确反映当前动作的真实贡献。FocalRL 通过识别失败轨迹中的关键错误点，恢复该点之前的交互状态，并生成具体的修正评分标准（Rubrics），从而隔离历史偏差，提供针对特定动作的局部监督信号。\n- **挑战2：后续交互随机性带来的噪声干扰**。长序列中后续步骤的随机性会掩盖关键动作的真实价值，导致梯度估计方差大。FocalRL 在识别出的错误点附近采样有界的局部延续（Local Continuations），并根据修正评分标准进行评估。这种局部评估减少了下游随机性的影响，将稀疏的结果奖励转化为密集的、高质量的局部反馈，结合全轨迹结果进行策略优化。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：FocalRL 包含一个基于 LLM 的定位器（Locator），用于在失败轨迹中识别 consequential errors 并生成修正 rubrics。系统恢复错误前的状态，采样局部延续并进行 rubric 评分。最终将这些 rubric 评分的局部组与 outcome 评分的全轨迹组结合进行策略优化。\n- **Evaluation 结果**：在相同的 rollout budget 下，FocalRL 在多个代表性智能体搜索和编码基准测试（BrowseComp, GAIA, SWE-bench Verified）上均优于 GRPO 及大多数相关方法。\n- **对比相关工作**：\n    - 在 BrowseComp 基准上，基于 Qwen3.5-9B 构建的深度研究智能体达到了 57.9% 的准确率，创下了 sub-10B 模型的新 SOTA。\n    - 相比 GRPO，FocalRL 有效解决了训练组奖励方差为零的问题，提供了更有效的学习信号。\n    - 相比于其他开源或闭源模型（如 Kimi-K2.5, DeepSeek-V3.2, GPT-5 High 等），FocalRL 在较小参数量级下展现了极具竞争力的性能，甚至在某些指标上超越更大参数的基线模型。\n\n#### 总结\n本文针对超长视界 LLM 智能体训练中的信用分配难题，提出了 FocalRL 方法。通过理论分析指出 GRPO 在长程任务中因历史价值偏移和后续随机性导致的缺陷，并设计了基于局部动作修复的机制。该方法利用 LLM 定位关键错误、生成修正标准并进行局部采样评估，有效 mitigated 了传统轨迹级优势的局限性。实验证明，FocalRL 在搜索和编码任务上显著提升了训练效率和最终性能，为小参数模型实现高性能长程智能体提供了新路径。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Large Language Models (LLMs) are increasingly deployed as agents for complex tasks like deep research and software engineering, involving hundreds of interaction turns and massive contexts. Current training relies on outcome-based Reinforcement Learning (RL), specifically Group Relative Policy Optimization (GRPO).\n- **Why Existing Work Fails**: GRPO suffers from severe credit assignment issues in long-horizon tasks. It assigns the same trajectory-level advantage to all actions, ignoring their individual contributions. Furthermore, in long sequences, trajectories within a group often all succeed or fail, resulting in zero reward variance and no effective gradient signal. Policy-gradient analysis reveals mismatches between trajectory-level advantages and ideal action-specific credits due to inherited value shifts from history and stochasticity in subsequent interactions.\n\n## Core Contributions\n- **Proposed FocalRL**: A framework for focal credit assignment in ultra long-horizon agentic RL, tackling the problem through local action repair.\n- **Challenge 1: Inaccurate Credit Assignment due to Historical Value Shifts**. Trajectory-level advantages accumulate biases from previous history, obscuring the true contribution of specific actions. FocalRL addresses this by identifying consequential errors in failed trajectories using an LLM-based locator and generating correction rubrics. By restoring the state before the error, it isolates the action from historical bias, providing targeted supervision.\n- **Challenge 2: Noise from Downstream Stochasticity**. Randomness in subsequent steps masks the true value of key actions, increasing variance. FocalRL samples bounded local continuations from the restored state and evaluates them against the generated rubrics. This local evaluation reduces the influence of downstream stochasticity, converting sparse outcome rewards into dense, high-quality local feedback combined with full-trajectory outcomes for optimization.\n\n## Implementation and Evaluation\n- **Implementation**: FocalRL employs an LLM locator to identify errors and generate rubrics in failed trajectories. It restores states prior to errors, samples local continuations, and scores them based on rubrics. These rubric-scored local groups are combined with outcome-scored full-trajectory groups for policy optimization.\n- **Evaluation Results**: Under the same rollout budget, FocalRL outperforms GRPO and most related methods on representative benchmarks including BrowseComp, GAIA, and SWE-bench Verified.\n- **Comparison with Related Work**:\n    - On BrowseComp, the deep research agent built on Qwen3.5-9B achieved 57.9% accuracy, setting a new State-of-the-Art (SOTA) among sub-10B models.\n    - Unlike GRPO, which often yields zero variance in training groups, FocalRL provides effective learning signals by focusing on critical error points.\n    - It demonstrates competitive performance against larger proprietary and open-source models (e.g., Kimi-K2.5, DeepSeek-V3.2, GPT-5 High), achieving superior results with smaller parameter counts.\n\n## 4. Conclusion\nThis paper addresses the credit assignment challenge in training ultra long-horizon LLM agents. By identifying the limitations of GRPO regarding historical value shifts and downstream stochasticity, it proposes FocalRL. This method leverages local action repair via error localization and rubric-based local sampling to provide precise supervision. Experiments confirm that FocalRL significantly improves training efficiency and final performance in search and coding tasks, offering a promising path for high-performance long-horizon agents with smaller models.",
-      "render_excerpt": "机构: Renmin University of China, Microsoft, Zhejiang University, National University of Singapore<br>本文针对超长视界 LLM 智能体训练中的信用分配难题，提出了 FocalRL 方法。通过理论分析指出 GRPO 在长程任务中因历史价值偏移和后续随机性导致的缺陷，并设计了基于局部动作修复的机制。该方法利用 LLM 定位关键错误、生成修正标准并进行局部采样评估，有效 mitigated 了传统轨迹级优势的局限性。实验证明，FocalRL 在搜索和编码任务上显著提升了训练效率和最终性能，为小参数模型实现高性能长程智能体提供了新路径。",
-      "render_excerpt_en": "Institution: Renmin University of China, Microsoft, Zhejiang University, National University of Singapore<br>## 1. What the Paper Does - **Background**: Large Language Models (LLMs) are increasingly deployed as agents for complex tasks like deep research and software engineering, involving hundreds of interaction turns and massive contexts. Current training relies on outcome-based Reinforcement Learning (RL), specifically Group Relative Policy Optimization (GRPO).",
-      "source_discovery": {
-        "source": "arxiv",
-        "query": "Agent",
-        "captured_at": "2026-12-22T17:42:52Z"
-      },
-      "source_summary": {
-        "provider": "dashscope-compatible",
-        "model": "qwen3.6-plus",
-        "captured_at": "2026-12-22"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "schema_version": "v1",
-      "paper_id": "2612.37194",
-      "date": "2026-12-22",
-      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
-      "authors": [
-        "Yufei Chen",
-        "Yukun Zhao",
-        "Lingyong Yan",
-        "Shuaiqiang Wang",
-        "Dawei Yin",
-        "Pengjie Ren",
-        "Zhumin Chen",
-        "Maarten de Rijke",
-        "Zhaochun Ren"
-      ],
-      "abstract": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during on-policy training. To address both issues, we propose hindsight-informed on-policy distillation (HI-OPD), which pairs standard OPD supervision as an imitation term with calibrated turn-level hindsight credit from the teacher based on the complete trajectory and outcome as a progress term and balances them through a dynamic imitation weight. In the early stage of training, the imitation term dominates so the student improves by imitating the teacher; as the student grows stronger and samples effective actions more frequently, the imitation weight reduces imitation and the progress term takes the lead. Building on the more reliable supervision provided by the teacher from complete trajectory information, the dynamic imitation weight of HI-OPD improves the student's basic capability while preserving its own exploration space. Across Qwen3-0.6B, 1.7B, and 4B on ALFWorld, WebShop, and ScienceWorld, HI-OPD outperforms reinforcement learning (RL) and OPD baselines overall and surpasses the 30B teacher across all three benchmarks at 4B. Ablations and analyses further verify its effectiveness.",
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.37194v1",
-        "pdf": "https://arxiv.org/pdf/2612.37194v1",
+        "abs": "http://arxiv.org/abs/2612.39241v1",
+        "pdf": "https://arxiv.org/pdf/2612.39241v1",
         "github": null,
         "blog": null
       },
-      "institution": "Shandong University, Shandong Academy of Artificial Intelligence, Baidu, University of Amsterdam, Leiden University",
+      "institution": "University of Illinois Urbana-Champaign",
       "category_key": "agent",
       "category_alias": "Agent",
       "category_display": {
         "zh": "Agent",
         "en": "Agent"
       },
-      "summary_cn": "## 文章做了什么\n- **背景**：大型语言模型（LLM）智能体在长程任务中表现出色，但高推理延迟和成本促使研究者将能力从大模型迁移到小模型。在线策略蒸馏（OPD）通过让学生模型的上下文输入教师模型以获得密集的 token 级监督，在此场景下表现良好。\n- **已有工作的局限**：现有的 OPD 方法存在两个主要限制：(i) 对教师模型的无条件对齐限制了学生的探索空间，并复制了教师冗余的习惯；(ii) 基于学生部分上下文的前向教师分布可能不准确，导致在在线训练过程中错误传播。\n\n## 文章的核心贡献点\n- **提出了一个 HI-OPD (Hindsight-Informed On-Policy Distillation)**：一种结合标准 OPD 监督与校准后的回合级事后信用的蒸馏方法。\n- **挑战1：无条件对齐限制探索并复制冗余习惯**。难点在于单纯模仿会抹杀学生模型潜在的有效但不同于教师的行动路径。HI-OPD 通过引入动态模仿权重，在训练早期以模仿为主提升基础能力，随着学生变强，降低模仿权重并增加“进步项”的比重，从而保留学生的探索空间。\n- **挑战2：前向监督基于局部上下文，误差随轨迹延长而累积**。难点在于长程任务中，仅凭当前步的局部信息难以准确评估动作价值。HI-OPD 利用基于完整轨迹和最终结果的教师模型事后信用（Hindsight Credit）作为更可靠的监督信号，解决了前向分布不准确的问题。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验设置**：在 ALFWorld、WebShop 和 ScienceWorld 三个基准测试上，使用 Qwen3-0.6B、1.7B 和 4B 作为学生模型进行实验。\n- **对比结果**：HI-OPD 整体优于强化学习（RL）和传统 OPD 基线方法。特别值得注意的是，4B 参数的学生模型在所有三个基准测试上的表现均超过了 30B 参数的教师模型。\n- **消融实验**：分析验证了动态模仿权重和事后信用机制的有效性，显示事后信用在长轨迹中保持较高的 AUROC，而前向监督的性能随轨迹长度增加而下降。\n\n#### 总结\n本文针对长程 LLM 智能体蒸馏中的探索受限和监督噪声问题，提出了 HI-OPD 方法。通过结合基于完整轨迹的事后信用和动态调整的模仿权重，该方法不仅提高了小模型的基础能力，还保留了其探索潜力。实验证明，HI-OPD 能显著提升小模型性能，甚至实现小模型超越大模型教师的效果，为低成本部署长程智能体提供了有效方案。",
-      "summary_en": "## 1. What the Paper Does\n- **Background**: Large Language Model (LLM) agents excel in long-horizon tasks, but high inference latency and costs drive the need to transfer capabilities from large models to smaller ones. On-Policy Distillation (OPD) is effective in this setting by providing dense token-level supervision from a teacher model based on the student's context.\n- **Limitations of Existing Work**: Current OPD methods face two main issues: (i) Unconditional alignment with the teacher restricts exploration and copies redundant habits; (ii) Forward teacher distributions derived from the student's partial context can be inaccurate, leading to error propagation during on-policy training.\n\n## Core Contributions\n- **Proposed HI-OPD (Hindsight-Informed On-Policy Distillation)**: A distillation method that pairs standard OPD supervision with calibrated turn-level hindsight credit.\n- **Challenge 1: Unconditional alignment restricts exploration and copies redundancy**. The difficulty lies in indiscriminate imitation suppressing the student's potentially valid but different actions. HI-OPD addresses this by using a dynamic imitation weight: it prioritizes imitation early on for basic capability, then shifts weight to a \"progress term\" as the student improves, preserving exploration space.\n- **Challenge 2: Forward supervision is noisy due to partial context**. The challenge is that local context alone cannot accurately assess action value in long trajectories. HI-OPD solves this by leveraging hindsight credit from the teacher based on the complete trajectory and outcome, providing more reliable supervision than forward distributions.\n\n## Implementation and Evaluation\n- **Setup**: Experiments were conducted on ALFWorld, WebShop, and ScienceWorld benchmarks using Qwen3-0.6B, 1.7B, and 4B as student models.\n- **Results**: HI-OPD outperforms Reinforcement Learning (RL) and standard OPD baselines overall. Notably, the 4B student model surpasses the 30B teacher model across all three benchmarks.\n- **Analysis**: Ablation studies confirm the effectiveness of the dynamic weight and hindsight credit. Hindsight credit maintains high AUROC across long trajectories, whereas forward supervision performance degrades as trajectory length increases.\n\n## 4. Conclusion\nThis paper addresses exploration constraints and supervision noise in long-horizon LLM agent distillation by proposing HI-OPD. By combining hindsight credit from complete trajectories with dynamically adjusted imitation weights, the method enhances small models' capabilities while preserving exploration. Results demonstrate that HI-OPD significantly boosts performance, enabling smaller models to outperform their larger teachers, offering an efficient solution for deploying long-horizon agents.",
-      "render_excerpt": "机构: Shandong University, Shandong Academy of Artificial Intelligence, Baidu, University of Amsterdam, Leiden University<br>本文针对长程 LLM 智能体蒸馏中的探索受限和监督噪声问题，提出了 HI-OPD 方法。通过结合基于完整轨迹的事后信用和动态调整的模仿权重，该方法不仅提高了小模型的基础能力，还保留了其探索潜力。实验证明，HI-OPD 能显著提升小模型性能，甚至实现小模型超越大模型教师的效果，为低成本部署长程智能体提供了有效方案。",
-      "render_excerpt_en": "Institution: Shandong University, Shandong Academy of Artificial Intelligence, Baidu, University of Amsterdam, Leiden University<br>## 1. What the Paper Does - **Background**: Large Language Model (LLM) agents excel in long-horizon tasks, but high inference latency and costs drive the need to transfer capabilities from large models to smaller ones. On-Policy Distillation (OPD) is effective in this setting by providing dense token-level supervision from a teacher model based on the student's context.",
+      "summary_cn": "## 文章做了什么\n- **背景**：大型语言模型（LLM）代理在执行客户服务、预订等长程任务时，需要跨多个工具调用遵循特定领域的策略。然而，现有的运行时护栏（guardrails）往往缺乏明确的形式语义，无法捕捉依赖于交互历史的违规，且在拒绝操作后很少提供纠正指导，导致模型因缺乏上下文而放弃任务或重复错误。\n- **已有工作为什么解决不了**：现有的基于谓词或Python代码的护栏缺乏形式化语义，容易遗漏复杂的历史依赖违规；而基于SMT求解器的方法（如Agent-C, Dogwood）虽然尝试表达时序策略，但由于一阶时序公式的可满足性通常是不可判定的，导致检查不完整，求解器可能无法给出结论性 verdict，且在线监控效率低下。\n\n## 文章的核心贡献点\n- **提出了一个名为 SteerGen 的系统及一种声明式策略语言 WO-TDL**：Write-Once Temporal Data Logic (WO-TDL)，用于表达动作顺序及其数据值之间的关系，并构建了相应的运行时验证与 steering 机制。\n- **挑战1：如何高效且完备地判断当前动作是否保留了合规完成的可能性？**\n  - **难点**：一般的一阶时序逻辑判定是 undecidable 的，且在线实时求解 SMT 查询延迟高，难以满足实时交互需求。\n  - **解决方法**：利用“写一次”数据（如用户身份、订单价格等在事务中保持不变的事实）这一观察，设计了 WO-TDL。论文证明了对于任何 WO-TDL 策略，判定 proposed action 是否保留合规完成的可能性是可判定的（decidable）。通过预计算这些检查，使得在线监控变得高效且完备。\n- **挑战2：如何在动作被拒绝后提供有效的纠正反馈，而非仅仅标记错误？**\n  - **难点**：简单的拒绝让模型不知道如何修正，容易导致死循环或任务失败；同时需考虑环境（工具响应）的对抗性或不确定性。\n  - **解决方法**：当动作被拒绝时，算法生成可操作的反馈，包括替代参数、简短的前置动作序列以及解释何时期望的动作是不可能的。此外，该方法扩展到对抗性工具响应场景，判断代理是否能保证无论环境选择何种工具响应，都能达成合规结局。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现**：实现了 SteerGen 系统，集成 WO-TDL 解析器、预计算检查模块和反馈生成算法。\n- **评估基准**：在 $\\tau^2$-bench 和 MANTRA 基准上进行评估。\n- **模型**：使用了前沿的 GPT 模型以及一个开源权重模型。\n- **结果对比**：SteerGen 显著提高了任务完成的准确性。与最强的基线方法相比，SteerGen 将任务完成准确率提高了高达 18.4 个百分点。这证明了其提供的 corrective feedback 和完备的策略检查在提升 LLM 代理鲁棒性方面的有效性。\n\n#### 总结\n本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: Large Language Model (LLM) agents performing long-horizon tasks (e.g., customer support, bookings) must adhere to domain-specific policies across multiple tool calls. Existing guardrails often lack formal semantics, miss history-dependent violations, and provide little guidance after rejecting an action, leading to task abandonment or repeated errors.\n- **Why Existing Work Fails**: Current rule-based guardrails lack formal semantics and miss complex dependencies. Methods using SMT solvers (e.g., Agent-C, Dogwood) for temporal policies suffer from undecidability issues in general first-order temporal logic, resulting in incomplete checks and high latency, making them inefficient for online monitoring.\n\n## Core Contributions\n- **Proposed SteerGen and WO-TDL**: A system named SteerGen and a declarative policy language called Write-Once Temporal Data Logic (WO-TDL) for expressing rules about action order and data value relationships.\n- **Challenge 1: How to efficiently and completely decide if a proposed action preserves the possibility of a policy-compliant completion?**\n  - **Difficulty**: General first-order temporal logic satisfiability is undecidable, and online SMT solving is too slow for real-time interaction.\n  - **Solution**: Leveraging the observation that key facts (e.g., user ID, price) are \"write-once\" (immutable during a transaction), the authors designed WO-TDL. They proved that checking for compliant continuations in WO-TDL is decidable. By precomputing these checks, online monitoring becomes both efficient and complete.\n- **Challenge 2: How to provide actionable corrective feedback instead of just flagging errors?**\n  - **Difficulty**: Simple rejections leave the model without context for correction, causing loops or failures. The system must also handle adversarial or uncertain tool responses.\n  - **Solution**: When an action is rejected, the algorithm generates actionable feedback, including alternative arguments, prerequisite action sequences, and explanations of impossibility. The approach is extended to adversarial settings, determining if the agent can guarantee a compliant outcome regardless of environmental tool responses.\n\n## Implementation and Evaluation\n- **Implementation**: The SteerGen system was implemented, integrating a WO-TDL parser, precomputation module, and feedback generation algorithms.\n- **Benchmarks**: Evaluated on $\\tau^2$-bench and MANTRA.\n- **Models**: Tested using frontier GPT models and an open-weight model.\n- **Results**: SteerGen significantly improved task completion accuracy. It outperformed the strongest baseline by up to 18.4 percentage points, demonstrating the effectiveness of its corrective feedback and complete policy checking in enhancing LLM agent robustness.\n\n#### Summary\nThis paper addresses the challenges LLM agents face in adhering to complex domain policies by proposing SteerGen. By designing the decidable WO-TDL policy language, it overcomes the limitations of existing methods regarding completeness, efficiency, and lack of feedback. SteerGen not only performs efficient runtime verification but also provides specific corrective paths when potential violations are detected, significantly improving success rates and robustness in complex multi-step tasks, especially for lower-tier models and in adversarial environments.",
+      "render_excerpt": "机构: University of Illinois Urbana-Champaign<br>本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。",
+      "render_excerpt_en": "Institution: University of Illinois Urbana-Champaign<br>This paper addresses the challenges LLM agents face in adhering to complex domain policies by proposing SteerGen. By designing the decidable WO-TDL policy language, it overcomes the limitations of existing methods regarding completeness, efficiency, and lack of feedback. SteerGen not only performs efficient runtime verification but also provides specific corrective paths when potential violations are detected, significantly improving success rates and robustness in complex multi-step tasks, especially for lower-tier models and in adversarial environments.",
       "source_discovery": {
         "source": "arxiv",
         "query": "Agent",
-        "captured_at": "2026-12-22T14:41:12Z"
+        "captured_at": "2026-12-23T14:50:35Z"
       },
       "source_summary": {
         "provider": "dashscope-compatible",
         "model": "qwen3.6-plus",
-        "captured_at": "2026-12-22"
+        "captured_at": "2026-12-23"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "paper_id": "2612.39625",
+      "date": "2026-12-23",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao",
+        "Xuanang Gao",
+        "Zhangxuan Gu",
+        "Yuan Guo",
+        "Weitong Huang",
+        "Jianrong Jiang",
+        "Runze Li",
+        "Changle Qu",
+        "Shuheng Shen",
+        "Xinyan Shi",
+        "Minghao Tang",
+        "Qiao Tong",
+        "Guoqing Wang",
+        "Wei Wang",
+        "Xiaofeng Wu",
+        "Hexiong Yang",
+        "Changshuo Zhang",
+        "Yunzhu Zhang",
+        "Beitong Zhou",
+        "Jing Zhou",
+        "Shiwen Cui",
+        "Xinhao Deng",
+        "Xiaohu Du",
+        "Yanrui Du",
+        "Yue Fang",
+        "Zichun Guo",
+        "Chunya Liu",
+        "Yuxuan Liu",
+        "Jianan Ma",
+        "Hongliang Mao",
+        "Yuqi Qing",
+        "Shuo Shao",
+        "Wujun Shi",
+        "Yuhao Sun",
+        "Qiwen Wang",
+        "Ming Wen",
+        "Jialin Wu",
+        "Zhuoer Xu",
+        "Zihan Yan",
+        "Kun Yang",
+        "Sibo Yi",
+        "Shenglin Yin",
+        "Yitong Zhang",
+        "Zhe Zhao",
+        "Jinzhen Lin",
+        "Nanjun Yu",
+        "Wenliang Zeng",
+        "Lianrun Zhang",
+        "Changhua Meng",
+        "Weiqiang Wang"
+      ],
+      "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.39625v1",
+        "pdf": "https://arxiv.org/pdf/2612.39625v1",
+        "github": "https://github.com/inclusionAI/Agent-Venus",
+        "blog": null
+      },
+      "institution": "Ant Group",
+      "category_key": "agent",
+      "category_alias": "Agent",
+      "category_display": {
+        "zh": "Agent",
+        "en": "Agent"
+      },
+      "summary_cn": "## 文章做了什么\n- **背景**：随着大语言模型（LLM）从对话助手演变为能够调用工具、执行命令和操作桌面环境的自主智能体，在紧凑型模型规模上同时提升能力与安全性变得极具挑战。\n- **已有工作的局限**：更强的能力并不保证执行安全，而传统的安全对齐往往带来“安全税”，导致过度拒绝和能力退化。现有工作难以在保持高任务效用的同时，有效解决长程任务中的执行安全和内容安全问题。\n\n## 文章的核心贡献点\n- **提出了一个名为 Agent-Venus 的内生安全混合专家（MoE）智能体系列**（包括 Agent-Venus-125BA6B 和 Agent-Venus-35BA3B），旨在打破能力与安全的权衡困境。\n- **挑战1：如何在紧凑模型中高效构建强大的代理能力？**\n    - **难点**：传统训练依赖静态数据，难以覆盖真实环境中长程任务的复杂性和动态变化，且高质量标注数据稀缺。\n    - **解决方法**：引入“三引擎递归自我改进循环”，利用反复出现的失败和高成本的 successes，共同演化可验证环境、执行 harness 和过程审计监督，实现能力的自我迭代提升。\n- **挑战2：如何在不牺牲任务完成度的前提下确保执行和内容安全？**\n    - **难点**：安全约束容易导致模型过度保守（过度拒绝），或在复杂操作中忽略权限边界。\n    - **解决方法**：在统一的安全分类法下，通过反事实控制意图、证据和权限，训练智能体在完成任务的同时强制执行风险和授权边界；并结合三阶段后训练（早期安全暴露、轮次级损失掩码、紧凑安全退火）来巩固安全信号。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实现与部署**：基于国产 AI 加速器，支持 256K 上下文的多模态栈。模型采用 MoE 架构，激活参数量小（如 6B），推理效率高。\n- **能力评估**：在 20 个能力基准测试中，Agent-Venus-125BA6B 在 18 个上优于所有基线模型。与骨干模型相比，在 16 个匹配的 harness 基准中，有 12 个生成的 token 数量减少高达 61.7%，显著提升了效率。\n- **安全评估**：在 10 个基准的智能体行为安全聚合测试中，Agent-Venus 系列模型优于所有评估基线，同时保持了高任务效用。在本地复现的 Artificial Analysis Safety Index v1 中，领先于所有评估的开源权重模型（如 DeepSeek-V4.1-Flash, Qwen4-35B-A3B 等）。\n- **对比优势**：相比 GLM-5.3-Flash、Qwen3.8-Flash-Next Base 等主流模型，Agent-Venus 在保持极低激活参数量的同时，在工具使用、技能遵循、浏览器操作及终端文件操作等方面均取得领先分数，且在安全性上无明显短板。\n\n#### 总结\nAgent-Venus 通过创新的递归自我改进机制和精细化的安全后训练策略，成功在紧凑型 MoE 模型上实现了能力与安全的双重突破。它不仅解决了传统安全对齐带来的能力退化问题，还通过大幅减少生成 token 提升了推理效率，为高效、安全的自主智能体部署提供了新的范式。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: As LLMs evolve into autonomous agents capable of tool use, command execution, and desktop navigation, advancing both capability and safety at compact model scales remains a significant challenge.\n- **Limitations of Existing Work**: Stronger competence does not guarantee safe execution, while traditional safety alignment often incurs a \"safety tax,\" leading to over-refusal and capability regression. Current methods struggle to balance high task utility with robust execution and content safety in long-horizon tasks.\n\n## Core Contributions\n- **Proposed Agent-Venus**, a family of intrinsically safe Mixture-of-Experts (MoE) agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B), designed to break the trade-off between capability and safety.\n- **Challenge 1: How to efficiently construct robust agentic capabilities in compact models?**\n    - **Difficulty**: Traditional training relies on static data, which fails to cover the complexity and dynamics of real-world long-horizon tasks, and high-quality annotated data is scarce.\n    - **Solution**: Introduces a \"tri-engine recursive self-improvement loop\" that co-evolves verifiable environments, execution harnesses, and process-audited supervision by leveraging recurring failures and costly successes.\n- **Challenge 2: How to ensure execution and content safety without sacrificing task completion?**\n    - **Difficulty**: Safety constraints often lead to excessive conservatism (over-refusal) or neglect of permission boundaries in complex operations.\n    - **Solution**: Trains agents to enforce risk and authorization boundaries using counterfactual controls over intent, evidence, and permission under a unified safety taxonomy. This is consolidated via three-stage post-training: early safety exposure, turn-level loss masking, and compact safety annealing.\n\n## Implementation and Evaluation\n- **Implementation & Deployment**: Built on domestic AI accelerators with a 256K-context multimodal stack. The MoE architecture ensures low active parameters (e.g., 6B) and high inference efficiency.\n- **Capability Evaluation**: Agent-Venus-125BA6B outperforms all baselines on 18 out of 20 capability benchmarks. It reduces generated tokens by up to 61.7% on 12 of 16 matched-harness benchmarks compared to its backbone, significantly improving efficiency.\n- **Safety Evaluation**: Both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility. They lead all evaluated open-weight models (such as DeepSeek-V4.1-Flash, Qwen4-35B-A3B) on the locally reproduced Artificial Analysis Safety Index v1.\n- **Comparative Advantage**: Compared to mainstream models like GLM-5.3-Flash and Qwen3.8-Flash-Next Base, Agent-Venus achieves leading scores in tool use, skill following, browser operations, and terminal file operations with minimal active parameters, without compromising safety.\n\n## 4. Conclusion\nAgent-Venus successfully achieves a dual breakthrough in capability and safety for compact MoE models through innovative recursive self-improvement mechanisms and refined safety post-training strategies. It addresses the capability degradation caused by traditional safety alignment and significantly improves inference efficiency by reducing generated tokens, offering a new paradigm for deploying efficient and safe autonomous agents.",
+      "render_excerpt": "机构: Ant Group<br>Agent-Venus 通过创新的递归自我改进机制和精细化的安全后训练策略，成功在紧凑型 MoE 模型上实现了能力与安全的双重突破。它不仅解决了传统安全对齐带来的能力退化问题，还通过大幅减少生成 token 提升了推理效率，为高效、安全的自主智能体部署提供了新的范式。",
+      "render_excerpt_en": "Institution: Ant Group<br>## 1. What the Paper Does - **Background**: As LLMs evolve into autonomous agents capable of tool use, command execution, and desktop navigation, advancing both capability and safety at compact model scales remains a significant challenge. - **Limitations of Existing Work**: Stronger competence does not guarantee safe execution, while traditional safety alignment often incurs a \"safety tax,\" leading to over-refusal and capability regression.",
+      "source_discovery": {
+        "source": "arxiv",
+        "query": "Agent",
+        "captured_at": "2026-12-23T17:59:36Z"
+      },
+      "source_summary": {
+        "provider": "dashscope-compatible",
+        "model": "qwen3.6-plus",
+        "captured_at": "2026-12-23"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "schema_version": "v1",
+      "paper_id": "2612.39379",
+      "date": "2026-12-23",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "authors": [
+        "Yaoxin Wu",
+        "Yue Yu",
+        "Hexiang Li",
+        "Jie Gao",
+        "Yingqian Zhang",
+        "Zhiyuan Liu"
+      ],
+      "abstract": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candidates and encode their choices, alternatives, evidence, and unresolved dependencies as decision contracts. A Cross-Domain Coordinator first provides global planning guidance and then reconciles these contracts into a joint contract under explicit authority constraints. The joint contract bounds downstream city-day composition and solver-assisted temporal-spatial scheduling, while deterministic controls validate decisions before execution and verify the materialized itinerary afterward. Detected violations are routed to the responsible decision scope for bounded revision and re-execution. The framework achieves Final Pass Rates of 74.40% on TravelPlanner and 59.44% on ChinaTravel. Ablations show that cross-domain coordination is critical for coupled multi-city decisions, whereas specialist LLM reasoning is most beneficial for semantically rich city-day planning.",
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.39379v1",
+        "pdf": "https://arxiv.org/pdf/2612.39379v1",
+        "github": null,
+        "blog": null
+      },
+      "institution": "Eindhoven University of Technology, Delft University of Technology, Southeast University",
+      "category_key": "agent",
+      "category_alias": "Agent",
+      "category_display": {
+        "zh": "Agent",
+        "en": "Agent"
+      },
+      "summary_cn": "## 文章做了什么\n- **背景**：多城市旅行规划是一个紧密耦合、多尺度的决策问题，需要在时间、空间、预算和用户特定约束下，确保交通、住宿和活动选择的联合可行性。\n- **已有工作为什么解决不了**：现有方法（如多阶段规划、TRIPPULSE等）通常将任务分解为独立阶段或固定某些选择（如先定交通再排活动）。当详细调度发现早期决策（如到达时间过晚）导致不可行时，这些方法缺乏有效的机制来追溯责任域、评估替代方案并协调依赖项的重新决策，导致整体规划失败。\n\n## 文章的核心贡献点\n- **提出了一个结构化智能体框架**：该框架通过显式协调相互依赖的决策，将语义推理与确定性执行分离，引入“决策合约”机制。\n- **挑战1：跨领域决策的紧密耦合与冲突解决**。难点在于一个领域的选择（如交通时间）可能使其他领域（如活动安排）不可行，且修改需考虑预算和证据支持。方法通过“跨域协调器” reconciling 各领域专家提出的包含选项、证据和未决依赖的“决策合约”，形成受权威约束的联合合约，从而明确责任边界并指导有界修订。\n- **挑战2：语义丰富性与执行可行性的平衡**。难点在于LLM擅长语义推理但难以保证硬性约束，而求解器擅长约束满足但缺乏语义理解。方法通过领域专用LLM代理从接地候选集中选择并编码决策，再由确定性控制器在执行前验证决策并在执行后核实行程，检测到违规时路由至相应决策范围进行有界修订和重执行。\n\n## 实现与部署，evaluation 结果，要有和相关工作对比\n- **实验结果**：该框架在 TravelPlanner 基准上达到了 74.40% 的最终通过率，在 ChinaTravel 基准上达到了 59.44% 的最终通过率。\n- **对比与消融**：消融实验表明，跨域协调对于耦合的多城市决策至关重要，而专家LLM推理则在语义丰富的城市日程规划中最为有益。相比固定顺序的 TRIPPUSE 或仅做可行性反馈的 HiMAP-Travel，该方法通过决策合约实现了更灵活的冲突回溯与解决。\n\n#### 总结\n本文提出了一种基于决策合约的多智能体协作框架，有效解决了多城市旅行规划中跨领域决策耦合导致的可行性难题。通过分离语义推理与确定性执行，并引入跨域协调器进行全局指导与合约调和，该方法显著提升了复杂约束下的规划成功率，特别是在处理需要回溯修改的冲突场景时表现优异。",
+      "summary_en": "## 1. What the Paper Does\n- **Background**: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring joint feasibility of mobility, accommodation, and activity choices under temporal, spatial, budget, and user-specific constraints.\n- **Why Existing Work Fails**: Prior approaches (e.g., multi-phase planning, TRIPPULSE) often decompose tasks into independent stages or fix certain choices (e.g., transport before activities). They lack effective mechanisms to trace responsibility, evaluate alternatives, and coordinate dependent re-decisions when detailed scheduling reveals infeasibilities in earlier choices, leading to overall planning failures.\n\n## Core Contributions\n- **Proposed a Structured Agentic Framework**: This framework explicitly coordinates interdependent decisions by separating semantic reasoning from deterministic execution, introducing a \"Decision Contract\" mechanism.\n- **Challenge 1: Tight Coupling and Conflict Resolution across Domains**. The difficulty lies in how a choice in one domain (e.g., transport time) can invalidate others (e.g., activities), with modifications needing to account for budget and evidence. The method addresses this by using a \"Cross-Domain Coordinator\" to reconcile \"decision contracts\" (containing options, evidence, and dependencies) from domain specialists into a joint contract under authority constraints, defining responsibility boundaries for bounded revision.\n- **Challenge 2: Balancing Semantic Richness with Execution Feasibility**. The challenge is that LLMs excel at semantic reasoning but struggle with hard constraints, while solvers handle constraints but lack semantic understanding. The method uses domain-specialized LLM agents to select from grounded candidates and encode decisions, while deterministic controllers validate decisions before execution and verify itineraries afterward, routing violations to the responsible scope for bounded revision.\n\n## Implementation and Evaluation\n- **Results**: The framework achieves a Final Pass Rate of 74.40% on TravelPlanner and 59.44% on ChinaTravel.\n- **Comparison & Ablation**: Ablation studies show that cross-domain coordination is critical for coupled multi-city decisions, while specialist LLM reasoning is most beneficial for semantically rich city-day planning. Compared to fixed-order methods like TRIPPULSE or feedback-only methods like HiMAP-Travel, this approach enables more flexible conflict backtracking and resolution via decision contracts.\n\n## 4. Conclusion\nThis paper proposes a multi-agent collaboration framework based on decision contracts, effectively addressing the feasibility challenges caused by coupled cross-domain decisions in multi-city travel planning. By separating semantic reasoning from deterministic execution and introducing a cross-domain coordinator for global guidance and contract reconciliation, the method significantly improves planning success rates under complex constraints, particularly in scenarios requiring backtracking and conflict resolution.",
+      "render_excerpt": "机构: Eindhoven University of Technology, Delft University of Technology, Southeast University<br>本文提出了一种基于决策合约的多智能体协作框架，有效解决了多城市旅行规划中跨领域决策耦合导致的可行性难题。通过分离语义推理与确定性执行，并引入跨域协调器进行全局指导与合约调和，该方法显著提升了复杂约束下的规划成功率，特别是在处理需要回溯修改的冲突场景时表现优异。",
+      "render_excerpt_en": "Institution: Eindhoven University of Technology, Delft University of Technology, Southeast University<br>## 1. What the Paper Does - **Background**: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring joint feasibility of mobility, accommodation, and activity choices under temporal, spatial, budget, and user-specific constraints. - **Why Existing Work Fails**: Prior approaches (e.g., multi-phase planning, TRIPPULSE) often decompose tasks into independent stages or fix certain choices (e.g., transport before activities).",
+      "source_discovery": {
+        "source": "arxiv",
+        "query": "Agent",
+        "captured_at": "2026-12-23T15:46:50Z"
+      },
+      "source_summary": {
+        "provider": "dashscope-compatible",
+        "model": "qwen3.6-plus",
+        "captured_at": "2026-12-23"
       },
       "provenance": {
         "institution": "dashscope|pdf-first-page-hint",
