@@ -1,23 +1,23 @@
 {
   "schema_version": "v2",
   "feed_id": "paper-daily",
-  "last_run_date": "2026-12-23",
-  "last_preferred_date": "2026-12-23",
-  "last_run_at": "2026-12-24T07:38:35.761104+00:00",
+  "last_run_date": "2026-12-24",
+  "last_preferred_date": "2026-12-24",
+  "last_run_at": "2026-12-25T07:51:10.174660+00:00",
   "last_attempted_dates": [
-    "2026-12-23"
+    "2026-12-24"
   ],
   "last_update_status": "updated",
-  "last_success_at": "2026-12-24T07:38:35.761104+00:00",
-  "last_success_date": "2026-12-23",
-  "last_content_date": "2026-12-23",
-  "latest_updates_date": "2026-12-23",
+  "last_success_at": "2026-12-25T07:51:10.174660+00:00",
+  "last_success_date": "2026-12-24",
+  "last_content_date": "2026-12-24",
+  "latest_updates_date": "2026-12-24",
   "last_item_ids": [
-    "2612.39236",
-    "2612.39727",
-    "2612.39241",
-    "2612.39625",
-    "2612.39379"
+    "2612.41397",
+    "2612.41276",
+    "2612.41332",
+    "2612.41017",
+    "2612.41016"
   ],
   "analyzed_content_dates": [
     "2026-05-06",
@@ -235,10 +235,11 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "watermarks": {
-    "preferred_date": "2026-12-23",
-    "selected_date": "2026-12-23"
+    "preferred_date": "2026-12-24",
+    "selected_date": "2026-12-24"
   }
 }

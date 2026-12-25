@@ -1,47 +1,40 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-24T07:38:35.713040+00:00",
-  "run_date": "2026-12-23",
+  "generated_at": "2026-12-25T07:51:10.134954+00:00",
+  "run_date": "2026-12-24",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.39236",
-      "date": "2026-12-23",
-      "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+      "id": "arxiv:2612.41397",
+      "date": "2026-12-24",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "A. Molaeinezhad",
-        "M. Riello",
-        "N. A. Walton",
-        "R. Daniels",
-        "F. De Angeli",
-        "E. A. González-Solares",
-        "D. Bressan",
-        "G. D'Ago",
-        "L. Smith",
-        "T. Whitmarsh",
-        "P. Burgess"
+        "Muchan Deng",
+        "Xiaoyu Zhang",
+        "Shuai Wang",
+        "Chao Shen"
       ],
-      "institution": "University of Cambridge",
+      "institution": "Xi’an Jiaotong University, The Hong Kong University of Science and Technology",
       "summary": {
-        "zh": "CAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。",
-        "en": "CAMSPER is an innovative governed agentic AI platform addressing knowledge fragmentation and infrastructure complexity in data-intensive science. By introducing strict governance, project memory, and multi-step..."
+        "zh": "本文揭示了可插拔 LLM Agent 框架中一种新的攻击面——跨载体组合攻击。通过提出 CrossCraft 框架，作者证明了即使每个组件都通过了独立的安全审查，它们的组合仍可能导致严重的安全违规。实验结果表明该攻击具有高成功率和强隐蔽性，呼吁社区重视跨载体的有害交互并开发相应的防御机制。",
+        "en": "- **Background**: Pluggable LLM Agent Harnesses extend capabilities by integrating third-party components from different \"carriers\" (e.g., Skills, Memory, MCP Tools), often sourced from public registries. - **Why..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.39236v1",
-        "pdf": "https://arxiv.org/pdf/2612.39236v1",
+        "abs": "http://arxiv.org/abs/2612.41397v1",
+        "pdf": "https://arxiv.org/pdf/2612.41397v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.39236.md",
-        "summary_en_path": "summary_en/2026-12/2612.39236.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39236.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39236.md"
+        "summary_zh_path": "summary/2026-12/2612.41397.md",
+        "summary_en_path": "summary_en/2026-12/2612.41397.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.41397.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.41397.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -58,34 +51,32 @@
       }
     },
     {
-      "id": "arxiv:2612.39727",
-      "date": "2026-12-23",
-      "title": "A harness for evaluating coding agents that build surrogate models",
+      "id": "arxiv:2612.41276",
+      "date": "2026-12-24",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Maxwell Bolt",
-        "Maurice Reimer",
-        "Ilias Bilionis"
+        "Aymen Fakhreddine"
       ],
-      "institution": "Purdue University",
+      "institution": "Independent Researcher, Vienna, Austria",
       "summary": {
-        "zh": "本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。",
-        "en": "This paper introduces Harn, a rigorous evaluation framework for testing coding agents' ability to autonomously build scientific machine learning surrogate models. By enforcing strict isolation and blind testing, it..."
+        "zh": "本文深入探讨了LLM智能体监督中的“审计饥饿”现象，指出单纯追求整体召回率的审计策略会因监控器的互补盲点而系统性忽视某些违规类型。通过大规模实验，作者证实了这一现象的存在及其机制（信息缺失与监控器局限性）。作为解决方案，文章提出了一种基于鲁棒线性规划的多目标优化方法，能够在严重饥饿场景下有效恢复对各类违规的覆盖，为构建更公平、全面的LLM智能体监督系统提供了理论依据和实践指导。",
+        "en": "- **Background**: As LLM-based agents become prevalent, oversight is critical but constrained by budget. A common approach pairs cheap automated monitors with a small human audit budget, prioritizing actions with high..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.39727v1",
-        "pdf": "https://arxiv.org/pdf/2612.39727v1",
+        "abs": "http://arxiv.org/abs/2612.41276v1",
+        "pdf": "https://arxiv.org/pdf/2612.41276v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.39727.md",
-        "summary_en_path": "summary_en/2026-12/2612.39727.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39727.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39727.md"
+        "summary_zh_path": "summary/2026-12/2612.41276.md",
+        "summary_en_path": "summary_en/2026-12/2612.41276.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.41276.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.41276.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -102,35 +93,41 @@
       }
     },
     {
-      "id": "arxiv:2612.39241",
-      "date": "2026-12-23",
-      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "id": "arxiv:2612.41332",
+      "date": "2026-12-24",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Debangshu Banerjee",
-        "Hrishi Sunder",
-        "Changming Xu",
-        "Gagandeep Singh"
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "Xilin Wei",
+        "Yizhou Wang",
+        "Dayiheng Liu",
+        "Hongsheng Li",
+        "Shuai Bai"
       ],
-      "institution": "University of Illinois Urbana-Champaign",
+      "institution": "MMLab, CUHK; Alibaba Token Foundry; Zhejiang University; University of Sydney; Chinese University of Hong Kong; Fudan University",
       "summary": {
-        "zh": "本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。",
-        "en": "This paper addresses the challenges LLM agents face in adhering to complex domain policies by proposing SteerGen. By designing the decidable WO-TDL policy language, it overcomes the limitations of existing methods..."
+        "zh": "CADFlow 填补了专业 CAD 工作流评估的空白，揭示了当前多模态智能体在处理复杂、长程、高精度专业任务时的局限性。该基准不仅提供了全面的评估框架，还指出了未来模型在视觉空间推理、长期记忆和工具使用协调性方面的改进方向。",
+        "en": "- **Background**: Multimodal Large Language Models (MLLMs) are evolving into agents capable of professional work. Computer-Aided Design (CAD) is selected as a representative domain requiring visual-spatial reasoning and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.39241v1",
-        "pdf": "https://arxiv.org/pdf/2612.39241v1",
+        "abs": "http://arxiv.org/abs/2612.41332v1",
+        "pdf": "https://arxiv.org/pdf/2612.41332v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.39241.md",
-        "summary_en_path": "summary_en/2026-12/2612.39241.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39241.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39241.md"
+        "summary_zh_path": "summary/2026-12/2612.41332.md",
+        "summary_en_path": "summary_en/2026-12/2612.41332.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.41332.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.41332.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -147,86 +144,40 @@
       }
     },
     {
-      "id": "arxiv:2612.39625",
-      "date": "2026-12-23",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "id": "arxiv:2612.41017",
+      "date": "2026-12-24",
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Venus Team",
-        "Weizhi Chen",
-        "Sunhao Dai",
-        "Yong Deng",
-        "Jigang Ding",
-        "Changlong Gao",
-        "Xuanang Gao",
-        "Zhangxuan Gu",
-        "Yuan Guo",
-        "Weitong Huang",
-        "Jianrong Jiang",
-        "Runze Li",
-        "Changle Qu",
-        "Shuheng Shen",
-        "Xinyan Shi",
-        "Minghao Tang",
-        "Qiao Tong",
-        "Guoqing Wang",
-        "Wei Wang",
-        "Xiaofeng Wu",
-        "Hexiong Yang",
-        "Changshuo Zhang",
-        "Yunzhu Zhang",
-        "Beitong Zhou",
-        "Jing Zhou",
-        "Shiwen Cui",
-        "Xinhao Deng",
-        "Xiaohu Du",
-        "Yanrui Du",
-        "Yue Fang",
-        "Zichun Guo",
-        "Chunya Liu",
-        "Yuxuan Liu",
-        "Jianan Ma",
-        "Hongliang Mao",
-        "Yuqi Qing",
-        "Shuo Shao",
-        "Wujun Shi",
-        "Yuhao Sun",
-        "Qiwen Wang",
-        "Ming Wen",
-        "Jialin Wu",
-        "Zhuoer Xu",
-        "Zihan Yan",
-        "Kun Yang",
-        "Sibo Yi",
-        "Shenglin Yin",
-        "Yitong Zhang",
-        "Zhe Zhao",
-        "Jinzhen Lin",
-        "Nanjun Yu",
-        "Wenliang Zeng",
-        "Lianrun Zhang",
-        "Changhua Meng",
-        "Weiqiang Wang"
+        "Qiqi Wan",
+        "Jingyun Zhang",
+        "Hao Peng",
+        "Li Sun",
+        "Zhenhao Huang",
+        "Na Han",
+        "Cunli Mao",
+        "Min He",
+        "Hui Lin"
       ],
-      "institution": "Ant Group",
+      "institution": "Beihang University",
       "summary": {
-        "zh": "Agent-Venus 通过创新的递归自我改进机制和精细化的安全后训练策略，成功在紧凑型 MoE 模型上实现了能力与安全的双重突破。它不仅解决了传统安全对齐带来的能力退化问题，还通过大幅减少生成 token 提升了推理效率，为高效、安全的自主智能体部署提供了新的范式。",
-        "en": "- **Background**: As LLMs evolve into autonomous agents capable of tool use, command execution, and desktop navigation, advancing both capability and safety at compact model scales remains a significant challenge. -..."
+        "zh": "GCL-MAD 通过引入结构化的认知组件和冲突图机制，解决了传统多智能体辩论中错误定位模糊和验证效率低下的问题。该方法将辩论过程细化为对特定认知组件的冲突检测与局部验证，显著提升了 LLM 在复杂推理任务中的准确性和可靠性，为多智能体协作推理提供了新的结构化视角。",
+        "en": "- **Background**: Multi-agent debate (MAD) has emerged as a promising paradigm for enhancing Large Language Model (LLM) reasoning by leveraging interactions among multiple agents to critique and aggregate reasoning..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.39625v1",
-        "pdf": "https://arxiv.org/pdf/2612.39625v1",
-        "github": "https://github.com/inclusionAI/Agent-Venus"
+        "abs": "http://arxiv.org/abs/2612.41017v1",
+        "pdf": "https://arxiv.org/pdf/2612.41017v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.39625.md",
-        "summary_en_path": "summary_en/2026-12/2612.39625.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39625.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39625.md"
+        "summary_zh_path": "summary/2026-12/2612.41017.md",
+        "summary_en_path": "summary_en/2026-12/2612.41017.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.41017.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.41017.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -243,37 +194,40 @@
       }
     },
     {
-      "id": "arxiv:2612.39379",
-      "date": "2026-12-23",
-      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "id": "arxiv:2612.41016",
+      "date": "2026-12-24",
+      "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yaoxin Wu",
-        "Yue Yu",
-        "Hexiang Li",
-        "Jie Gao",
-        "Yingqian Zhang",
-        "Zhiyuan Liu"
+        "Xiangjin Hu",
+        "Shaoxiong Yang",
+        "Yibo Fan",
+        "Jun Xu",
+        "Mengshu Sun",
+        "Xingyu Lu",
+        "Wen Zhang",
+        "Huajun Chen",
+        "Jun Zhou"
       ],
-      "institution": "Eindhoven University of Technology, Delft University of Technology, Southeast University",
+      "institution": "Zhejiang University, Ant Group, Nankai University",
       "summary": {
-        "zh": "本文提出了一种基于决策合约的多智能体协作框架，有效解决了多城市旅行规划中跨领域决策耦合导致的可行性难题。通过分离语义推理与确定性执行，并引入跨域协调器进行全局指导与合约调和，该方法显著提升了复杂约束下的规划成功率，特别是在处理需要回溯修改的冲突场景时表现优异。",
-        "en": "- **Background**: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring joint feasibility of mobility, accommodation, and activity choices under temporal, spatial, budget, and..."
+        "zh": "本文指出了现有深度研究基准在评估动态用户需求适应性方面的空白，提出了 EvolvingResearch 基准。通过构建包含四种演变场景的多轮任务和三维评估体系，研究发现当前前沿模型在处理需求演变，特别是方向切换和范围控制方面存在显著不足。该工作为系统分析智能体的适应性失败提供了重要工具和数据支持。",
+        "en": "- **Background**: Deep research agents solve complex, open-ended questions through iterative web search and analysis. In practice, users often revise or clarify their requirements as research progresses, leading to..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.39379v1",
-        "pdf": "https://arxiv.org/pdf/2612.39379v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.41016v1",
+        "pdf": "https://arxiv.org/pdf/2612.41016v1",
+        "github": "https://github.com/zjukg/EvolvingResearch"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.39379.md",
-        "summary_en_path": "summary_en/2026-12/2612.39379.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.39379.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.39379.md"
+        "summary_zh_path": "summary/2026-12/2612.41016.md",
+        "summary_en_path": "summary_en/2026-12/2612.41016.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.41016.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.41016.md"
       },
       "signals": {
         "priority_keyword": "Agent"

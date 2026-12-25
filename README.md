@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.24_07:38-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.25_07:51-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月24日 07:38</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月25日 07:51</sub></summary>
 <br>
 
-- CAMSPER: a governed agentic AI platform for data-intensive science 
-- A harness for evaluating coding agents that build surrogate models 
-- Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies 
-- Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence 
-- Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning 
+- Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses 
+- Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It 
+- CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows 
+- GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate 
+- EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements? 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-24</span> | **Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**<br><sub>机构: Xi’an Jiaotong University, The Hong Kong University of Science and Technology<br>本文揭示了可插拔 LLM Agent 框架中一种新的攻击面——跨载体组合攻击。通过提出 CrossCraft 框架，作者证明了即使每个组件都通过了独立的安全审查，它们的组合仍可能导致严重的安全违规。实验结果表明该攻击具有高成功率和强隐蔽性，呼吁社区重视跨载体的有害交互并开发相应的防御机制。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41397v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41397.md)  |
+| <span style='display: inline-block; width: 42px;'>12-24</span> | **Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It**<br><sub>机构: Independent Researcher, Vienna, Austria<br>本文深入探讨了LLM智能体监督中的“审计饥饿”现象，指出单纯追求整体召回率的审计策略会因监控器的互补盲点而系统性忽视某些违规类型。通过大规模实验，作者证实了这一现象的存在及其机制（信息缺失与监控器局限性）。作为解决方案，文章提出了一种基于鲁棒线性规划的多目标优化方法，能够在严重饥饿场景下有效恢复对各类违规的覆盖，为构建更公平、全面的LLM智能体监督系统提供了理论依据和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41276v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41276.md)  |
+| <span style='display: inline-block; width: 42px;'>12-24</span> | **CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows**<br><sub>机构: MMLab, CUHK; Alibaba Token Foundry; Zhejiang University; University of Sydney; Chinese University of Hong Kong; Fudan University<br>CADFlow 填补了专业 CAD 工作流评估的空白，揭示了当前多模态智能体在处理复杂、长程、高精度专业任务时的局限性。该基准不仅提供了全面的评估框架，还指出了未来模型在视觉空间推理、长期记忆和工具使用协调性方面的改进方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41332v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41332.md)  |
+| <span style='display: inline-block; width: 42px;'>12-24</span> | **GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate**<br><sub>机构: Beihang University<br>GCL-MAD 通过引入结构化的认知组件和冲突图机制，解决了传统多智能体辩论中错误定位模糊和验证效率低下的问题。该方法将辩论过程细化为对特定认知组件的冲突检测与局部验证，显著提升了 LLM 在复杂推理任务中的准确性和可靠性，为多智能体协作推理提供了新的结构化视角。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41017v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41017.md)  |
+| <span style='display: inline-block; width: 42px;'>12-24</span> | **EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?**<br><sub>机构: Zhejiang University, Ant Group, Nankai University<br>本文指出了现有深度研究基准在评估动态用户需求适应性方面的空白，提出了 EvolvingResearch 基准。通过构建包含四种演变场景的多轮任务和三维评估体系，研究发现当前前沿模型在处理需求演变，特别是方向切换和范围控制方面存在显著不足。该工作为系统分析智能体的适应性失败提供了重要工具和数据支持。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41016v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41016.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/zjukg/EvolvingResearch)</div> |
 | <span style='display: inline-block; width: 42px;'>12-23</span> | **CAMSPER: a governed agentic AI platform for data-intensive science**<br><sub>机构: University of Cambridge<br>CAMSPER 是一个创新的治理型代理 AI 平台，旨在解决数据密集型科学研究中知识碎片化和基础设施管理复杂的问题。通过引入严格的治理框架、项目记忆机制和多步任务规划能力，它成功地将 LLM 的能力扩展到实际的科学工作流和基础设施运维中。其在天文学和癌症研究中的初步部署证明了其在提高科研效率和保障数据安全方面的巨大潜力，为未来科学 AI 平台的建设提供了重要参考。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39236v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39236.md)  |
 | <span style='display: inline-block; width: 42px;'>12-23</span> | **A harness for evaluating coding agents that build surrogate models**<br><sub>机构: Purdue University<br>本文提出了一种严谨的评估框架 Harn，用于测试代码智能体自动构建科学机器学习代理模型的能力。通过严格的隔离和盲测机制，解决了以往评估中存在的公平性问题。实验结果表明，配备适当工具的智能体在绝大多数工程场景下能可靠地替代人类专家完成代理模型的构建，标志着自动化科学机器学习迈出了重要一步。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39727v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39727.md)  |
 | <span style='display: inline-block; width: 42px;'>12-23</span> | **Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies**<br><sub>机构: University of Illinois Urbana-Champaign<br>本文针对 LLM 代理在遵循复杂领域策略时的痛点，提出了 SteerGen 框架。通过设计可判定的 WO-TDL 策略语言，解决了现有方法在完整性、效率和反馈缺失方面的问题。SteerGen 不仅能高效地进行运行时验证，还能在检测到潜在违规时提供具体的纠正路径，显著提升了代理在复杂多步任务中的成功率和鲁棒性，特别是在处理低层级模型和对抗性环境时表现优异。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.39241v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.39241.md)  |
