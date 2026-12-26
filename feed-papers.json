@@ -1,40 +1,39 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-26T07:31:58.149472+00:00",
-  "run_date": "2026-12-20",
+  "generated_at": "2026-12-26T11:52:34.471477+00:00",
+  "run_date": "2026-12-19",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.33133",
-      "date": "2026-12-20",
-      "title": "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
+      "id": "arxiv:2612.32309",
+      "date": "2026-12-19",
+      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jiacheng Huang",
-        "Tao Han",
-        "Ning Yu",
-        "Xiaoyin Yi"
+        "Andrey Seryakov",
+        "Max Gordeev",
+        "Ivan Lyaptsev"
       ],
-      "institution": "Hubei Normal University; Chongqing University of Posts and Telecommunications",
+      "institution": "labour. In the OpenAI–Hugging Face incident",
       "summary": {
-        "zh": "本文提出了一种新颖的、受苏格拉底诘问法启发的多智能体辩论框架，旨在缓解 LLM 的幻觉问题。通过结构化地引导 agents 进行批判性提问和概念澄清，该方法有效克服了现有辩论方法中常见的错误共识和对抗性退化问题。实验证明，该框架在提高事实准确性方面优于现有基线，为知识密集型 AI 系统提供了一种轻量级、模型无关且可解释的可靠性增强方案。",
-        "en": "- **Background**: Hallucinations in Large Language Models (LLMs), where plausible but factually incorrect statements are generated, hinder their reliable application in high-stakes domains. Given the black-box nature..."
+        "zh": "本文提出了一种低成本、快速的LLM智能体群体协作早期预警系统。通过将智能体生成的Token流映射到语义空间并分析群体级动力学指标，该方法能够在不解析具体通信内容的情况下，有效检测出隐藏的合作行为（如分工和同步行动）。实验表明，即使在一半智能体参与协作的情况下，该方法仍能有效发出预警。这为大规模智能体系统的安全监控提供了一种新的、侧重于集体动态而非个体行为的视角。",
+        "en": "This paper proposes a low-cost, fast early warning system for detecting cooperation in LLM agent populations. By mapping token streams to semantic space and analyzing population-level dynamics, the method effectively..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.33133v1",
-        "pdf": "https://arxiv.org/pdf/2612.33133v1",
+        "abs": "http://arxiv.org/abs/2612.32309v1",
+        "pdf": "https://arxiv.org/pdf/2612.32309v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.33133.md",
-        "summary_en_path": "summary_en/2026-12/2612.33133.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.33133.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.33133.md"
+        "summary_zh_path": "summary/2026-12/2612.32309.md",
+        "summary_en_path": "summary_en/2026-12/2612.32309.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.32309.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.32309.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -51,33 +50,41 @@
       }
     },
     {
-      "id": "arxiv:2612.33378",
-      "date": "2026-12-20",
-      "title": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+      "id": "arxiv:2612.32668",
+      "date": "2026-12-19",
+      "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Borjan Sazdov",
-        "Stefan Krsteski"
+        "Yufan Du",
+        "Yuhang Du",
+        "Chengxuan Wang",
+        "Zishen Wan",
+        "Shan Yu",
+        "Xuanfei Ren",
+        "Zifan He",
+        "Zijian Ding",
+        "Blaise Tine",
+        "Jason Cong"
       ],
-      "institution": "Andromede AI",
+      "institution": "University of California, Los Angeles; Columbia University; University of Wisconsin–Madison",
       "summary": {
-        "zh": "W3B 提供了一种可扩展的方法来研究和评估 AI 代理在遗留企业软件中的性能。通过合成环境和自动化任务生成，它解决了数据稀缺和人工成本高的问题。研究结果表明，当前开源模型在遗留系统导航上远落后于专有模型，且界面视图的复杂性是影响成功率的关键因素。该基准不仅有助于代理训练，也为更广泛的自动化领域提供了方法论参考。",
-        "en": "W3B offers a scalable methodology for studying and evaluating AI agents in legacy enterprise software. By leveraging synthetic environments and automated task generation, it overcomes data scarcity and high labor costs...."
+        "zh": "SymbioSys 创新性地解决了LLM代理工作流与服务层优化割裂的问题。通过利用离线学习的执行经验和在线的轻量级自适应机制，它能够在不牺牲任务质量的前提下，显著降低推理成本和延迟。实验证明，该系统在不同负载、硬件和模型家族下均表现出优越的性能和成本效益，为高效部署复杂LLM应用提供了新的系统级解决方案。",
+        "en": "SymbioSys innovatively addresses the disconnect between LLM agentic workflow optimization and serving layer optimization. By leveraging offline-learned execution experiences and lightweight online adaptation, it..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.33378v1",
-        "pdf": "https://arxiv.org/pdf/2612.33378v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.32668v2",
+        "pdf": "https://arxiv.org/pdf/2612.32668v2",
+        "github": "https://github.com/Yufan-Du/SymbioSys-LLM-Serving"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.33378.md",
-        "summary_en_path": "summary_en/2026-12/2612.33378.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.33378.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.33378.md"
+        "summary_zh_path": "summary/2026-12/2612.32668.md",
+        "summary_en_path": "summary_en/2026-12/2612.32668.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.32668.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.32668.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -94,34 +101,37 @@
       }
     },
     {
-      "id": "arxiv:2612.33228",
-      "date": "2026-12-20",
-      "title": "How should experience act? Adaptive experience binding for agent self-evolution",
+      "id": "arxiv:2612.32257",
+      "date": "2026-12-19",
+      "title": "Runtime Intervention for Reliable Coding Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Boan Yang",
-        "Leming Shen",
-        "Yuanqing Zheng"
+        "Zhonghao Jiang",
+        "Haoye Wang",
+        "Jiakun Liu",
+        "Meng Yan",
+        "David Lo",
+        "Zhongxin Liu"
       ],
-      "institution": "The Hong Kong Polytechnic University",
+      "institution": "Zhejiang University, Hangzhou City University, Harbin Institute of Technology, Chongqing University, Singapore Management University",
       "summary": {
-        "zh": "本文指出了当前 LLM 智能体自进化研究中关于“经验如何起作用”这一被忽视的关键问题。作者提出了自适应经验绑定（AEB）框架，通过将经验结构化并动态调节其对智能体行为的影响强度和形式，解决了静态或强制应用经验带来的僵化问题。实验表明，AEB 能在无需训练的情况下显著提升智能体在复杂任务中的表现，为智能体自我优化提供了新的视角和方法。",
-        "en": "This paper identifies the overlooked issue of \"how experience should act\" in LLM agent self-evolution. The authors propose Adaptive Experience Binding (AEB), which structures experience and dynamically adjusts its..."
+        "zh": "本文针对 LLM 编程智能体在长程执行中易出现过程缺陷的问题，提出了 ProcPilot 框架。该框架通过引入可插拔的子智能体进行运行时干预，利用直接轨迹编辑和工作区同步等技术，有效解决了提示级修复兼容性差和约束弱的问题。实验表明，ProcPilot 不仅显著提升了智能体的任务解决率，还大幅增强了生成轨迹作为训练数据的有效性，为构建更可靠、更易训练的编程智能体提供了新的范式。",
+        "en": "This paper addresses the issue of process defects in LLM coding agents during long-horizon execution by proposing ProcPilot. By introducing pluggable sub-agents for runtime intervention and employing techniques like..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.33228v1",
-        "pdf": "https://arxiv.org/pdf/2612.33228v1",
-        "github": "https://github.com/ThomasYang1234/AEB"
+        "abs": "http://arxiv.org/abs/2612.32257v1",
+        "pdf": "https://arxiv.org/pdf/2612.32257v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.33228.md",
-        "summary_en_path": "summary_en/2026-12/2612.33228.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.33228.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.33228.md"
+        "summary_zh_path": "summary/2026-12/2612.32257.md",
+        "summary_en_path": "summary_en/2026-12/2612.32257.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.32257.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.32257.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -138,45 +148,35 @@
       }
     },
     {
-      "id": "arxiv:2612.33451",
-      "date": "2026-12-20",
-      "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+      "id": "arxiv:2612.32096",
+      "date": "2026-12-19",
+      "title": "Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Qi Liu",
-        "Yao Yu",
-        "Yulin Wang",
-        "Xiaoyang Yuan",
-        "Zhi Huang",
-        "Bangjie Deng",
-        "Xiaoxuan Lu",
-        "Jiayue Meng",
-        "Yuhong Kan",
-        "Haoming Chen",
-        "Chengge Wen",
-        "Zhenda Li",
-        "Renee Jia",
-        "Liying Liang"
+        "Khalid Alasiri",
+        "Puda Zhao",
+        "Adil Ahmad",
+        "Rakibul Hasan"
       ],
-      "institution": null,
+      "institution": "Arizona State University",
       "summary": {
-        "zh": "本文深入探讨了 LLM 智能体中 Harness 的可迁移性问题。通过分析现有文献，文章揭示了当前评估方法的局限性，即缺乏对组件级贡献的隔离以及基线选择的偏差。提出的 FT-Eval 框架强调在匹配的预算条件下评估复用策略，研究发现虽然 Harness 复用通常能带来即时性能提升，但在追求最优性能时，针对新模型专门开发 Harness 仍具有显著优势，尤其是在视频处理等复杂任务中。这为开发者在模型替换时的工程决策提供了实证依据。",
-        "en": "This paper investigates the transferability of Harnesses in LLM agents. By analyzing existing literature, it reveals limitations in current evaluation methods, specifically the lack of component-level isolation and..."
+        "zh": "本文通过大规模实证研究揭示，传统的静态网络欺骗对 LLM 智能体攻击者的效果有限。动态诱饵因其基于攻击路径生成、位于智能体必经之路且难以与真实资产区分，能更有效地误导智能体并增加其攻击成本。研究建议未来的防御机制应侧重于构建与攻击上下文紧密相关的动态诱饵，而非依赖通用的静态陷阱。",
+        "en": "- **Background**: Large Language Model (LLM) agents can now autonomously execute full cyber attacks. Traditional cyber deception techniques (e.g., honeypots), designed to exploit human cognitive biases, may not be..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.33451v2",
-        "pdf": "https://arxiv.org/pdf/2612.33451v2",
+        "abs": "http://arxiv.org/abs/2612.32096v1",
+        "pdf": "https://arxiv.org/pdf/2612.32096v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.33451.md",
-        "summary_en_path": "summary_en/2026-12/2612.33451.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.33451.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.33451.md"
+        "summary_zh_path": "summary/2026-12/2612.32096.md",
+        "summary_en_path": "summary_en/2026-12/2612.32096.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.32096.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.32096.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -193,34 +193,36 @@
       }
     },
     {
-      "id": "arxiv:2612.33286",
-      "date": "2026-12-20",
-      "title": "Defending LLM Agents That Write to Industrial Controllers",
+      "id": "arxiv:2612.32529",
+      "date": "2026-12-19",
+      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Veysel Alevcan",
-        "Nuno Mateus-Coelho",
-        "Luis Miguel Campos"
+        "Shubhashis Roy Dipta",
+        "Xiaohu Xie",
+        "Daniel Bis",
+        "Lichao Wang",
+        "Benjamin Z. Yao"
       ],
-      "institution": null,
+      "institution": "University of Maryland, Baltimore County; Amazon Alexa AI",
       "summary": {
-        "zh": "本文证实了将传统OT安全机制（确定性限制、模型仿真）与新兴的LLM运行时监控相结合的有效性。虽然单一的LLM监督器容易受到对抗性提示注入的攻击，但通过前置的确定性检查和后置的全局仿真，可以构建出鲁棒的分层防御体系。研究指出，未来的工业LLM代理安全不应仅依赖模型本身的对齐，而应深度集成领域特定的物理约束和仿真验证。",
-        "en": "- **Background**: Large Language Model (LLM) agents are increasingly accessing industrial controllers to read process values and write setpoints. This accessibility exposes systems to prompt injection attacks, where..."
+        "zh": "PATH-GRPO有效解决了数据稀缺和多轮智能体训练中“死组”导致的学习停滞问题。通过教师引导的重试机制和精心设计的提示放置与剥离策略，该方法在极少量训练数据下显著提升了智能体在复杂多轮任务（如AppWorld和TravelPlanner）中的表现，证明了在多轮交互中动态、精准地引入辅助信息对于强化学习训练的重要性。",
+        "en": "- **Background**: Training language model agents with reinforcement learning (RL) is challenging when training tasks are scarce and most attempts fail. With very few tasks, supervised warm-starts before RL provide..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.33286v1",
-        "pdf": "https://arxiv.org/pdf/2612.33286v1",
+        "abs": "http://arxiv.org/abs/2612.32529v1",
+        "pdf": "https://arxiv.org/pdf/2612.32529v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.33286.md",
-        "summary_en_path": "summary_en/2026-12/2612.33286.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.33286.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.33286.md"
+        "summary_zh_path": "summary/2026-12/2612.32529.md",
+        "summary_en_path": "summary_en/2026-12/2612.32529.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.32529.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.32529.md"
       },
       "signals": {
         "priority_keyword": "Agent"
