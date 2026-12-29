@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.25_07:51-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.29_08:37-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月25日 07:51</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月29日 08:37</sub></summary>
 <br>
 
-- Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses 
-- Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It 
-- CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows 
-- GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate 
-- EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements? 
+- Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents 
+- Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents 
+- Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution 
+- GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations 
+- Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-28</span> | **Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents**<br><sub>机构: Towson University<br>本文通过严格的预注册研究证明，合成基准测试中的验证器通过率 alone 并不能确立行为保真度。接受的项目与被拒绝的项目在复现参考基准行为方面没有显著差异，且评估结论高度依赖于所选的参考基准。因此，研究者应报告相对于特定参考基准的行为保真度，而非仅报告通过率。文章提供的审计工具有助于更严谨地评估合成基准的质量。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44534v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44534.md)  |
+| <span style='display: inline-block; width: 42px;'>12-28</span> | **Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**<br><sub>机构: Norwegian University of Science and Technology<br>本文揭示了LLM智能体服务中KV缓存管理的一个关键问题：即“相同文本，不同缓存”对智能体行为的影响。通过提出一种新的表征协议，论文证明了在服务系统中移除已处理的工具响应并保留智能体消息是安全的，且在缓存驱逐后基于剩余上下文进行低成本重建不仅能大幅加速推理，还能保持智能体决策的高度一致性。这为未来LLM智能体的缓存管理协议提供了重要的理论依据和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44916v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44916.md)  |
+| <span style='display: inline-block; width: 42px;'>12-28</span> | **Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution**<br><sub>机构: Ant Group<br>AgentGo 填补了 LLM 智能体路径定向测试的空白。通过结合控制流图编译、约束求解提示合成以及多维度的轨迹对齐与评估机制，它有效地解决了非结构化指令下的路径验证难题。实验证明，该方法能显著提高特定路径的测试覆盖率，并更准确地识别智能体在复杂工作流中的结构性偏离和规则违反行为，为企业级智能体的可靠部署提供了有力工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44623v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44623.md)  |
+| <span style='display: inline-block; width: 42px;'>12-28</span> | **GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations**<br><sub>机构: Zhejiang University; University of Bristol<br>本文针对现代电力系统网络物理耦合带来的操作复杂性，提出了开源仿真平台 PyCPSim 和自主 LLM Agent GridOPA。PyCPSim 解决了连续物理动态与离散异步信息层的多速率协同仿真难题，确保了模拟的物理真实性。GridOPA 则突破了现有 LLM 工具仅作为被动翻译器的局限，能够自主探索控制策略并验证稳定性。实验表明，GridOPA 在任务成功率上显著优于基线方法（如 Claude Code），同时在计算效率（Token 和调用次数）上实现了数量级的优化，为自动化电网运营提供了高效、准确的解决方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44541v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44541.md)  |
+| <span style='display: inline-block; width: 42px;'>12-28</span> | **Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming**<br><sub>机构: Huazhong University of Science and Technology, Tsinghua University, Beijing Institute of Mathematical Sciences and Applications<br>本文从因果推断的角度重新定义了机器遗忘，指出核心难点在于确定每个事实的反事实目标。通过理论证明现有数据不足以揭示该目标，并提出利用基础模型和新事实进行估算的方法。在此基础上，提出了 Astra 智能体，通过直接编程权重而非梯度下降来实现遗忘。实验表明，Astra 在逐个事实的遗忘精度、模型效用保持以及抵抗后续训练恢复方面均显著优于现有的基于梯度的遗忘方法，真正实现了“仿佛从未学习过”的遗忘效果。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44693v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44693.md)  |
 | <span style='display: inline-block; width: 42px;'>12-24</span> | **Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses**<br><sub>机构: Xi’an Jiaotong University, The Hong Kong University of Science and Technology<br>本文揭示了可插拔 LLM Agent 框架中一种新的攻击面——跨载体组合攻击。通过提出 CrossCraft 框架，作者证明了即使每个组件都通过了独立的安全审查，它们的组合仍可能导致严重的安全违规。实验结果表明该攻击具有高成功率和强隐蔽性，呼吁社区重视跨载体的有害交互并开发相应的防御机制。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41397v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41397.md)  |
 | <span style='display: inline-block; width: 42px;'>12-24</span> | **Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It**<br><sub>机构: Independent Researcher, Vienna, Austria<br>本文深入探讨了LLM智能体监督中的“审计饥饿”现象，指出单纯追求整体召回率的审计策略会因监控器的互补盲点而系统性忽视某些违规类型。通过大规模实验，作者证实了这一现象的存在及其机制（信息缺失与监控器局限性）。作为解决方案，文章提出了一种基于鲁棒线性规划的多目标优化方法，能够在严重饥饿场景下有效恢复对各类违规的覆盖，为构建更公平、全面的LLM智能体监督系统提供了理论依据和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41276v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41276.md)  |
 | <span style='display: inline-block; width: 42px;'>12-24</span> | **CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows**<br><sub>机构: MMLab, CUHK; Alibaba Token Foundry; Zhejiang University; University of Sydney; Chinese University of Hong Kong; Fudan University<br>CADFlow 填补了专业 CAD 工作流评估的空白，揭示了当前多模态智能体在处理复杂、长程、高精度专业任务时的局限性。该基准不仅提供了全面的评估框架，还指出了未来模型在视觉空间推理、长期记忆和工具使用协调性方面的改进方向。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.41332v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.41332.md)  |
