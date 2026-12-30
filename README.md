@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.29_08:37-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.30_08:11-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月29日 08:37</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月30日 08:11</sub></summary>
 <br>
 
-- Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents 
-- Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents 
-- Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution 
-- GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations 
-- Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming 
+- REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash 
+- SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models 
+- EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots 
+- Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents 
+- The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-29</span> | **REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash**<br><sub>机构: Xiaohongshu (Rednote AI)<br>REDKNOT-MLA 通过创新的跨前缀深度状态复用机制，成功解决了多智能体系统中因重复处理相同上下文而导致的高成本和低效率问题。它不仅在硬件层面实现了针对 Ascend NPU 的深度优化，还在保持模型精度不变的前提下，大幅降低了推理成本并显著提升了吞吐量和延迟表现，为多智能体系统的规模化部署提供了极具竞争力的基础设施方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46785v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46785.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/rednote-machine-learning/RedKnot)</div> |
+| <span style='display: inline-block; width: 42px;'>12-29</span> | **SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models**<br><sub>机构: Universal Artificial Intelligence Research Institute Inc.<br>SPOF-Bench 揭示了在序列风险管理中，识别单点故障本身不足以防止投资组合损失。长期偿付能力同样取决于风险暴露限制、及时退出和校准的失败估计。该基准通过严格的预算匹配和可重放机制，证明了低成本 System-1 模型在特定条件下可媲美昂贵 LLM 的经济效益，并强调了将概率校准与动作控制解耦评估的重要性，为工程师提供了在匹配预算下比较架构和独立审计校准的工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46406v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46406.md)  |
+| <span style='display: inline-block; width: 42px;'>12-29</span> | **EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots**<br><sub>机构: University of Waterloo<br>EchoCUA 通过创新性地结合历史响应重用（EchoTree）和等待时间并行推测（EchoWait），解决了计算机使用代理中因文本重复和界面等待导致的低效问题。该方法在不牺牲任务成功率的前提下，大幅降低了端到端延迟并提高了 GPU 利用率，为实时、高效的 GUI 代理部署提供了重要的系统级优化方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.47105v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.47105.md)  |
+| <span style='display: inline-block; width: 42px;'>12-29</span> | **Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**<br><sub>机构: Tsinghua University<br>本文揭示了 LLM 代理防御机制中的一个严重漏洞：旨在保护系统的“检测后移除”策略可能被武器化，成为攻击者删除关键事实的工具。通过提出“移除劫持”概念和 D2D 攻击框架，作者证明了在许多情况下，启用防御反而会显著降低代理的可靠性和可用性。研究建议未来的防御设计应注重数据溯源，以在清理恶意内容时保留任务关键事实，避免陷入“越防御越脆弱”的困境。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46389v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46389.md)  |
+| <span style='display: inline-block; width: 42px;'>12-29</span> | **The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems**<br><sub>机构: Technical University of Munich<br>本文强调了在 LLM Agent 记忆系统中，写入时协调（Write-Time Reconciliation）的重要性。研究表明，仅仅依赖名称匹配的 Schema 是危险的，甚至不如没有 Schema。为了确保记忆系统的准确性，Schema 必须明确声明数据的多重性（如是否为列表）和别名，且提取器必须严格适配这些定义。通过正确的 Schema 设计和写入规则（如新值优先），可以显著减少过时信息的干扰，提高 Agent 回答的时效性和准确性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46553v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46553.md)  |
 | <span style='display: inline-block; width: 42px;'>12-28</span> | **Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents**<br><sub>机构: Towson University<br>本文通过严格的预注册研究证明，合成基准测试中的验证器通过率 alone 并不能确立行为保真度。接受的项目与被拒绝的项目在复现参考基准行为方面没有显著差异，且评估结论高度依赖于所选的参考基准。因此，研究者应报告相对于特定参考基准的行为保真度，而非仅报告通过率。文章提供的审计工具有助于更严谨地评估合成基准的质量。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44534v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44534.md)  |
 | <span style='display: inline-block; width: 42px;'>12-28</span> | **Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents**<br><sub>机构: Norwegian University of Science and Technology<br>本文揭示了LLM智能体服务中KV缓存管理的一个关键问题：即“相同文本，不同缓存”对智能体行为的影响。通过提出一种新的表征协议，论文证明了在服务系统中移除已处理的工具响应并保留智能体消息是安全的，且在缓存驱逐后基于剩余上下文进行低成本重建不仅能大幅加速推理，还能保持智能体决策的高度一致性。这为未来LLM智能体的缓存管理协议提供了重要的理论依据和实践指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44916v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44916.md)  |
 | <span style='display: inline-block; width: 42px;'>12-28</span> | **Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution**<br><sub>机构: Ant Group<br>AgentGo 填补了 LLM 智能体路径定向测试的空白。通过结合控制流图编译、约束求解提示合成以及多维度的轨迹对齐与评估机制，它有效地解决了非结构化指令下的路径验证难题。实验证明，该方法能显著提高特定路径的测试覆盖率，并更准确地识别智能体在复杂工作流中的结构性偏离和规则违反行为，为企业级智能体的可靠部署提供了有力工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.44623v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.44623.md)  |
