@@ -1,57 +1,39 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-30T08:11:23.293420+00:00",
-  "run_date": "2026-12-29",
+  "generated_at": "2026-12-31T08:11:57.985284+00:00",
+  "run_date": "2026-12-30",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.46785",
-      "date": "2026-12-29",
-      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "id": "arxiv:2612.48376",
+      "date": "2026-12-30",
+      "title": "Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yang Liu",
-        "Junhao Hu",
-        "Hongyan Chen",
-        "Huayi Jin",
-        "Canhui Chen",
-        "Guanjie Chen",
-        "Ruozhou He",
-        "Chenchen Hong",
-        "Tiancheng Hu",
-        "Nianqi Li",
-        "Anmin Liu",
-        "Yifei Liu",
-        "Yilong Luo",
-        "Mingxiao Ma",
-        "Bing Tian",
-        "Boyu Wang",
-        "Yuzheng Wang",
-        "Zhiyong Wang",
-        "Biao Zhang",
-        "Zhaokai Luo",
-        "Tao Xie"
+        "Baizhi Wang",
+        "Kun Zhang",
+        "Rui Yan"
       ],
-      "institution": "Xiaohongshu (Rednote AI)",
+      "institution": "University of Science and Technology of China (USTC)",
       "summary": {
-        "zh": "REDKNOT-MLA 通过创新的跨前缀深度状态复用机制，成功解决了多智能体系统中因重复处理相同上下文而导致的高成本和低效率问题。它不仅在硬件层面实现了针对 Ascend NPU 的深度优化，还在保持模型精度不变的前提下，大幅降低了推理成本并显著提升了吞吐量和延迟表现，为多智能体系统的规模化部署提供了极具竞争力的基础设施方案。",
-        "en": "- **Background**: Multi-agent LLM workflows (e.g., autonomous software engineering, multi-hop reasoning) execute as Directed Acyclic Graphs (DAGs) where specialized sub-agents repeatedly consume identical source files,..."
+        "zh": "本文通过引入DesertSoc测试平台，深入探讨了在资源极度稀缺条件下，LLM代理社会中的权力、制度和通信如何重塑生存格局。研究证明，更强的模型和更丰富的通信并不必然促进合作，反而可能放大否决权、冲突和不平等。治理LLM社会需要对言语、指令和通信渠道进行细致的席位级审计，以理解谁在承担制度变化的成本。",
+        "en": "- **Background**: As LLM agents take on autonomous roles in negotiation and coordination, artificial societies face institutional tensions similar to political economy. Under fatal scarcity, individual capability and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.46785v1",
-        "pdf": "https://arxiv.org/pdf/2612.46785v1",
-        "github": "https://github.com/rednote-machine-learning/RedKnot"
+        "abs": "http://arxiv.org/abs/2612.48376v1",
+        "pdf": "https://arxiv.org/pdf/2612.48376v1",
+        "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.46785.md",
-        "summary_en_path": "summary_en/2026-12/2612.46785.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.46785.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.46785.md"
+        "summary_zh_path": "summary/2026-12/2612.48376.md",
+        "summary_en_path": "summary_en/2026-12/2612.48376.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48376.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48376.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -68,32 +50,42 @@
       }
     },
     {
-      "id": "arxiv:2612.46406",
-      "date": "2026-12-29",
-      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "id": "arxiv:2612.48915",
+      "date": "2026-12-30",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Zidan Zhu"
+        "Yan Zhan",
+        "Ziteng Feng",
+        "Yuxiang Xie",
+        "Zhenyu Cui",
+        "Mengkai Hou",
+        "Wanting Zhang",
+        "Tingyuan Zhu",
+        "Xin Wang",
+        "Yunze Song",
+        "Shaobo Liu",
+        "Zhijun Gao"
       ],
-      "institution": "Universal Artificial Intelligence Research Institute Inc.",
+      "institution": "Peking University, University of Science and Technology of China",
       "summary": {
-        "zh": "SPOF-Bench 揭示了在序列风险管理中，识别单点故障本身不足以防止投资组合损失。长期偿付能力同样取决于风险暴露限制、及时退出和校准的失败估计。该基准通过严格的预算匹配和可重放机制，证明了低成本 System-1 模型在特定条件下可媲美昂贵 LLM 的经济效益，并强调了将概率校准与动作控制解耦评估的重要性，为工程师提供了在匹配预算下比较架构和独立审计校准的工具。",
-        "en": "SPOF-Bench reveals that identifying single points of failure is insufficient to prevent portfolio loss in sequential risk management. Long-term solvency equally depends on exposure limits, timely exits, and calibrated..."
+        "zh": "本文指出了当前 LLM 智能体自我改进过程中存在的归因偏差问题，即容易将随机成功误认为是编辑带来的改进。为此，作者提出了 EviMap，一种基于实测证据的共享记忆机制。EviMap 通过分析跨版本的任务历史，严格区分个体任务的偶然成功与编辑带来的整体性能增益。实验表明，该方法在多个基准测试上显著优于现有的 Meta-Harness 基线，有效提升了智能体自我优化的效率和准确性，为构建更可靠的自改进 LLM 代理提供了新的思路。",
+        "en": "This paper identifies attribution bias in LLM agent self-improvement, where random successes are mistaken for improvements from edits. The authors propose EviMap, a measured evidence-based shared memory mechanism. By..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.46406v1",
-        "pdf": "https://arxiv.org/pdf/2612.46406v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.48915v1",
+        "pdf": "https://arxiv.org/pdf/2612.48915v1",
+        "github": "https://github.com/EviMap/EviMap"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.46406.md",
-        "summary_en_path": "summary_en/2026-12/2612.46406.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.46406.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.46406.md"
+        "summary_zh_path": "summary/2026-12/2612.48915.md",
+        "summary_en_path": "summary_en/2026-12/2612.48915.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48915.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48915.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -110,37 +102,37 @@
       }
     },
     {
-      "id": "arxiv:2612.47105",
-      "date": "2026-12-29",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "id": "arxiv:2612.48936",
+      "date": "2026-12-30",
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Xiangru Jian",
-        "Zhiang Wu",
-        "Lingwei Gu",
-        "Wei Pang",
-        "Jimmy Lin",
-        "Hong Zhang"
+        "Tzu-Chun Chen",
+        "Sibtain Hamayun",
+        "Ping Hou",
+        "Yang Li",
+        "Trang Thi Nguyen",
+        "Nobuko Yoshida"
       ],
-      "institution": "University of Waterloo",
+      "institution": "University of Oxford",
       "summary": {
-        "zh": "EchoCUA 通过创新性地结合历史响应重用（EchoTree）和等待时间并行推测（EchoWait），解决了计算机使用代理中因文本重复和界面等待导致的低效问题。该方法在不牺牲任务成功率的前提下，大幅降低了端到端延迟并提高了 GPU 利用率，为实时、高效的 GUI 代理部署提供了重要的系统级优化方案。",
-        "en": "- **Background**: Computer-use agents (CUAs) automate tasks by alternating between multimodal LLM calls and waiting for GUI updates. Existing CUAs suffer from inefficiency due to highly repetitive output generation..."
+        "zh": "ProtoGuard 通过引入基于多方会话类型（MPST）的形式化协议，解决了 LLM 多智能体系统中的交互安全和协调正确性问题。该方法结合了静态形式化验证和运行时强制执行，不仅消除了死锁和协议违规，还大幅提升了任务完成率和执行效率，同时降低了 Token 成本。研究表明，形式化验证的规范可以作为随机性 LLM 智能体的原则性执行层，为构建可靠的多智能体系统提供了新范式。",
+        "en": "- **Background**: LLM agent teams are commonly coordinated via workflow graphs, but structural and I/O type checks fail to ensure interaction safety. Agents may deadlock, fail to propagate decisions, or act prematurely."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.47105v1",
-        "pdf": "https://arxiv.org/pdf/2612.47105v1",
-        "github": null
+        "abs": "http://arxiv.org/abs/2612.48936v1",
+        "pdf": "https://arxiv.org/pdf/2612.48936v1",
+        "github": "https://github.com/ginaecho/protoguard-session-typed-agents"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.47105.md",
-        "summary_en_path": "summary_en/2026-12/2612.47105.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.47105.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.47105.md"
+        "summary_zh_path": "summary/2026-12/2612.48936.md",
+        "summary_en_path": "summary_en/2026-12/2612.48936.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48936.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48936.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -157,40 +149,32 @@
       }
     },
     {
-      "id": "arxiv:2612.46389",
-      "date": "2026-12-29",
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "id": "arxiv:2612.48435",
+      "date": "2026-12-30",
+      "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Weixian Deng",
-        "Zhiwei Xu",
-        "Xiaolin Peng",
-        "Tian Qiu",
-        "Jiabao Gao",
-        "Zirui Li",
-        "Xuyang Liu",
-        "Hai Wan",
-        "Xibin Zhao"
+        "Youzhi Zhang"
       ],
-      "institution": "Tsinghua University",
+      "institution": "Hong Kong Institute of Science & Innovation, Chinese Academy of Sciences",
       "summary": {
-        "zh": "本文揭示了 LLM 代理防御机制中的一个严重漏洞：旨在保护系统的“检测后移除”策略可能被武器化，成为攻击者删除关键事实的工具。通过提出“移除劫持”概念和 D2D 攻击框架，作者证明了在许多情况下，启用防御反而会显著降低代理的可靠性和可用性。研究建议未来的防御设计应注重数据溯源，以在清理恶意内容时保留任务关键事实，避免陷入“越防御越脆弱”的困境。",
-        "en": "- **Background**: LLM agents often employ \"detect-then-remove\" defenses to protect against indirect prompt injection by stripping suspicious spans from untrusted tool outputs. - **Limitations of Existing Work**: Prior..."
+        "zh": "本文针对博弈论在实际应用中面临的模型复杂度与信息完整性之间的矛盾，提出了CAGTA框架。该框架创新性地引入LLM作为中间层，将现实世界中非结构化、动态变化的上下文信息转化为传统博弈求解器可处理的数值参数。这种方法既保留了关键的环境信息，又利用了成熟求解器的最优性保证，有效解决了开放动态博弈中的策略制定难题，并在安全和拍卖场景中验证了其优越性。",
+        "en": "This paper addresses the conflict between model complexity and information completeness in practical game theory applications by proposing the CAGTA framework. By innovatively introducing an LLM as an intermediate..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.46389v1",
-        "pdf": "https://arxiv.org/pdf/2612.46389v1",
+        "abs": "http://arxiv.org/abs/2612.48435v1",
+        "pdf": "https://arxiv.org/pdf/2612.48435v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.46389.md",
-        "summary_en_path": "summary_en/2026-12/2612.46389.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.46389.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.46389.md"
+        "summary_zh_path": "summary/2026-12/2612.48435.md",
+        "summary_en_path": "summary_en/2026-12/2612.48435.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48435.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48435.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -207,33 +191,33 @@
       }
     },
     {
-      "id": "arxiv:2612.46553",
-      "date": "2026-12-29",
-      "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+      "id": "arxiv:2612.49102",
+      "date": "2026-12-30",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Abhishek Chauhan",
-        "Jawid Baktash"
+        "Weibo Li",
+        "Xiyang Hu"
       ],
-      "institution": "Technical University of Munich",
+      "institution": "Arizona State University",
       "summary": {
-        "zh": "本文强调了在 LLM Agent 记忆系统中，写入时协调（Write-Time Reconciliation）的重要性。研究表明，仅仅依赖名称匹配的 Schema 是危险的，甚至不如没有 Schema。为了确保记忆系统的准确性，Schema 必须明确声明数据的多重性（如是否为列表）和别名，且提取器必须严格适配这些定义。通过正确的 Schema 设计和写入规则（如新值优先），可以显著减少过时信息的干扰，提高 Agent...",
-        "en": "- **Background**: As LLM agents are deployed in personal assistants and QA systems, persistent memory becomes critical. Current memory systems increasingly delegate the decision of which existing item to replace to code..."
+        "zh": "本文深入剖析了多智能体 LLM 中隐藏状态的结构特性。研究发现，共享上下文能通过增加线性方向的共享来有效对齐智能体内部表示，且这种对齐独立于答案内容的改变。更重要的是，研究质疑了当前潜在通信方法中“私有”特征标签的有效性，证明其往往不能真实反映智能体特异性信息。这一发现对设计更高效、可靠的多智能体通信机制具有重要启示，提示未来工作需重新审视特征分割的依据。",
+        "en": "- **Background**: Multi-agent LLM systems are shifting from text exchange to direct hidden-state communication. Existing methods typically split internal states into \"shared\" and \"private\" latent features for optimized..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.46553v1",
-        "pdf": "https://arxiv.org/pdf/2612.46553v1",
+        "abs": "http://arxiv.org/abs/2612.49102v1",
+        "pdf": "https://arxiv.org/pdf/2612.49102v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.46553.md",
-        "summary_en_path": "summary_en/2026-12/2612.46553.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.46553.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.46553.md"
+        "summary_zh_path": "summary/2026-12/2612.49102.md",
+        "summary_en_path": "summary_en/2026-12/2612.49102.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.49102.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.49102.md"
       },
       "signals": {
         "priority_keyword": "Agent"

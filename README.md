@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.30_08:11-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_12.31_08:11-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月30日 08:11</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月31日 08:11</sub></summary>
 <br>
 
-- REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash 
-- SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models 
-- EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots 
-- Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents 
-- The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems 
+- Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents 
+- EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses 
+- ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols 
+- Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games 
+- Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-30</span> | **Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents**<br><sub>机构: University of Science and Technology of China (USTC)<br>本文通过引入DesertSoc测试平台，深入探讨了在资源极度稀缺条件下，LLM代理社会中的权力、制度和通信如何重塑生存格局。研究证明，更强的模型和更丰富的通信并不必然促进合作，反而可能放大否决权、冲突和不平等。治理LLM社会需要对言语、指令和通信渠道进行细致的席位级审计，以理解谁在承担制度变化的成本。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48376v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48376.md)  |
+| <span style='display: inline-block; width: 42px;'>12-30</span> | **EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**<br><sub>机构: Peking University, University of Science and Technology of China<br>本文指出了当前 LLM 智能体自我改进过程中存在的归因偏差问题，即容易将随机成功误认为是编辑带来的改进。为此，作者提出了 EviMap，一种基于实测证据的共享记忆机制。EviMap 通过分析跨版本的任务历史，严格区分个体任务的偶然成功与编辑带来的整体性能增益。实验表明，该方法在多个基准测试上显著优于现有的 Meta-Harness 基线，有效提升了智能体自我优化的效率和准确性，为构建更可靠的自改进 LLM 代理提供了新的思路。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48915v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48915.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/EviMap/EviMap)</div> |
+| <span style='display: inline-block; width: 42px;'>12-30</span> | **ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols**<br><sub>机构: University of Oxford<br>ProtoGuard 通过引入基于多方会话类型（MPST）的形式化协议，解决了 LLM 多智能体系统中的交互安全和协调正确性问题。该方法结合了静态形式化验证和运行时强制执行，不仅消除了死锁和协议违规，还大幅提升了任务完成率和执行效率，同时降低了 Token 成本。研究表明，形式化验证的规范可以作为随机性 LLM 智能体的原则性执行层，为构建可靠的多智能体系统提供了新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48936v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48936.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ginaecho/protoguard-session-typed-agents)</div> |
+| <span style='display: inline-block; width: 42px;'>12-30</span> | **Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games**<br><sub>机构: Hong Kong Institute of Science & Innovation, Chinese Academy of Sciences<br>本文针对博弈论在实际应用中面临的模型复杂度与信息完整性之间的矛盾，提出了CAGTA框架。该框架创新性地引入LLM作为中间层，将现实世界中非结构化、动态变化的上下文信息转化为传统博弈求解器可处理的数值参数。这种方法既保留了关键的环境信息，又利用了成熟求解器的最优性保证，有效解决了开放动态博弈中的策略制定难题，并在安全和拍卖场景中验证了其优越性。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48435v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48435.md)  |
+| <span style='display: inline-block; width: 42px;'>12-30</span> | **Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs**<br><sub>机构: Arizona State University<br>本文深入剖析了多智能体 LLM 中隐藏状态的结构特性。研究发现，共享上下文能通过增加线性方向的共享来有效对齐智能体内部表示，且这种对齐独立于答案内容的改变。更重要的是，研究质疑了当前潜在通信方法中“私有”特征标签的有效性，证明其往往不能真实反映智能体特异性信息。这一发现对设计更高效、可靠的多智能体通信机制具有重要启示，提示未来工作需重新审视特征分割的依据。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.49102v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.49102.md)  |
 | <span style='display: inline-block; width: 42px;'>12-29</span> | **REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash**<br><sub>机构: Xiaohongshu (Rednote AI)<br>REDKNOT-MLA 通过创新的跨前缀深度状态复用机制，成功解决了多智能体系统中因重复处理相同上下文而导致的高成本和低效率问题。它不仅在硬件层面实现了针对 Ascend NPU 的深度优化，还在保持模型精度不变的前提下，大幅降低了推理成本并显著提升了吞吐量和延迟表现，为多智能体系统的规模化部署提供了极具竞争力的基础设施方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46785v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46785.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/rednote-machine-learning/RedKnot)</div> |
 | <span style='display: inline-block; width: 42px;'>12-29</span> | **SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models**<br><sub>机构: Universal Artificial Intelligence Research Institute Inc.<br>SPOF-Bench 揭示了在序列风险管理中，识别单点故障本身不足以防止投资组合损失。长期偿付能力同样取决于风险暴露限制、及时退出和校准的失败估计。该基准通过严格的预算匹配和可重放机制，证明了低成本 System-1 模型在特定条件下可媲美昂贵 LLM 的经济效益，并强调了将概率校准与动作控制解耦评估的重要性，为工程师提供了在匹配预算下比较架构和独立审计校准的工具。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.46406v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.46406.md)  |
 | <span style='display: inline-block; width: 42px;'>12-29</span> | **EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots**<br><sub>机构: University of Waterloo<br>EchoCUA 通过创新性地结合历史响应重用（EchoTree）和等待时间并行推测（EchoWait），解决了计算机使用代理中因文本重复和界面等待导致的低效问题。该方法在不牺牲任务成功率的前提下，大幅降低了端到端延迟并提高了 GPU 利用率，为实时、高效的 GUI 代理部署提供了重要的系统级优化方案。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.47105v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.47105.md)  |
