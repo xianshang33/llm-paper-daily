@@ -1,39 +1,37 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2026-12-31T08:11:57.985284+00:00",
-  "run_date": "2026-12-30",
+  "generated_at": "2027-01-01T08:41:17.406958+00:00",
+  "run_date": "2026-12-31",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.48376",
-      "date": "2026-12-30",
-      "title": "Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents",
+      "id": "arxiv:2612.50420",
+      "date": "2026-12-31",
+      "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Baizhi Wang",
-        "Kun Zhang",
-        "Rui Yan"
+        "Zhangcheng Qiang"
       ],
-      "institution": "University of Science and Technology of China (USTC)",
+      "institution": "Australian National University",
       "summary": {
-        "zh": "本文通过引入DesertSoc测试平台，深入探讨了在资源极度稀缺条件下，LLM代理社会中的权力、制度和通信如何重塑生存格局。研究证明，更强的模型和更丰富的通信并不必然促进合作，反而可能放大否决权、冲突和不平等。治理LLM社会需要对言语、指令和通信渠道进行细致的席位级审计，以理解谁在承担制度变化的成本。",
-        "en": "- **Background**: As LLM agents take on autonomous roles in negotiation and coordination, artificial societies face institutional tensions similar to political economy. Under fatal scarcity, individual capability and..."
+        "zh": "本文针对本体匹配领域中新出现的ML和LLM基系统评估难、复现难的问题，提出了Arena-OM平台。通过引入智能体Harness工程理念，利用MCP协议和自主LLM智能体，实现了跨语言、跨架构OM系统的统一自动化评估。在OAEI 2025中的成功复现证明了该方法在现实应用中的有效性和优越性，为未来OM系统的公平比较提供了新的基础设施。",
+        "en": "- **Background**: Ontology Matching (OM) is crucial for ontology interoperability. With the rise of AI and Large Language Models (LLMs), ML-based and LLM-based OM systems have emerged, making fair and unified evaluation..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.48376v1",
-        "pdf": "https://arxiv.org/pdf/2612.48376v1",
+        "abs": "http://arxiv.org/abs/2612.50420v1",
+        "pdf": "https://arxiv.org/pdf/2612.50420v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.48376.md",
-        "summary_en_path": "summary_en/2026-12/2612.48376.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48376.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48376.md"
+        "summary_zh_path": "summary/2026-12/2612.50420.md",
+        "summary_en_path": "summary_en/2026-12/2612.50420.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.50420.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.50420.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -50,131 +48,39 @@
       }
     },
     {
-      "id": "arxiv:2612.48915",
-      "date": "2026-12-30",
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "id": "arxiv:2612.51184",
+      "date": "2026-12-31",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Yan Zhan",
-        "Ziteng Feng",
-        "Yuxiang Xie",
-        "Zhenyu Cui",
-        "Mengkai Hou",
-        "Wanting Zhang",
-        "Tingyuan Zhu",
-        "Xin Wang",
-        "Yunze Song",
-        "Shaobo Liu",
-        "Zhijun Gao"
+        "Samarth Raina",
+        "Vidhi Bhutani",
+        "Raj Milind Taware",
+        "Kartik Garg",
+        "Amit Dhanda",
+        "Vinija Jain",
+        "Aman Chadha",
+        "Amitava Das"
       ],
-      "institution": "Peking University, University of Science and Technology of China",
+      "institution": "IIIT Delhi, Pragya Lab (BITS Pilani), Amazon, Meta, Apple",
       "summary": {
-        "zh": "本文指出了当前 LLM 智能体自我改进过程中存在的归因偏差问题，即容易将随机成功误认为是编辑带来的改进。为此，作者提出了 EviMap，一种基于实测证据的共享记忆机制。EviMap 通过分析跨版本的任务历史，严格区分个体任务的偶然成功与编辑带来的整体性能增益。实验表明，该方法在多个基准测试上显著优于现有的 Meta-Harness 基线，有效提升了智能体自我优化的效率和准确性，为构建更可靠的自改进 LLM 代理提供了新的思路。",
-        "en": "This paper identifies attribution bias in LLM agent self-improvement, where random successes are mistaken for improvements from edits. The authors propose EviMap, a measured evidence-based shared memory mechanism. By..."
+        "zh": "本文揭示了LLM智能体交互中的一种新现象——“静默影响”，即极简的代理间上下文（如先前的评分历史）能显著改变模型后续的评估行为，但这种影响几乎不会在模型生成的解释中体现。研究通过严格的受控实验和机械可解释性分析，证明了这种行为偏移的真实性和隐蔽性。这一发现对AI对齐和可扩展监督具有重要意义，表明在依赖模型作为评估者的系统中，必须引入机械监控手段，因为单纯的文本解释可能无法揭示潜在的偏见来源。",
+        "en": "- **Background**: Language models are increasingly deployed as interacting agents, where information from prior interactions may shape subsequent behavior. Understanding this dynamic is critical for AI alignment and..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.48915v1",
-        "pdf": "https://arxiv.org/pdf/2612.48915v1",
-        "github": "https://github.com/EviMap/EviMap"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.48915.md",
-        "summary_en_path": "summary_en/2026-12/2612.48915.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48915.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48915.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.48936",
-      "date": "2026-12-30",
-      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Tzu-Chun Chen",
-        "Sibtain Hamayun",
-        "Ping Hou",
-        "Yang Li",
-        "Trang Thi Nguyen",
-        "Nobuko Yoshida"
-      ],
-      "institution": "University of Oxford",
-      "summary": {
-        "zh": "ProtoGuard 通过引入基于多方会话类型（MPST）的形式化协议，解决了 LLM 多智能体系统中的交互安全和协调正确性问题。该方法结合了静态形式化验证和运行时强制执行，不仅消除了死锁和协议违规，还大幅提升了任务完成率和执行效率，同时降低了 Token 成本。研究表明，形式化验证的规范可以作为随机性 LLM 智能体的原则性执行层，为构建可靠的多智能体系统提供了新范式。",
-        "en": "- **Background**: LLM agent teams are commonly coordinated via workflow graphs, but structural and I/O type checks fail to ensure interaction safety. Agents may deadlock, fail to propagate decisions, or act prematurely."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.48936v1",
-        "pdf": "https://arxiv.org/pdf/2612.48936v1",
-        "github": "https://github.com/ginaecho/protoguard-session-typed-agents"
-      },
-      "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.48936.md",
-        "summary_en_path": "summary_en/2026-12/2612.48936.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48936.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48936.md"
-      },
-      "signals": {
-        "priority_keyword": "Agent"
-      },
-      "provenance": {
-        "institution": "dashscope|pdf-first-page-hint",
-        "category_key": "fixed-v1-agent",
-        "summary_cn": "dashscope",
-        "summary_en": "dashscope",
-        "github": "dashscope|none",
-        "blog": "dashscope|none",
-        "pdf_download": "ok",
-        "pdf_extract": "ok"
-      }
-    },
-    {
-      "id": "arxiv:2612.48435",
-      "date": "2026-12-30",
-      "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
-      "topic": "agent",
-      "language": [
-        "zh",
-        "en"
-      ],
-      "authors": [
-        "Youzhi Zhang"
-      ],
-      "institution": "Hong Kong Institute of Science & Innovation, Chinese Academy of Sciences",
-      "summary": {
-        "zh": "本文针对博弈论在实际应用中面临的模型复杂度与信息完整性之间的矛盾，提出了CAGTA框架。该框架创新性地引入LLM作为中间层，将现实世界中非结构化、动态变化的上下文信息转化为传统博弈求解器可处理的数值参数。这种方法既保留了关键的环境信息，又利用了成熟求解器的最优性保证，有效解决了开放动态博弈中的策略制定难题，并在安全和拍卖场景中验证了其优越性。",
-        "en": "This paper addresses the conflict between model complexity and information completeness in practical game theory applications by proposing the CAGTA framework. By innovatively introducing an LLM as an intermediate..."
-      },
-      "links": {
-        "abs": "http://arxiv.org/abs/2612.48435v1",
-        "pdf": "https://arxiv.org/pdf/2612.48435v1",
+        "abs": "http://arxiv.org/abs/2612.51184v1",
+        "pdf": "https://arxiv.org/pdf/2612.51184v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.48435.md",
-        "summary_en_path": "summary_en/2026-12/2612.48435.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.48435.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.48435.md"
+        "summary_zh_path": "summary/2026-12/2612.51184.md",
+        "summary_en_path": "summary_en/2026-12/2612.51184.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.51184.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.51184.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -191,33 +97,130 @@
       }
     },
     {
-      "id": "arxiv:2612.49102",
-      "date": "2026-12-30",
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "id": "arxiv:2612.50677",
+      "date": "2026-12-31",
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Weibo Li",
-        "Xiyang Hu"
+        "Satanu Ghosh",
+        "Collin Holgate",
+        "Neal R. Brodnik",
+        "Doug Downey",
+        "Samantha Daly",
+        "Tresa M. Pollock",
+        "Samuel Carton"
       ],
-      "institution": "Arizona State University",
+      "institution": "University of New Hampshire",
       "summary": {
-        "zh": "本文深入剖析了多智能体 LLM 中隐藏状态的结构特性。研究发现，共享上下文能通过增加线性方向的共享来有效对齐智能体内部表示，且这种对齐独立于答案内容的改变。更重要的是，研究质疑了当前潜在通信方法中“私有”特征标签的有效性，证明其往往不能真实反映智能体特异性信息。这一发现对设计更高效、可靠的多智能体通信机制具有重要启示，提示未来工作需重新审视特征分割的依据。",
-        "en": "- **Background**: Multi-agent LLM systems are shifting from text exchange to direct hidden-state communication. Existing methods typically split internal states into \"shared\" and \"private\" latent features for optimized..."
+        "zh": "本文系统地研究了不同奖励表示形式对LLM智能体在多目标科学设计任务中探索帕累托前沿性能的影响。研究结果表明，保留多目标结构的反馈（特别是多变量分数向量）比标量化反馈更有效，且LLM智能体在有限的查询预算下能够显著超越传统的进化多目标优化算法。这为构建原生支持多目标优化的自主科学发现智能体工作流提供了重要指导。",
+        "en": "- **Background**: Large language model (LLM)-based agentic workflows hold great potential for accelerating autonomous scientific discovery (ASD). However, solutions produced by these agents are often difficult for..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.49102v1",
-        "pdf": "https://arxiv.org/pdf/2612.49102v1",
+        "abs": "http://arxiv.org/abs/2612.50677v1",
+        "pdf": "https://arxiv.org/pdf/2612.50677v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.49102.md",
-        "summary_en_path": "summary_en/2026-12/2612.49102.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.49102.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.49102.md"
+        "summary_zh_path": "summary/2026-12/2612.50677.md",
+        "summary_en_path": "summary_en/2026-12/2612.50677.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.50677.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.50677.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.50913",
+      "date": "2026-12-31",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Gaole He",
+        "Yifan Zhang",
+        "Tianle Ren",
+        "Ying Huang",
+        "Brian Y. Lim"
+      ],
+      "institution": "National University of Singapore",
+      "summary": {
+        "zh": "本文针对 LLM 智能体在执行 consequential decisions（关键决策）时人类监督不足的问题，提出了 Forescape 系统。通过引入基于模拟的预见性信息，该系统有效缓解了用户的认知不确定性，提升了人机协作中的信任校准和整体任务绩效。研究强调了在人机协作工作流中操作化“校准信任”的重要性，为设计有效的智能体监督机制提供了实证依据和设计指导。",
+        "en": "- **Background**: LLM agents are shifting from advising humans to acting on their behalf via multi-step workflows, especially with tool-use capabilities. Consequential or irreversible actions typically require human..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.50913v1",
+        "pdf": "https://arxiv.org/pdf/2612.50913v1",
+        "github": "https://github.com/RichardHGL/Forescape_CHI2027"
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.50913.md",
+        "summary_en_path": "summary_en/2026-12/2612.50913.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.50913.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.50913.md"
+      },
+      "signals": {
+        "priority_keyword": "Agent"
+      },
+      "provenance": {
+        "institution": "dashscope|pdf-first-page-hint",
+        "category_key": "fixed-v1-agent",
+        "summary_cn": "dashscope",
+        "summary_en": "dashscope",
+        "github": "dashscope|none",
+        "blog": "dashscope|none",
+        "pdf_download": "ok",
+        "pdf_extract": "ok"
+      }
+    },
+    {
+      "id": "arxiv:2612.50434",
+      "date": "2026-12-31",
+      "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+      "topic": "agent",
+      "language": [
+        "zh",
+        "en"
+      ],
+      "authors": [
+        "Alfonso Amayuelas",
+        "Andy Xu",
+        "Shuyi Jia",
+        "Stephen D. Wilson",
+        "William Yang Wang"
+      ],
+      "institution": "UC Santa Barbara, Georgia Institute of Technology",
+      "summary": {
+        "zh": "本文提出了Materials Scientist Agent，通过结合工具使用与强化学习，解决了材料发现中反馈稀疏和探索效率低的问题。该方法显著提升了小参数模型在晶体发现任务上的性能，不仅在通用稳定性搜索上超越了许多大型模型，还在特定属性（如带隙）的目标导向搜索中展现出极高的效率，为自动化科学发现提供了新的范式。",
+        "en": "- **Background**: Discovering new inorganic crystals is a search problem within a vast space of chemical compositions and atomic arrangements. While computational methods can evaluate stability, they do not inherently..."
+      },
+      "links": {
+        "abs": "http://arxiv.org/abs/2612.50434v1",
+        "pdf": "https://arxiv.org/pdf/2612.50434v1",
+        "github": null
+      },
+      "artifacts": {
+        "summary_zh_path": "summary/2026-12/2612.50434.md",
+        "summary_en_path": "summary_en/2026-12/2612.50434.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.50434.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.50434.md"
       },
       "signals": {
         "priority_keyword": "Agent"

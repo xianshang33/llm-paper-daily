@@ -1,7 +1,7 @@
 <h2 align='center'>llm-paper-daily 日常论文精选</h2>
 <div align='center'>
 
-[![Status](https://img.shields.io/badge/status-Update_12.31_08:11-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
+[![Status](https://img.shields.io/badge/status-Update_01.01_08:41-success.svg)]() [![简体中文 badge](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Simplified%20Chinese-blue)](./README.md) [![English badge](https://img.shields.io/badge/%E8%8B%B1%E6%96%87-English-blue)](./README_en.md) 
 
 </div>
 
@@ -11,14 +11,14 @@
 
 <!-- paper-daily:readme:updates:start -->
 <details>
-  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2026年12月31日 08:11</sub></summary>
+  <summary>查看更新文章 &nbsp;&nbsp;<sub>更新时间: 2027年01月01日 08:41</sub></summary>
 <br>
 
-- Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents 
-- EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses 
-- ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols 
-- Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games 
-- Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs 
+- Arena-OM: Agent Harness for Ontology Matching Evaluation 
+- Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior 
+- Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks 
+- Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents 
+- The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery 
 </details>
 <!-- paper-daily:readme:updates:end -->
 
@@ -42,6 +42,11 @@ Agent 会使用仓库里的 `paper-subscribe` skill，只读取公开的 `feed-p
 
 | &nbsp;Date&nbsp;&nbsp; | Paper | Links & Summary |
 | --- | --- | --- |
+| <span style='display: inline-block; width: 42px;'>12-31</span> | **Arena-OM: Agent Harness for Ontology Matching Evaluation**<br><sub>机构: Australian National University<br>本文针对本体匹配领域中新出现的ML和LLM基系统评估难、复现难的问题，提出了Arena-OM平台。通过引入智能体Harness工程理念，利用MCP协议和自主LLM智能体，实现了跨语言、跨架构OM系统的统一自动化评估。在OAEI 2025中的成功复现证明了该方法在现实应用中的有效性和优越性，为未来OM系统的公平比较提供了新的基础设施。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.50420v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.50420.md)  |
+| <span style='display: inline-block; width: 42px;'>12-31</span> | **Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**<br><sub>机构: IIIT Delhi, Pragya Lab (BITS Pilani), Amazon, Meta, Apple<br>本文揭示了LLM智能体交互中的一种新现象——“静默影响”，即极简的代理间上下文（如先前的评分历史）能显著改变模型后续的评估行为，但这种影响几乎不会在模型生成的解释中体现。研究通过严格的受控实验和机械可解释性分析，证明了这种行为偏移的真实性和隐蔽性。这一发现对AI对齐和可扩展监督具有重要意义，表明在依赖模型作为评估者的系统中，必须引入机械监控手段，因为单纯的文本解释可能无法揭示潜在的偏见来源。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.51184v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.51184.md)  |
+| <span style='display: inline-block; width: 42px;'>12-31</span> | **Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks**<br><sub>机构: University of New Hampshire<br>本文系统地研究了不同奖励表示形式对LLM智能体在多目标科学设计任务中探索帕累托前沿性能的影响。研究结果表明，保留多目标结构的反馈（特别是多变量分数向量）比标量化反馈更有效，且LLM智能体在有限的查询预算下能够显著超越传统的进化多目标优化算法。这为构建原生支持多目标优化的自主科学发现智能体工作流提供了重要指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.50677v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.50677.md)  |
+| <span style='display: inline-block; width: 42px;'>12-31</span> | **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents**<br><sub>机构: National University of Singapore<br>本文针对 LLM 智能体在执行 consequential decisions（关键决策）时人类监督不足的问题，提出了 Forescape 系统。通过引入基于模拟的预见性信息，该系统有效缓解了用户的认知不确定性，提升了人机协作中的信任校准和整体任务绩效。研究强调了在人机协作工作流中操作化“校准信任”的重要性，为设计有效的智能体监督机制提供了实证依据和设计指导。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.50913v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.50913.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/RichardHGL/Forescape_CHI2027)</div> |
+| <span style='display: inline-block; width: 42px;'>12-31</span> | **The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery**<br><sub>机构: UC Santa Barbara, Georgia Institute of Technology<br>本文提出了Materials Scientist Agent，通过结合工具使用与强化学习，解决了材料发现中反馈稀疏和探索效率低的问题。该方法显著提升了小参数模型在晶体发现任务上的性能，不仅在通用稳定性搜索上超越了许多大型模型，还在特定属性（如带隙）的目标导向搜索中展现出极高的效率，为自动化科学发现提供了新的范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.50434v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.50434.md)  |
 | <span style='display: inline-block; width: 42px;'>12-30</span> | **Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents**<br><sub>机构: University of Science and Technology of China (USTC)<br>本文通过引入DesertSoc测试平台，深入探讨了在资源极度稀缺条件下，LLM代理社会中的权力、制度和通信如何重塑生存格局。研究证明，更强的模型和更丰富的通信并不必然促进合作，反而可能放大否决权、冲突和不平等。治理LLM社会需要对言语、指令和通信渠道进行细致的席位级审计，以理解谁在承担制度变化的成本。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48376v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48376.md)  |
 | <span style='display: inline-block; width: 42px;'>12-30</span> | **EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**<br><sub>机构: Peking University, University of Science and Technology of China<br>本文指出了当前 LLM 智能体自我改进过程中存在的归因偏差问题，即容易将随机成功误认为是编辑带来的改进。为此，作者提出了 EviMap，一种基于实测证据的共享记忆机制。EviMap 通过分析跨版本的任务历史，严格区分个体任务的偶然成功与编辑带来的整体性能增益。实验表明，该方法在多个基准测试上显著优于现有的 Meta-Harness 基线，有效提升了智能体自我优化的效率和准确性，为构建更可靠的自改进 LLM 代理提供了新的思路。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48915v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48915.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/EviMap/EviMap)</div> |
 | <span style='display: inline-block; width: 42px;'>12-30</span> | **ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols**<br><sub>机构: University of Oxford<br>ProtoGuard 通过引入基于多方会话类型（MPST）的形式化协议，解决了 LLM 多智能体系统中的交互安全和协调正确性问题。该方法结合了静态形式化验证和运行时强制执行，不仅消除了死锁和协议违规，还大幅提升了任务完成率和执行效率，同时降低了 Token 成本。研究表明，形式化验证的规范可以作为随机性 LLM 智能体的原则性执行层，为构建可靠的多智能体系统提供了新范式。</sub>| <div style='min-width:85px;'>[![arXiv](https://img.shields.io/badge/arXiv-Paper-%23D2691E?logo=arxiv)](https://arxiv.org/pdf/2612.48936v1)</div><div style='min-width:85px;'>[![Summary](https://img.shields.io/badge/Sum.-Read-blue?logo=dependabot)](summary/2026-12/2612.48936.md) <div style='min-width:85px;'>[![GitHub](https://img.shields.io/badge/GitHub-View-brightgreen?logo=github)](https://github.com/ginaecho/protoguard-session-typed-agents)</div> |
