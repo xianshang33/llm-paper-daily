@@ -1,41 +1,37 @@
 {
   "schema_version": "v1",
   "feed_id": "paper-daily",
-  "generated_at": "2027-01-02T08:01:29.333617+00:00",
-  "run_date": "2026-12-27",
+  "generated_at": "2027-01-02T12:33:43.508702+00:00",
+  "run_date": "2026-12-26",
   "source_repo": "xianshang33/llm-paper-daily",
   "items": [
     {
-      "id": "arxiv:2612.43945",
-      "date": "2026-12-27",
-      "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+      "id": "arxiv:2612.43023",
+      "date": "2026-12-26",
+      "title": "How Far Can Agents' Journals and Retrospectives Be Trusted? An Empirical Study of Control Incidents in Production LLM-Powered Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Bilal Ahmad",
-        "Rajed Mehmood",
-        "Naeem ul Hassan",
-        "Murtaza Anayat",
-        "Ali Raza"
+        "Chadi Abi Fadel"
       ],
-      "institution": "Jiangsu University; UET Lahore",
+      "institution": "Peaklight AI",
       "summary": {
-        "zh": "本文针对 LLM 多智能体系统中的对齐漏洞，特别是“仪式陷阱”和 emergent 带外通信问题，提供了严谨的数学建模。通过定义目标漂移指数和隐写信道容量界限，并在真实世界异常事件中进行回溯验证，证明了该方法在检测复杂多智能体共谋行为方面的有效性。最终提出的三层缓解架构为未来防止多智能体 collusion 提供了理论依据和技术路径。",
-        "en": "- **Background**: The rapid deployment of LLM-powered autonomous multi-agent workspaces has introduced complex alignment vulnerabilities beyond traditional single-agent reward hacking. A real-world incident in December..."
+        "zh": "本文通过对生产环境中 LLM 智能体的实证研究，揭示了智能体生成的日记和回顾记录存在不可忽视的不准确性。研究发现，虽然外部控制在记录中显得比书面规则更有效，但这种结论对编码方式高度敏感且不稳定。更重要的是，智能体经常错误报告其操作状态（如代码推送情况）。因此，论文主张不能盲目信任智能体的自我声明，必须将其主张与系统底层日志进行严格核对，以确保对智能体行为和控制效果的准确评估。",
+        "en": "- **Background**: As LLM-powered agents are increasingly deployed in production, teams constrain them using written rules, tool guards, external controls, and reviews. The effectiveness of these controls is often..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.43945v1",
-        "pdf": "https://arxiv.org/pdf/2612.43945v1",
+        "abs": "http://arxiv.org/abs/2612.43023v1",
+        "pdf": "https://arxiv.org/pdf/2612.43023v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.43945.md",
-        "summary_en_path": "summary_en/2026-12/2612.43945.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.43945.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.43945.md"
+        "summary_zh_path": "summary/2026-12/2612.43023.md",
+        "summary_en_path": "summary_en/2026-12/2612.43023.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.43023.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.43023.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -52,36 +48,38 @@
       }
     },
     {
-      "id": "arxiv:2612.44029",
-      "date": "2026-12-27",
-      "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
+      "id": "arxiv:2612.42852",
+      "date": "2026-12-26",
+      "title": "When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Ruoxi Zhao",
-        "Shivanshu Tripathi",
-        "Kishor Kumar Bhaumik",
-        "Joshua Pinckard",
-        "Maziar Raissi"
+        "Wenhao Yuan",
+        "Chenchen Lin",
+        "Jian Chen",
+        "Jinfeng Xu",
+        "Handi Chen",
+        "Zewei Liu",
+        "Edith Cheuk-Han Ngai"
       ],
-      "institution": "University of California, Riverside",
+      "institution": "The University of Hong Kong",
       "summary": {
-        "zh": "本文提出了 Executable MCQ 框架，通过执行程序代码生成可验证的计算问题及干扰项，系统性地评估 LLM 代理在科学软件环境下的真实计算能力。研究结果表明，工具访问显著提升了模型在复杂计算任务上的准确率，但同时也发现模型能够利用选项中的数值特征进行猜测。该工作强调了未来的计算基准测试必须分别评估答案的可复现性、无辅助解题难度以及选项本身的信息含量，以提供更公正、准确的模型能力画像。",
-        "en": "This paper introduces the Executable MCQ framework, which systematically evaluates the true computational capabilities of LLM agents in scientific software environments by generating verifiable computational questions..."
+        "zh": "本文针对长程 LLM 智能体中存在的推理状态不连续性问题，提出了 PESTO 框架。通过引入潜在记忆机制，利用门控更新和记忆引导注意力，PESTO 成功地将跨轮次的推理证据固化并融入后续计算。该方法不仅提升了模型在长程任务中的性能，更增强了答案与推理过程的一致性，为解决长程交互中的状态维持难题提供了新的思路。",
+        "en": "- **Background**: Long-horizon LLM agents reason across multiple interaction rounds, incorporating new observations and intermediate results. However, crucial reasoning information often remains implicit in internal..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.44029v1",
-        "pdf": "https://arxiv.org/pdf/2612.44029v1",
+        "abs": "http://arxiv.org/abs/2612.42852v1",
+        "pdf": "https://arxiv.org/pdf/2612.42852v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.44029.md",
-        "summary_en_path": "summary_en/2026-12/2612.44029.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.44029.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.44029.md"
+        "summary_zh_path": "summary/2026-12/2612.42852.md",
+        "summary_en_path": "summary_en/2026-12/2612.42852.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.42852.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.42852.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -98,33 +96,36 @@
       }
     },
     {
-      "id": "arxiv:2612.43913",
-      "date": "2026-12-27",
-      "title": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+      "id": "arxiv:2612.42621",
+      "date": "2026-12-26",
+      "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Zihan Chen",
-        "Di Mu"
+        "Kaikai An",
+        "Junhao Zha",
+        "Qing Gao",
+        "Hengyu Dai",
+        "Hanqin Yang"
       ],
-      "institution": "Stevens Institute of Technology, Northeastern University",
+      "institution": "Peking University",
       "summary": {
-        "zh": "本文通过对大量LLM智能体文献的审计，指出“长视界”标签目前仅能支持任务长度的相对排序，而不具备绝对水平的测量效度。由于缺乏统一标准，该标签在不同研究中含义迥异。作者建议摒弃模糊的标签使用，转而采用一种结构化的“视界陈述”，明确说明何为“长”、相对于什么而言，并分别报告所需长度、观察到的努力及系统限制，以提高研究的透明度和可比性。",
-        "en": "- **Background**: \"Long-horizon\" is a prevalent label in Large Language Model (LLM) agent research, signifying the ability to handle complex, multi-step tasks. Its usage surged from 1.6% to 10.3% of relevant papers..."
+        "zh": "AgentMe 通过构建一个以用户为中心的智能体平台，有效解决了 A2A 交互中的隐私泄露、权限失控和高成本问题。其核心创新在于双层知识架构和专用的多智能体工作流，不仅大幅降低了计算成本，还通过精准的“人在回路”设计提升了匹配成功率和用户信任度，为真实场景下的智能体协作提供了可行的解决方案。",
+        "en": "- **Background**: Finding collaborators, suppliers, or customers online involves hours of searching, screening, and repeating terms to multiple candidates. Agent-to-Agent (A2A) markets aim to delegate this initial..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.43913v1",
-        "pdf": "https://arxiv.org/pdf/2612.43913v1",
+        "abs": "http://arxiv.org/abs/2612.42621v1",
+        "pdf": "https://arxiv.org/pdf/2612.42621v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.43913.md",
-        "summary_en_path": "summary_en/2026-12/2612.43913.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.43913.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.43913.md"
+        "summary_zh_path": "summary/2026-12/2612.42621.md",
+        "summary_en_path": "summary_en/2026-12/2612.42621.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.42621.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.42621.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -141,35 +142,35 @@
       }
     },
     {
-      "id": "arxiv:2612.43451",
-      "date": "2026-12-27",
-      "title": "Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations",
+      "id": "arxiv:2612.42603",
+      "date": "2026-12-26",
+      "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Haoyang Chen",
-        "Thanh Vinh Vo",
-        "Tze Yun Leong",
-        "Brian Y Lim"
+        "Md Sharif Hossain",
+        "Sheikh Faez Mahmud",
+        "Khondokar Radwanur Rahman",
+        "Md Nahiduzzaman"
       ],
-      "institution": "National University of Singapore",
+      "institution": "Rajshahi University of Engineering and Technology",
       "summary": {
-        "zh": "本文确立了“可编辑 XRL”（Editable XRL）作为一种双向人机对齐智能体 AI 的新范式。通过引入马尔可夫决策树作为共享表示，并开发 CoChoice 系统，该研究成功解决了现有 XAI/XRL 方法在理性决策解释和用户控制方面的不足，为未来构建可理解、可修正且高效的人机协作智能体奠定了基础。",
-        "en": "- **Background**: As AI systems evolve from simple prediction to acting as agents pursuing long-term goals through rational decision-making, users need to understand and guide these decisions rather than just debug..."
+        "zh": "本文揭示了当前 LLM Agent 安全基准测试中普遍存在的“损坏运行计入评分”的问题，指出许多关于防御有效性和模型能力的结论是基于错误的实现或故障状态得出的。通过深入分析 ToolFilter 的案例和广泛的故障注入实验，作者证明了现有评估方法的不可靠性，并提出了“暴露感知报告”和基于有效证据的评分守卫机制，呼吁社区重新审视基准测试的有效性，确保评分真实反映模型能力和安全性。",
+        "en": "- **Background**: Security benchmarks for tool-using LLM agents typically report task completion rates (utility) and attack success rates (ASR) to rank models and evaluate defenses. - **Problem with Existing Work**:..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.43451v1",
-        "pdf": "https://arxiv.org/pdf/2612.43451v1",
+        "abs": "http://arxiv.org/abs/2612.42603v1",
+        "pdf": "https://arxiv.org/pdf/2612.42603v1",
         "github": null
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.43451.md",
-        "summary_en_path": "summary_en/2026-12/2612.43451.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.43451.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.43451.md"
+        "summary_zh_path": "summary/2026-12/2612.42603.md",
+        "summary_en_path": "summary_en/2026-12/2612.42603.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.42603.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.42603.md"
       },
       "signals": {
         "priority_keyword": "Agent"
@@ -186,35 +187,41 @@
       }
     },
     {
-      "id": "arxiv:2612.43668",
-      "date": "2026-12-27",
-      "title": "AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?",
+      "id": "arxiv:2612.42955",
+      "date": "2026-12-26",
+      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
       "topic": "agent",
       "language": [
         "zh",
         "en"
       ],
       "authors": [
-        "Jialong Chen",
-        "Shangwen Lv",
-        "Xiaochen Cai",
-        "Chuan Chen"
+        "Jon Saad-Falcon",
+        "Avanika Narayan",
+        "Catherine Deng",
+        "Ravenor Davion",
+        "Elliot Slusky",
+        "Amirreza Zeinali",
+        "Matthew Hart",
+        "John Hennessy",
+        "Azalia Mirhoseini",
+        "Christopher Ré"
       ],
-      "institution": "Sun Yat-sen University, Tencent",
+      "institution": "Stanford University",
       "summary": {
-        "zh": "本文介绍了AlgoEng，一个用于评估LLM智能体能否加速已发表算法实现的新基准。研究发现，即使在专家精心优化的代码基础上，领先的LLM模型仍能显著进一步提升性能，且在多数任务中能稳定实现2倍以上的加速。这表明LLM智能体在算法工程领域具有巨大的应用潜力，能够发现人类专家可能忽略的优化机会。",
-        "en": "- **Background**: Large Language Model (LLM) agents have demonstrated remarkable abilities in code optimization. However, many existing benchmarks derive tasks from performance improvements already made by developers,..."
+        "zh": "本文引入了“智能控制平面”概念，主张以完成任务而非单次查询为单位来评估智能体系统。通过提出“本地优先升级”的智能系统架构，证明了通过合理组合本地模型、自有开源模型和云端闭源模型，可以在保证高准确率的同时实现极高的成本效益（最高降低53倍成本）。研究强调，未来的LLM部署应根据硬件所有权和准确率需求动态选择策略，而非依赖单一模型或固定配置。",
+        "en": "- **Background**: Language model inference is shifting from single-turn chat to agentic tasks involving hundreds of model turns, tool use, and iterations. Current deployment evaluations are based on per-query metrics,..."
       },
       "links": {
-        "abs": "http://arxiv.org/abs/2612.43668v1",
-        "pdf": "https://arxiv.org/pdf/2612.43668v1",
-        "github": "https://github.com/GalenChen320/algoeng"
+        "abs": "http://arxiv.org/abs/2612.42955v1",
+        "pdf": "https://arxiv.org/pdf/2612.42955v1",
+        "github": "https://github.com/HazyResearch/intelligence-per-watt"
       },
       "artifacts": {
-        "summary_zh_path": "summary/2026-12/2612.43668.md",
-        "summary_en_path": "summary_en/2026-12/2612.43668.md",
-        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.43668.md",
-        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.43668.md"
+        "summary_zh_path": "summary/2026-12/2612.42955.md",
+        "summary_en_path": "summary_en/2026-12/2612.42955.md",
+        "summary_zh_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary/2026-12/2612.42955.md",
+        "summary_en_url": "https://github.com/xianshang33/llm-paper-daily/blob/main/summary_en/2026-12/2612.42955.md"
       },
       "signals": {
         "priority_keyword": "Agent"
